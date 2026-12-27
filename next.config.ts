@@ -1,4 +1,8 @@
-module.exports = {
+import type { NextConfig } from 'next'
+
+const nextConfig: NextConfig = {
+  // Only on by default in the App Router
+  reactStrictMode: true,
   async redirects() {
     return [
       // Support the .html URLs of the old site
@@ -14,3 +18,5 @@ module.exports = {
     ]
   },
 }
+
+export default nextConfig

@@ -3,10 +3,7 @@
 // directory adds the App Router runtime (~40 KB gzipped) to every page.
 import { readFileSync, writeFileSync } from 'node:fs'
 
-const siteUrl = readFileSync('lib/site.ts', 'utf8').match(
-  /siteUrl = '([^']+)'/
-)?.[1]
-if (!siteUrl) throw new Error('Could not find siteUrl in lib/site.ts')
+import { siteUrl } from '../lib/site'
 
 const { routes } = JSON.parse(
   readFileSync('.next/prerender-manifest.json', 'utf8')
