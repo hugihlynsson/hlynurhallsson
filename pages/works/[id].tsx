@@ -32,7 +32,7 @@ const WorkPage = ({ work, nav }: Props) => {
       path={path}
       title={work.title}
       description={describe(work.blocks)}
-      image={firstImage(work.blocks)}
+      image={firstImage(work.blocks) ?? work.thumbnail}
     >
       <SubNav items={nav} current={path} />
 

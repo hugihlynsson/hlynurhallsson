@@ -8,11 +8,17 @@ export const plainText = (text: string) =>
     .replace(/\s+/g, ' ')
     .trim()
 
+/** Columns hold translations of the same text, so only the first is used. */
+const texts = (blocks: Block[]): string[] =>
+  blocks.flatMap((block) => {
+    if (block.type === 'text') return [block.text]
+    if (block.type === 'columns') return texts(block.columns[0]?.blocks ?? [])
+    return []
+  })
+
 /** Builds a meta description from the first text blocks. */
 export const describe = (blocks: Block[], maxLength = 160) => {
-  const text = plainText(
-    blocks.flatMap((b) => (b.type === 'text' ? [b.text] : [])).join(' ')
-  )
+  const text = plainText(texts(blocks).join(' '))
   if (text.length <= maxLength) return text || undefined
   return `${text.slice(0, maxLength).replace(/\s+\S*$/, '')}…`
 }
