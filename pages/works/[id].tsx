@@ -6,12 +6,16 @@ import SubNav from '../../components/sub-nav'
 import type { Work } from '../../content/types'
 import { works } from '../../content/works'
 import { worksNav, type NavItem } from '../../lib/navigation'
+import { creativeWork } from '../../lib/structured-data'
 import { describe, firstImage } from '../../lib/text'
 
 interface Props {
   work: Work
   nav: NavItem[]
 }
+
+// Nothing is interactive, so no JavaScript is sent. See test/build.test.ts
+export const config = { unstable_runtimeJS: false }
 
 export const getStaticPaths: GetStaticPaths = () => ({
   paths: works.map(({ id }) => ({ params: { id: String(id) } })),
@@ -26,16 +30,23 @@ export const getStaticProps: GetStaticProps<Props> = ({ params }) => {
 
 const WorkPage = ({ work, nav }: Props) => {
   const path = `/works/${work.id}`
+  const description = work.description ?? describe(work.blocks, work.lang)
+  const image = firstImage(work.blocks) ?? work.thumbnail
 
   return (
     <Page
       path={path}
       title={work.title}
-      description={work.description ?? describe(work.blocks, work.lang)}
-      image={firstImage(work.blocks) ?? work.thumbnail}
+      description={description}
+      image={image}
+      structuredData={creativeWork({
+        path,
+        name: work.title,
+        description,
+        image,
+      })}
+      subNav={<SubNav label="Works" items={nav} path={path} />}
     >
-      <SubNav items={nav} current={path} />
-
       <Blocks
         blocks={work.blocks}
         lang={work.lang}

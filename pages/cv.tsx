@@ -30,6 +30,9 @@ interface Props {
   portrait: SizedImage
 }
 
+// Nothing is interactive, so no JavaScript is sent. See test/build.test.ts
+export const config = { unstable_runtimeJS: false }
+
 export const getStaticProps: GetStaticProps<Props> = () => ({
   props: { sections: cv, portrait: image('/images/cv/2.jpg') },
 })

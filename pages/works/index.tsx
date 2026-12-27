@@ -16,6 +16,9 @@ interface Props {
   thumbnails: { id: number; title: string; image: SizedImage }[]
 }
 
+// Nothing is interactive, so no JavaScript is sent. See test/build.test.ts
+export const config = { unstable_runtimeJS: false }
+
 export const getStaticProps: GetStaticProps<Props> = () => ({
   props: {
     nav: worksNav(),
@@ -26,9 +29,12 @@ export const getStaticProps: GetStaticProps<Props> = () => ({
 })
 
 const Works = ({ nav, thumbnails }: Props) => (
-  <Page path="/works" title="WORKS" image={thumbnails[0].image}>
-    <SubNav items={nav} />
-
+  <Page
+    path="/works"
+    title="WORKS"
+    image={thumbnails[0].image}
+    subNav={<SubNav label="Works" items={nav} path="/works" />}
+  >
     <div className={styles.thumbnails}>
       {thumbnails.map(({ id, title, image }) => (
         <Link key={id} href={`/works/${id}`}>

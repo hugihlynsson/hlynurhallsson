@@ -17,6 +17,9 @@ interface Props {
   sections: NavItem[]
 }
 
+// Nothing is interactive, so no JavaScript is sent. See test/build.test.ts
+export const config = { unstable_runtimeJS: false }
+
 export const getStaticPaths: GetStaticPaths = () => ({
   paths: projects.map(({ slug }) => ({ params: { project: slug } })),
   fallback: false,
@@ -47,9 +50,8 @@ const ProjectPage = ({ project, nav, sections }: Props) => {
       description={project.description ?? describe(blocks, project.lang)}
       image={project.thumbnail}
       hasOwnHeading={Boolean(heading)}
+      subNav={<SubNav label="Projects" items={nav} path={path} />}
     >
-      <SubNav items={nav} current={path} />
-
       {hero && <Picture image={hero} alt={title} eager />}
       {heading && <ProjectHeading>{heading}</ProjectHeading>}
 
@@ -62,7 +64,12 @@ const ProjectPage = ({ project, nav, sections }: Props) => {
 
       {section && (
         <>
-          <SubNav items={sections} current={sections[0].href} />
+          <SubNav
+            label="Sections"
+            items={sections}
+            path={path}
+            current={sections[0].href}
+          />
           <Blocks
             blocks={section.blocks}
             lang={section.lang}

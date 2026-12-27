@@ -6,16 +6,16 @@ const items = [
   { href: '/blattblad', label: 'Blatt Blað' },
   { href: '/projects', label: 'Projects' },
   { href: '/works', label: 'Works' },
-  { href: '/catalouges', label: 'Catalogues' },
+  { href: '/catalogues', label: 'Catalogues' },
   { href: '/contact', label: 'Contact' },
 ]
 
 interface Props {
-  path: string
+  path?: string
 }
 
 const Nav = ({ path }: Props) => (
-  <nav className={styles.nav}>
+  <nav className={styles.nav} aria-label="Main">
     <ul>
       <li>
         <Link
@@ -32,7 +32,7 @@ const Nav = ({ path }: Props) => (
           <Link
             href={href}
             className={
-              path === href || path.startsWith(`${href}/`)
+              path === href || path?.startsWith(`${href}/`)
                 ? styles.current
                 : undefined
             }

@@ -4,18 +4,21 @@ import Page from '../components/page'
 import Picture from '../components/picture'
 import { catalogues } from '../content/catalogues'
 import type { SizedImage } from '../lib/image'
-import styles from './catalouges.module.css'
+import styles from './catalogues.module.css'
 
 interface Props {
   images: SizedImage[]
 }
 
+// Nothing is interactive, so no JavaScript is sent. See test/build.test.ts
+export const config = { unstable_runtimeJS: false }
+
 export const getStaticProps: GetStaticProps<Props> = () => ({
   props: { images: catalogues },
 })
 
-const Catalouges = ({ images }: Props) => (
-  <Page path="/catalouges" title="CATALOGUES" image={images[0]}>
+const Catalogues = ({ images }: Props) => (
+  <Page path="/catalogues" title="CATALOGUES" image={images[0]}>
     {images.map((image, i) => (
       <div key={image.src} className={styles.catalogue}>
         <Picture
@@ -28,4 +31,4 @@ const Catalouges = ({ images }: Props) => (
   </Page>
 )
 
-export default Catalouges
+export default Catalogues
