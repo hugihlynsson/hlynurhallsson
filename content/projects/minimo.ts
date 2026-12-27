@@ -4,6 +4,8 @@ import type { Project } from '../types'
 export const minimo: Project = {
   slug: 'minimo',
   title: 'MINIMO',
+  description:
+    'Exhibitions and projects by different artists in Hlynur Hallsson’s studio at Villa Minimo, Hannover, 1997–1999.',
   heading: 'VILLA MINIMO',
   thumbnail: image('/images/projects/minimo/0.jpg'),
   blocks: [
@@ -13,10 +15,12 @@ export const minimo: Project = {
     },
     {
       type: 'text',
+      lang: 'de',
       text: 'Als ich den Preis des Kunstverein Hannover in 1997 bekommen habe war ein Teil davon die kostenlose nützung eines Atelierhauses "Villa Minimo" in Hannover für zwei Jahre. Ich habe mich entschieden dort austellungsprojekte mit verschieden Künstlern zu machen.',
     },
     {
       type: 'text',
+      lang: 'is',
       text: 'Þegar ég hlaut verðlaun Kunstverein Hannover 1997 sem fólu meðal annars í sér afnot af vinnustofu í "Villa Minimo" í Hannover í tvö ár ákvað ég að nýta húsnæðið frekar til sýninga á hinum ýmsu myndlistarmönnum.',
     },
     { type: 'text', text: 'Liebigstrasse 32 A, D-30163 Hannover, Germany' },

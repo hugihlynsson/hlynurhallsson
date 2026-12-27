@@ -4,16 +4,20 @@ import type { Project } from '../types'
 export const pile: Project = {
   slug: 'pile',
   title: 'PILE',
+  description:
+    'Bingur – Haufen – Pile, eight artists building on each other’s work in Hlynur Hallsson’s studio at Barkenhoff, Worpswede, 2002.',
   heading: 'BINGUR - HAUFEN - PILE',
   thumbnail: image('/images/projects/pile/0.gif'),
   hero: image('/images/projects/pile/0.gif'),
   blocks: [
     {
       type: 'text',
+      lang: 'de',
       text: 'ist ein Ausstellungsprojekt des isländischen Künstlers Hlynur Hallsson, der zurzeit als Stipendiat der Künstlerhäuser Worpswede auf dem Barkenhoff arbeitet. Während seines Aufenthaltes hier lädt er insgesamt 8 internationale Künstler - jeweils 2 zur gleichen Zeit - ein, in seinem Atelier eine Arbeit zu realisieren. Die Arbeiten verbleiben dann im Atelier, sodass die folgenden Künstler darauf aufbauen bzw. reagieren können. Untereinander kennen sich diese Künstler noch nicht, alle arbeiten jedoch konzeptuell in je unterschiedlicher Art und Weise. Die Idee des Projektes ist, dass die Künstler sowohl mit ihren Arbeiten als auch persönlich einen Dialog führen können. bingur – haufen – pile beginnt mit der Ausstellungseröffnung am Samstag, den 9.3. um 16.00 Uhr und läuft bis Ende Juni.',
     },
     {
       type: 'text',
+      lang: 'de',
       text: 'Projekt von Hlynur Hallsson in Zusammenarbeit mit den Künstlerhäusern Worpswede',
     },
     {
@@ -32,7 +36,11 @@ export const pile: Project = {
       type: 'text',
       text: '**Eröffnung** am Samstag, 15. Juni um 16 Uhr\nOpening on saturday, june 15th. 2002 at 16.00\nJames Carl (Toronto) + Gunnhildur Hauksdóttir (Reykjavík)',
     },
-    { type: 'text', text: 'Geöffnet ist die Ausstellung nach Vereinbarung' },
+    {
+      type: 'text',
+      lang: 'de',
+      text: 'Geöffnet ist die Ausstellung nach Vereinbarung',
+    },
     { type: 'text', text: 'Hlynur Hallsson Tel. 04792 2816 hallsson@gmx.net' },
     {
       type: 'text',

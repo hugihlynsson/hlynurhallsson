@@ -6,6 +6,8 @@ export const works: Work[] = [
   {
     id: 35,
     title: 'ATTITUDE',
+    description:
+      'European Attitude, a group exhibition with 21 artists from 12 European countries at the Zendai Museum of Modern Art, Shanghai, 2008.',
     thumbnail: image('/images/works/35/0.jpg'),
     blocks: [
       { type: 'title', text: 'European Attitude' },
@@ -49,6 +51,8 @@ export const works: Work[] = [
   {
     id: 34,
     title: 'THIS',
+    description:
+      'Wall texts, video, photographs and paint balls by Hlynur Hallsson at DaLí Gallery, Akureyri, 2007. With an essay by Raimar Stange.',
     thumbnail: image('/images/works/34/0.jpg'),
     blocks: [
       { type: 'title', text: 'ÞETTA - DAS - THIS' },
@@ -58,22 +62,27 @@ export const works: Work[] = [
       },
       {
         type: 'text',
+        lang: 'is',
         text: 'Sýningin samanstendur af spreyji á vegg, myndbandi, stórri ljósmynd með texta, litakúlum og minni textamyndum sem gestir geta tekið með sér.',
       },
       {
         type: 'text',
+        lang: 'is',
         text: 'Litakúlurnar koma frá sýningu sem Hlynur setti upp á Bókasafni Háskólans á Akureyri 2005 en myndbandið er frá þvi í sumar og hægt að sjá það nú þegar á netinu á[Youtube](http://youtube.com/watch?v=Hr7dcL6mp3U). Hlynur hefur verið að vinna með textamyndirnar síðustu ár og nú er væntanleg bók með öllum myndunum. Á sýningunni í DaLí Gallery þekur ein myndin heilan vegg en tvær aðrar eru í stöflum á gólfinu og geta gestir tekið með sér eintak. Hlynur var bæjarlistamaður Akureyrar árið 2005 og gefur nú Akureyringum og öðrum sýningargestum myndir sem hægt er að hengja upp í  til dæmis í eldhúsinu eða svefnherberginu.',
       },
       {
         type: 'text',
+        lang: 'is',
         text: 'Textinn sem Hlynur spreyjar á vegginn í sýningarrýminu er splúnkunýr.\nSýningin í DaLí Gallery stendur til 11. október 2007.',
       },
       {
         type: 'title',
+        lang: 'is',
         text: 'Make words not war! Raimar Stange fjallar um textaverk Hlyns Hallssonar',
       },
       {
         type: 'text',
+        lang: 'is',
         text: 'Það var á seinni hluta tíunda áratugarins sem Hlynur Hallsson sendi mér póstkort frá ýmsum heimshornum. Þar skrifaði hann á íslensku þótt hann vissi mætavel að ég hef alls engan skilning á því tungumáli, en á þeim tíma var skilningsleysið - það að skilja eitthvað ekki – og fagurfræðileg gæði þess aðalmálið í hinni fagurfræðilegu heildarsýn. Slíkt er jú alveg í anda Jóhanns Heinrich Pestallozi, svissneska menntafrömuðarins.  Pestallozi kom einmitt með þá hugmynd að börn ættu að umgangast framandi tungumál til þess að þeim yrði ljóst að maður getur ekki skilið allt, að skilningur manns er takmarkaður. En pólitískar aðstæður hafa undið enn meira upp á sig. Hrottaleg nýfrjálshyggja og miskunnarlaus alþjóðahyggja skilja varla eftir nokkurt rými hvorki fyrir næma íhugun um fagurfræði samtímans né heldur (hugmyndafræðilausa) heimssýn. Þýski rithöfundurinn Hermann Hesse orðaði þetta svona: "Drukknandi syngja engar aríur". Á nýju árþúsundi syngur Hlynur Hallsson heldur engar aríur lengur, nýju textaverkin hans eru að vísu oft enn á mörgum tungumálum, en í því fjöltyngi er minni ráðgáta en lífsmáti hans í alþjóðavæddri fjölþjóðahyggju, sem Hlynur tjáir nú í verkum sínum. Auk þess, en þó reyndar fyrst og fremst, eru textaverk Hlyns Hallssonar með auðþekkjanlegu pólitísku, já, ef ekki árásargjörnu innihaldi. Það er ekki tilviljun að þau minna á nafnlaust veggjarkrot, eins og  þetta hér til dæmis: "BUSH+BLAIRTERROR+FEAR"slagorð sem hinn ungi Íslendingur skrifaði á húsveggi Feneyja á meðan Feneyjartvíæringnum 2005 stóð. Og sýningarrýmið í Charlottenburg í Kaupmannahöfn breyttist árið 2004 beinlínis í pólitískan vettvang með orðunum:',
       },
       {
@@ -82,19 +91,23 @@ export const works: Work[] = [
       },
       {
         type: 'text',
+        lang: 'is',
         text: 'Slagorð gegn nýlendustefnunni sem fylgdi í kjölfar auðvaldsstefnunnar og eins slagorð gegn (Íraks-)stríði eru orðin að lögreglufyrirskipunum sem Sameinuðu þjóðirnar þurfa ekki einu sinni að samþykkja. En Antonio Negri og Michael Hardt benda einmitt á þetta í Empire eða Heimsveldi, áróðursverki sínu gegn alþjóðavæðingunni. Í verkum Hlyns virka slík slagorð egnandi, geta þýtt allt og ekkert. Það er ekkert nema gott um það að segja, því þeim mun spennandi verður myndlistin, einnig þótt slíkt gleymist auðveldlega á tímum nýformalisma í myndlist og innileiksmiðjaðrar málaralistar, svo ekki sé minnst á innprentun mórals og samvisku.',
       },
       {
         type: 'title',
+        lang: 'de',
         text: 'Make words not war!Raimar Stange über die Textarbeiten von Hlynur Hallsson',
       },
       {
         type: 'text',
+        lang: 'de',
         text: 'Einst, in der zweiten Hälfte der 1990er Jahre, hat mir Hlynur Hallsson Postkarten von verschiedenen Orten dieser Welt geschickt, auf denen er isländische Sätze geschrieben hatte – wohl wissend, dass ich dieser Sprache überhaupt nicht mächtig bin. Unverständlichkeit und ihre ästhetische Qualität stand damals auf dem ästhetischen Masterplan, ganz im Sinne von Johann Heinrich Pestallozi, dem schweizerischen Bildungsreformer, der im 18. Jahrhundert bereits vorschlug, Kinder mit einer für sie fremden Sprache zu konfrontieren, damit sie erkennen, dass die Welt nicht gänzlich für sie verständlich sein kann. Doch: Die politische Situation hat sich seit damals rapide verschärft, ein brutaler  Neoliberalismus und die gnadenlose Globalisierung lassen kaum noch einen Platz mehr für feinsinnige Reflexionen über zeitgenössische Ästhetik und (unideologische) Welterkenntnis. In diesem Sinne schrieb schon der deutsche Literat Hermann Hesse: „Ertrinkene singen keine Arien“. Auch Hlynur Hallsson singt im neuen Jahrtausend längst keine „Arien“ mehr, seine neueren Textarbeiten sind zwar oftmals immer noch mehrsprachig, meist in englischer, isländischer und deutscher Sprache, aber diese Mehrsprachigkeit ist weniger erratisch, als jetzt der Ausdruck von (s)einer Lebensweise in einer globalisierten Internationalität. Außerdem und vor allem: Hlynur Hallssons Textarbeiten, die formal nicht zufällig an anonyme Graffitis erinnern, sind jetzt mitunter explizit politischen, ja aggressiven Inhalts:',
       },
       { type: 'text', text: '"BUSH+BLAIRTERROR+FEAR"' },
       {
         type: 'text',
+        lang: 'de',
         text: 'z. B. hat der junge Isländer während der la Biennale di Venezia anno 2005 in Venedig in schwarzer Schrift an diverse Häuserwände geschrieben. Und in einer Ausstellung in Charlottenborg 2004 stand klar und deutlich an einer Wand des konsequent zum politischen Zentrums mutierenden Kunstraumes zu lesen: "WAR IS TERRORISM WITH A BIGGER BUDGET FIGHT TERRORISM WITH ALL POWER".Schriftliche Kampfansagen gegen einen postkapitalistischen Imperialismus, dem der (Irak)Krieg, schon Antonio Negri/Michael Hardt weisen in ihrer Antiglobalisierungsfibel „Empire“ daraufhin, vermeintlich zu bloßen Polizeieinsätzen werden, der die UN dann angeblich nicht mehr zuzustimmen braucht, treten so in Hlynur Hallssons Arbeit an die Stelle irritierender Mehr- und Nichtdeutigkeiten. Gut so, denn spannender Kunst ist , auch wenn neoformalistische Kunst und innerlichkeitsverliebte Malerei dies derzeit mancherorts beinahe vergessen lassen, nicht zuletzt ein moralisches Gewissen eingeschrieben!',
       },
       {
@@ -121,6 +134,9 @@ export const works: Work[] = [
   {
     id: 33,
     title: "SKILDI' ÉG",
+    description:
+      'Group exhibition with 21 artists in Ketilhúsið, Akureyri, 2007, marking 200 years since the birth of the poet Jónas Hallgrímsson.',
+    lang: 'is',
     thumbnail: image('/images/works/33/0.jpg'),
     blocks: [
       { type: 'title', text: "Skyldi' ég vera þetta sjálfur" },
@@ -144,6 +160,8 @@ export const works: Work[] = [
   {
     id: 32,
     title: 'NEW',
+    description:
+      'Solo exhibition by Hlynur Hallsson at Kuckei + Kuckei, Berlin, 2007. With the essay “On the road” by Claudia Rahn.',
     thumbnail: image('/images/works/32/0.jpg'),
     blocks: [
       { type: 'title', text: 'Nýtt - Neu - New' },
@@ -156,10 +174,12 @@ export const works: Work[] = [
       { type: 'title', text: 'Hlynur Hallsson – On the road' },
       {
         type: 'text',
+        lang: 'de',
         text: 'Hlynur Hallson ist immer on the road. Der Isländer ist ein Reisender zwischen den Kontinenten und Kulturen, der aus Interesse an den Menschen den Kontakt und das Gespräch mit seinem Gegenüber sucht. Bei diesen Begegnungen entsteht eine Fülle von Momentaufnahmen, die auch für seinen Fotozyklus „Myndir - Bilder - Pictures“ der Jahre 2000 bis 2005 grundlegend sind. Es handelt sich dabei um Fotografien, die mit einem dreisprachigen Text kombiniert sind. In ihrer Gesamtheit ergeben sie ein „Roadmovie“, der sich aus Hallssons Erlebnissen und Erinnerungen zusammensetzt und wie eine Art Tagebuch funktioniert. Losgelöst von einer chronologischen Ordnung werden in diesem Zyklus Familienszenen mit Fotos von Freunden und fremden Menschen, Aufnahmen unterschiedlicher Landschaften und Orte mit Bildern aus dem internationalen Kunstbetrieb aneinandergereiht. Vor diesem Hintergrund ergibt sich ein bunter, mitunter sehr privater Bilderreigen aus Hallssons Leben, der scheinbar belanglos daherkommt, aber in der Verschränkung mit den Texten eine geradezu unglaubliche Wirkung entfaltet. Zu jedem Foto erzählt uns Hallsson in Isländisch, Deutsch und Englisch eine kurze Geschichte. Diese sprachliche Reihenfolge wird auf allen Arbeiten konsequent durchgehalten und verweist zugleich auf den kommunikativen Horizont des Künstlers. Isländisch ist seine Muttersprache, Deutsch die Sprache seiner zweiten Heimat und Englisch eine Weltsprache. Spätestens hier zeigt sich deutlich, welche essentielle Rolle Sprache und Kommunikation im Werk des Isländers spielen. Hallssons Geschichten, die lediglich aus einfachen Haupt- und Nebensätzen bestehen, erreichen uns unmittelbar und wirken sofort.',
       },
       {
         type: 'text',
+        lang: 'de',
         text: 'Dieser Effekt hängt vor allem mit der Art, wie sich der Künstler uns mitteilt, zusammen. So beginnt er beispielsweise die Geschichte über eine Ballonfahrt mit seinem Sohn Hugi, der diese Fahrt anläßlich seines 10. Geburtstages geschenkt bekommen hat, vollkommen harmlos. Doch die Erzählung nimmt eine Wendung und verliert an Leichtigkeit, als der Künstler für einen Augenblick an das Buch „Liebeswahn“ von Ian McEwan denken muß, in dem es ebenfalls um eine Ballonfahrt geht, die allerdings nicht gut endet. Die Möglichkeit des Absturzes und das Buch, das den Künstler daran erinnert - es ist gerade diese minimale Verschiebung im Zusammenhang mit der Erzählung, welche die Geschichte aus ihrer Banalität und Alltäglichkeit herausrückt. Einfachheit und Komplexität zeichnet nicht nur diese Geschichte aus. Die Ambiguität zieht sich wie eine Konstante durch den gesamten Zyklus und taucht auch in der Arbeit auf, die den Innenhof des Messegebäudes der Art Basel zeigt. Bei schönem Wetter versammeln sich dort viele Besucher. Es ist ein kommunikativer Ort. Doch wer käme, wenn nicht Hallsson, auf die Idee, die Plauderei der Menschen mit der Geräuschkulisse eines Vogelfelsens zu vergleichen? Für den Künstler scheint dieser Vergleich nahe zu liegen, für uns hingegen offenbart er die Grenzen unserer Wahrnehmung, ermöglicht uns aber gleichzeitig unseren Horizont zu erweitern. Hallssons Geschichten haben etwas Referentielles. Sie sagen uns etwas über ihn als Menschen und seine Sicht auf die Dinge. Vielleicht muß man aus Island kommen, um die Welt so wie er zu sehen.',
       },
       { type: 'text', text: 'Claudia Rahn' },
@@ -183,6 +203,9 @@ export const works: Work[] = [
   {
     id: 31,
     title: 'GLAUBEN UND WISSEN',
+    description:
+      'Glauben und Wissen (Belief and Knowledge), a group exhibition with 12 artists at Galerie der Künstler, Munich, 2006.',
+    lang: 'de',
     label: 'glauben',
     thumbnail: image('/images/works/31/0.jpg'),
     blocks: [
@@ -267,6 +290,9 @@ export const works: Work[] = [
   {
     id: 30,
     title: 'PREVIEW',
+    description:
+      'Preview of the group exhibition Glauben und Wissen (Belief and Knowledge) at Kunstverein Via 113, Hildesheim, 2006.',
+    lang: 'de',
     thumbnail: image('/images/works/30/0.jpg'),
     blocks: [
       { type: 'title', text: 'GLAUBEN UND WISSEN - preview' },
@@ -295,6 +321,9 @@ export const works: Work[] = [
   {
     id: 29,
     title: 'NEUE KUNST',
+    description:
+      'Neue Kunst in alten Gärten (New Art in Old Gardens), a group exhibition in the manor parks of Lenthe, Germany, 2006.',
+    lang: 'de',
     thumbnail: image('/images/works/29/0.jpg'),
     blocks: [
       { type: 'title', text: 'NEUE KUNST IN ALTEN GÄRTEN' },
@@ -320,6 +349,9 @@ export const works: Work[] = [
   {
     id: 36,
     title: 'WM',
+    description:
+      'World Cup for All, a performance by Hlynur Hallsson that invited up to 2,000 people to play football together in the AWD Arena, Hannover, 2006.',
+    lang: 'de',
     thumbnail: image('/images/works/36/0.jpg'),
     blocks: [
       { type: 'title', text: 'HM FYRIR ALLA – WM FÜR ALLE - WC FOR ALL' },
@@ -377,46 +409,61 @@ export const works: Work[] = [
   {
     id: 28,
     title: 'PICTURES',
+    description:
+      '14 photographs with texts in Icelandic, German and English by Hlynur Hallsson at Jónas Viðar Gallery, Akureyri, 2006.',
     thumbnail: image('/images/works/28/0.jpg'),
     blocks: [
       { type: 'title', text: 'MYNDIR - BILDER - PICTURES' },
       { type: 'text', text: '04.03. - 25.03.2006' },
-      { type: 'text', text: 'OPNUN LAUGARDAGINN 04.03.2006 KLUKKAN 14' },
       {
         type: 'text',
+        lang: 'is',
+        text: 'OPNUN LAUGARDAGINN 04.03.2006 KLUKKAN 14',
+      },
+      {
+        type: 'text',
+        lang: 'is',
         text: 'OPIÐ FÖSTUDAGA OG LAUGARDAGA KLUKKAN 13-18 OG SAMKVÆMT SAMKOMULAGI\nJÓNAS VIÐAR GALLERY // KAUPANGSSTRÆTI 12 // IS - 600 AKUREYRI // +354 8665021 // jvs@jvs.is // Jónas Viðar Gallery',
       },
       {
         type: 'text',
+        lang: 'is',
         text: 'Hlynur Hallsson opnar sýninguna MYNDIR - BILDER - PICTURES í Jónas Viðar Gallery á Akureyri laugardaginn 4. mars klukkan 14.',
       },
       {
         type: 'text',
+        lang: 'is',
         text: 'Hlynur sýnir hér 14 textaljósmyndir sem eru nokkurskonar dagbók eða myndaalbúm. Myndirnar eru af hversdagslegum hlutum sem eru ef til vill ekki hversdagslegir og textarnir eru hugleiðingar um hlutina eins og þeir eru ef til vill þá stundina. Hlynur byrjaði a þessari myndröð með sýningu í Nýlistasafninu 2003 og hefur haldið henni áfram síðan og sýnt úr henni í Sojo gallery í Kumamoto í Japan, Galleri 21 í Malmö í Svíþjóð, Galerie Robert Drees í Hannover í Þýskalandi og ash gallerí í Varmahlíð svo einhverjir staðir séu nefndir. Þetta er þó í fyrsta skipti sem flestar þessara mynda eru sýndar á Íslandi.',
       },
       { type: 'title', text: 'Hlynur Hallsson – On the road' },
       {
         type: 'text',
+        lang: 'de',
         text: 'Hlynur Hallson ist immer on the road. Der Isländer ist ein Reisender zwischen den Kontinenten und Kulturen, der aus Interesse an den Menschen den Kontakt und das Gespräch mit seinem Gegenüber sucht. Bei diesen Begegnungen entsteht eine Fülle von Momentaufnahmen, die auch für seinen Fotozyklus „Myndir - Bilder - Pictures“ der Jahre 2000 bis 2005 grundlegend sind.',
       },
       {
         type: 'text',
+        lang: 'de',
         text: 'Es handelt sich dabei um Fotografien, die mit einem dreisprachigen Text kombiniert sind. In ihrer Gesamtheit ergeben sie ein „Roadmovie“, der sich aus Hallssons Erlebnissen und Erinnerungen zusammensetzt und wie eine Art Tagebuch funktioniert. Losgelöst von einer chronologischen Ordnung werden in diesem Zyklus Familienszenen mit Fotos von Freunden und fremden Menschen, Aufnahmen unterschiedlicher Landschaften und Orte mit Bildern aus dem internationalen Kunstbetrieb aneinandergereiht. Vor diesem Hintergrund ergibt sich ein bunter, mitunter sehr privater Bilderreigen aus Hallssons Leben, der scheinbar belanglos daherkommt, aber in der Verschränkung mit den Texten eine geradezu unglaubliche Wirkung entfaltet.',
       },
       {
         type: 'text',
+        lang: 'de',
         text: 'Zu jedem Foto erzählt uns Hallsson in Isländisch, Deutsch und Englisch eine kurze Geschichte. Diese sprachliche Reihenfolge wird auf allen Arbeiten konsequent durchgehalten und verweist zugleich auf den kommunikativen Horizont des Künstlers. Isländisch ist seine Muttersprache, Deutsch die Sprache seiner zweiten Heimat und Englisch eine Weltsprache. Spätestens hier zeigt sich deutlich, welche essentielle Rolle Sprache und Kommunikation im Werk des Isländers spielen.',
       },
       {
         type: 'text',
+        lang: 'de',
         text: 'Hallssons Geschichten, die lediglich aus einfachen Haupt- und Nebensätzen bestehen, erreichen uns unmittelbar und wirken sofort. Dieser Effekt hängt vor allem mit der Art, wie sich der Künstler uns mitteilt, zusammen. So beginnt er beispielsweise die Geschichte über eine Ballonfahrt mit seinem Sohn Hugi, der diese Fahrt anläßlich seines 10. Geburtstages geschenkt bekommen hat, vollkommen harmlos. Doch die Erzählung nimmt eine Wendung und verliert an Leichtigkeit, als der Künstler für einen Augenblick an das Buch „Liebeswahn“ von Ian McEwan denken muß, in dem es ebenfalls um eine Ballonfahrt geht, die allerdings nicht gut endet.',
       },
       {
         type: 'text',
+        lang: 'de',
         text: 'Die Möglichkeit des Absturzes und das Buch, das den Künstler daran erinnert - es ist gerade diese minimale Verschiebung im Zusammenhang mit der Erzählung, welche die Geschichte aus ihrer Banalität und Alltäglichkeit herausrückt. Einfachheit und Komplexität zeichnet nicht nur diese Geschichte aus. Die Ambiguität zieht sich wie eine Konstante durch den gesamten Zyklus und taucht auch in der Arbeit auf, die den Innenhof des Messegebäudes der Art Basel zeigt. Bei schönem Wetter versammeln sich dort viele Besucher. Es ist ein kommunikativer Ort. Doch wer käme, wenn nicht Hallsson, auf die Idee, die Plauderei der Menschen mit der Geräuschkulisse eines Vogelfelsens zu vergleichen? Für den Künstler scheint dieser Vergleich nahe zu liegen, für uns hingegen offenbart er die Grenzen unserer Wahrnehmung, ermöglicht uns aber gleichzeitig unseren Horizont zu erweitern.',
       },
       {
         type: 'text',
+        lang: 'de',
         text: 'Hallssons Geschichten haben etwas Referentielles. Sie sagen uns etwas über ihn als Menschen und seine Sicht auf die Dinge. Vielleicht muß man aus Island kommen, um die Welt so wie er zu sehen.',
       },
       { type: 'text', text: 'Claudia Rahn, Hannover' },
@@ -459,25 +506,30 @@ export const works: Work[] = [
   {
     id: 27,
     title: 'AGAIN',
+    description:
+      'Exhibition by Hlynur Hallsson for the tenth anniversary of Gallerí + in Akureyri, 2006. With an essay by Raimar Stange.',
     thumbnail: image('/images/works/27/0.jpg'),
     blocks: [
       { type: 'title', text: 'AFTUR - WIEDER - AGAIN' },
       { type: 'text', text: '18.02. - 05.03.2006' },
       {
         type: 'text',
+        lang: 'is',
         text: 'OPNUN LAUGARDAGINN 18.02.2006 KLUKKAN 16\nOPIÐ LAUGARDAGA OG SUNNUDAGA KLUKKAN 14-17 OG SAMKVÆMT SAMKOMULAGI',
       },
-      { type: 'text', text: 'GALLERÍ + 10 ÁRA 1996-2006' },
+      { type: 'text', lang: 'is', text: 'GALLERÍ + 10 ÁRA 1996-2006' },
       {
         type: 'text',
         text: 'JORIS RADEMAKER / GUÐRÚN PÁLÍNA GUÐMUNDSDÓTTIR\nGALLERÍ +\nBREKKUGÖTU 35\nIS - 600 AKUREYRI\nGALLERIPLUS@INTERNET.IS\n+354 462 7818',
       },
       {
         type: 'text',
+        lang: 'is',
         text: 'Hlynur Hallsson opnar sýninguna AFTUR - WIEDER - AGAIN í Gallerí + á Akureyri laugardaginn 18. febrúar klukkan 16. Þetta er tíu ára afmælissýning gallerísins sem þá Joris Rademaker og Guðrún Pálína Guðmundsdóttir hafa rekið frá febrúar 1996. Hlynur setti einmitt upp opnunarsýninguna og er nú mættur aftur til að halda uppá afmælið.',
       },
       {
         type: 'text',
+        lang: 'is',
         text: 'Hlynur Hallsson var bæjarlistamaður Akureyrar 2005 og þetta er þriðja sýningin af fjórum sem hann setur upp í bænum sem þakklætisvott fyrir útnefninguna.  Sú fjórða og síðasta verður í Jónas Viðar Gallerí í Listagilinu og opnar hún föstudaginn 3. mars 2006 og heitir sú sýning "Myndir - Bilder - Pictures". Hlynur hlaut tveggja ára listamannalaun á þessu ári.',
       },
       { type: 'text', text: 'Make words not war!' },
@@ -506,20 +558,24 @@ export const works: Work[] = [
       { type: 'text', text: 'Make words not war!' },
       {
         type: 'text',
+        lang: 'de',
         text: 'Raimar Stange über die Textarbeiten von Hlynur Hallsson',
       },
       {
         type: 'text',
+        lang: 'de',
         text: 'Einst, in der zweiten Hälfte der 1990er Jahre, hat mir Hlynur Hallsson Postkarten von verschiedenen Orten dieser Welt geschickt, auf denen er isländische Sätze geschrieben hatte – wohl wissend, dass ich dieser Sprache überhaupt nicht mächtig bin. Unverständlickeit und ihre ästhetische Qualität stand damals auf dem ästhetischen Masterplan, ganz im Sinne von Johann Heinrich Pestallozi, dem schweizerischen Bildungsreformer, der im 18. Jahrhundert bereits vorschlug, Kinder mit einer für sie fremden Sprache zu konfrontieren, damit sie erkennen, dass die Welt nicht gänzlich für sie verständlich sein kann. Doch: Die politische Situation hat sich seit damals rapide verschärft, ein brutaler  Neoliberalismus und die gnadenlose Globalisierung lassen kaum noch einen Platz mehr für feinsinnige Reflexionen über zeitgenössische Ästhetik und (unideologische) Welterkenntnis. In diesem Sinne schrieb schon der deutsche Literat Hermann Hesse: „Ertrinkene singen keine Arien“. Auch Hlynur Hallsson singt im neuen Jahrtausend längst keine „Arien“ mehr, seine neueren Textarbeiten sind zwar oftmals immer noch mehrsprachig, meist in englischer, isländischer und deutscher Sprache, aber diese Mehrsprachigkeit ist weniger erratisch, als jetzt der Ausdruck von (s)einer Lebensweise in einer globalisierten Internationalität.',
       },
       {
         type: 'text',
+        lang: 'de',
         text: 'Außerdem und vor allem: Hlynur Hallssons Textarbeiten, die formal nicht zufällig an anonyme Graffitis erinnern, sind jetzt mitunter explizit politischen, ja aggressiven Inhalts:',
       },
       { type: 'text', text: '„Bush + Blair' },
       { type: 'text', text: 'Terror + Fear“' },
       {
         type: 'text',
+        lang: 'de',
         text: 'z. B. hat der junge Isländer während der la Biennale di Venezia anno 2005 in Venedig in schwarzer Schrift an diverse Häuserwände geschrieben. Und in einer Ausstellung in Charlottenborg 2004 stand klar und deutlich an einer Wand des konsequent zum politischen Zentrums mutierenden Kunstraumes zu lesen: „War is terrorism with a bigger budgetFight terrorism with all power“.Schriftliche Kampfansagen gegen einen postkapitalistischen Imperialismus, dem der (Irak)Krieg, schon Antonio Negri/Michael Hardt weisen in ihrer Antiglobalisierungsfibel „Empire“ daraufhin, vermeintlich zu bloßen Polizeieinsätzen werden, der die UN dann angeblich nicht mehr zuzustimmen braucht, treten so in Hlynur Hallssons Arbeit an die Stelle irritierender Mehr- und Nichtdeutigkeiten. Gut so, denn spannender Kunst ist , auch wenn neoformalistische Kunst und innerlichkeitsverliebte Malerei dies derzeit mancherorts beinahe vergessen lassen, nicht zuletzt ein moralisches Gewissen eingeschrieben!',
       },
       { type: 'image', image: image('/images/works/27/0.jpg') },
@@ -535,6 +591,8 @@ export const works: Work[] = [
   {
     id: 26,
     title: 'COLORS',
+    description:
+      'Five coloured windows by Hlynur Hallsson in the library lounge of the University of Akureyri, 2005.',
     thumbnail: image('/images/works/26/0.jpg'),
     blocks: [
       { type: 'title', text: 'Litir - Farben - Colors' },
@@ -548,10 +606,12 @@ export const works: Work[] = [
       { type: 'text', text: 'Open all weekdays 8-18 and on Saturdays 12-15' },
       {
         type: 'text',
+        lang: 'is',
         text: 'Verkið sem Hlynur hefur gert sérstaklega fyrir setustofu bókasafns háskólans samanstendur af fimm lituðum gluggum setustofunnar sem gestir geta horft í gegnum í Norðurátt. Fólk getur upplifað þau áhrif sem litirnir hafa á okkur og velt fyrir sér merkingu litanna.\nSamkvæmt litafræði á hvert okkar sinn lit. Með því að leggja saman fæðingardag, mánuð og fæðingarár og leggja svo saman eintölurnar er hægt að finna tölu hvers og eins. Til dæmis 25.09.1968 2+5+0+9+1+9+6+8=40 og 4+0=4 og liturinn er: grænn.',
       },
       {
         type: 'text',
+        lang: 'is',
         text: '1. Rauður. (Red) Jörð, Klofið og niður. Ég er sterkur og fullur af hugrekki og vegna vel í öllu sem ég geri. Átt: Suður\n2. Appelsínugulur. (Orange) Kynhvötin, neðan nafla. Ég losa um gleðin. Ég er lifandi og mér líður vel. Eins og við hugsum erum við.\n3. Gulur. (Yellow) Sólarplexus, okustöðin, taka inn áhrif, neðan við bringubein. Hugmyndaflæði til mín. Mér finnst ég endurnýjaður. Átt: Austur\n4. Grænn. (Green) Hjartastöðin, alltaf á hreyfingu. Bringa og hjarta. Ég er ungur og frjáls, líf mitt er rétt að byrja. Allar áttir\n5. Ljósblár. (Turquoise) Frelsi, tjáning, hálsinn, himinn. Ég er frjáls í friði og innblástur flæðir til mín.\n6. Blár (Indigo). Draumar, innsæið, enni og ofar. Sögumaður. Ég er kennari og kenni dæmi. Átt: vestur\n7. Fjólublátt. (Violet) Miðlun, hvirfill. Ég fórna mínu fyrir hærri hugmyndir. Ég hef kraft og nota hann af visku.\n8. Magenta. Andlegt. Magenta, endarnir koma saman, sést ekki í prisma. Ást - Fórn og guð. Að elska það litla í því daglega. Hlusta betur á sjálfan sig. Hvernig hefur það áhrif á þig og hvað gerir þú með það. Endurnýja orkuflæðið.\n9. Gull. (Gold) Almætti',
       },
       { type: 'image', image: image('/images/works/26/0.jpg') },
@@ -569,6 +629,8 @@ export const works: Work[] = [
   {
     id: 25,
     title: 'SOJO',
+    description:
+      'Passages to Olymp, an exhibition of media art from Europe at Sojo Gallery, Kumamoto, Japan, 2005.',
     thumbnail: image('/images/works/25/0.jpg'),
     blocks: [
       { type: 'title', text: 'passages to olymp' },
@@ -592,6 +654,8 @@ export const works: Work[] = [
   {
     id: 24,
     title: 'YAMABIKO',
+    description:
+      'Photographs and video by Hlynur Hallsson at the Yamabiko Museum, Mishima, Japan, 2005.',
     thumbnail: image('/images/works/24/0.jpg'),
     blocks: [
       { type: 'image', image: image('/images/works/24/0.jpg') },
@@ -602,6 +666,8 @@ export const works: Work[] = [
   {
     id: 23,
     title: 'ROAD MOVIES',
+    description:
+      'Road movies by Hlynur Hallsson, an exhibition at Gallerí ash, Varmahlíð, Iceland.',
     thumbnail: image('/images/works/23/0.jpg'),
     blocks: [
       { type: 'title', text: 'vegamyndir - roadmovies' },
@@ -617,6 +683,8 @@ export const works: Work[] = [
   {
     id: 22,
     title: 'SOCKER',
+    description:
+      'Football, from the project BUSH+BLAIR by Hlynur Hallsson in the Giardini during the Venice Biennale, 2005.',
     thumbnail: image('/images/works/22/0.jpg'),
     blocks: [
       { type: 'title', text: 'Fótbolti-Fussball-Soccer' },
@@ -632,6 +700,8 @@ export const works: Work[] = [
   {
     id: 21,
     title: 'LA BINNALE',
+    description:
+      'BUSH+BLAIR, a project by Hlynur Hallsson in the Giardini during the Venice Biennale, 2005.',
     thumbnail: image('/images/works/21/0.jpg'),
     blocks: [
       { type: 'title', text: 'la Biennale di Venezia' },
@@ -648,6 +718,8 @@ export const works: Work[] = [
   {
     id: 20,
     title: 'NOW',
+    description:
+      'Exhibition by Hlynur Hallsson at Galerie Robert Drees, Hannover, 2005.',
     thumbnail: image('/images/works/20/0.jpg'),
     blocks: [
       { type: 'title', text: 'NÚNA - JETZT - NOW' },
@@ -675,6 +747,9 @@ export const works: Work[] = [
   {
     id: 19,
     title: 'JUST',
+    description:
+      'Exhibition by Hlynur Hallsson at Galleri 21, Malmö, on communication, language and the reactions to his work in Marfa, Texas.',
+    lang: 'sv',
     thumbnail: image('/images/works/19/0.jpg'),
     blocks: [
       { type: 'title', text: 'BARA - BLOSS - JUST' },
@@ -712,6 +787,7 @@ export const works: Work[] = [
       },
       {
         type: 'text',
+        lang: 'en',
         text: '”The Axis of Evil is North Korea, Iraq and Iran” och “Osama bin Laden is the top terrorist. George W. Bush is a good leader. And Iceland is not a banana republic”',
       },
       {
@@ -744,6 +820,8 @@ export const works: Work[] = [
   {
     id: 18,
     title: 'CHARLOTTENBERG',
+    description:
+      'Wall texts by Hlynur Hallsson at the Charlottenborg autumn exhibition, Copenhagen, 2004.',
     thumbnail: image('/images/works/18/0.jpg'),
     blocks: [
       { type: 'image', image: image('/images/works/18/0.jpg') },
@@ -757,6 +835,8 @@ export const works: Work[] = [
   {
     id: 17,
     title: 'ART FORUM',
+    description:
+      'Wall text about German politicians by Hlynur Hallsson at Art Forum Berlin, 2004.',
     label: 'artforum',
     thumbnail: image('/images/works/17/0.jpg'),
     blocks: [{ type: 'image', image: image('/images/works/17/0.jpg') }],
@@ -764,6 +844,8 @@ export const works: Work[] = [
   {
     id: 16,
     title: 'SET',
+    description:
+      'SET – A Studio Report, a group exhibition of artists represented by Kuckei + Kuckei, Berlin, 2004.',
     thumbnail: image('/images/works/16/0.jpg'),
     blocks: [
       { type: 'title', text: 'set' },
@@ -781,14 +863,16 @@ export const works: Work[] = [
         type: 'text',
         text: 'Kuckei + Kuckei\nLinienstraße 158\nD-10115 Berlin\nTel.:   +49 - 30 - 883 43 54\nFax:    +49 - 30 - 886 83 244',
       },
-      { type: 'text', text: 'SET - Ein Werkstattbericht' },
-      { type: 'text', text: '11. Juni bis 30. Juli 2004' },
+      { type: 'text', lang: 'de', text: 'SET - Ein Werkstattbericht' },
+      { type: 'text', lang: 'de', text: '11. Juni bis 30. Juli 2004' },
       {
         type: 'text',
+        lang: 'de',
         text: 'Die Ausstellung "SET - Ein Werkstattbericht" zeigt Arbeiten von Künstlern der Galerie Kuckei + Kuckei. Zu sehen sind sowohl einzelne abgeschlossene Arbeiten, als auch vorläufiges, eher skizzenhaftes Material. Nicht zuletzt durch die Art der Präsentation steht hierbei das untersuchende Element im Vordergrund. Die Ausstellung zeigt manches was einer öffentlichen Ausstellung normalerweise vorenthalten bliebe. Hierbei reicht das Spektrum von der Zeichnung über Collage, Malerei, Fotografie, Computeranimation und Farbausdruck, bis zu Graffiti und Holzobjekt.',
       },
       {
         type: 'text',
+        lang: 'de',
         text: 'Beteiligte Künstler: Ingmar Alge, Oliver van den Berg, Anne Berning, Joseph Biel, Hlynur Hallsson, Jörg Lange, Michael Laube, Lois Renner, Gösta Röver, Matten Vogel, Gerhard Winkler',
       },
       {
@@ -802,6 +886,8 @@ export const works: Work[] = [
   {
     id: 15,
     title: 'VON 12',
+    description:
+      'A series of framed maps by Hlynur Hallsson, with regions such as Aceh and the Basque Country drawn as separate countries.',
     thumbnail: image('/images/works/15/0.gif'),
     blocks: [
       { type: 'image', image: image('/images/works/15/0.gif') },
@@ -813,6 +899,9 @@ export const works: Work[] = [
   {
     id: 14,
     title: 'KARTOGRAFEN',
+    description:
+      'Die Sehnsucht des Kartografen (The Cartographer’s Longing), a group exhibition at Kunstverein Hannover, 2003–2004.',
+    lang: 'de',
     thumbnail: image('/images/works/14/0.jpeg'),
     blocks: [
       { type: 'title', text: 'KARTOGRAFEN' },
@@ -843,6 +932,8 @@ export const works: Work[] = [
   {
     id: 13,
     title: 'SWIM',
+    description:
+      'Hugi was right, a story in Icelandic, German and English by Hlynur Hallsson about a trip to the swimming pool.',
     thumbnail: image('/images/works/13/0.jpeg'),
     blocks: [
       { type: 'title', text: 'Sund - Swim - Swimmen' },
@@ -852,10 +943,12 @@ export const works: Work[] = [
       },
       {
         type: 'text',
+        lang: 'is',
         text: 'Eftir sundferð í Fössebad förum við í heimsókn til Kwan Ho og Michaels. Við borðum ljúffengt salat á svölunum og svo fara Hugi og Lóa ásamt Piu Mariu og Söru á leikvöllinn með stóru rólunum. Eftir smá stund kemur Hugi hlaupandi til baka greinilega handleggsbrotinn. Michael skutlar okkur á næsta sjúkrahús og Hugi bendir mér á að þetta hefði aldrei gerst hefðum við farið í Stadionbad eins og hann vildi.',
       },
       {
         type: 'text',
+        lang: 'de',
         text: 'Nach dem Schwimmen in Fössebad besuchen wir Kwan Ho und Michael. Wir essen leckeren Salat auf dem Balkon und dann gehen Hugi und Loa mit Pia Maria und Sara auf den Spielplatz mit den grossen Schaukeln. Nach einer kurzen Zeit kommt Hugi laufend zurück, ganz deutlich mit gebrochenem Arm. Michael bringt uns zum nächsten Krankenhaus und Hugi sagt zu mir, dass das nie passiert wäre, wenn wir zum Stadionbad gegangen wären, wie er wollte.',
       },
       {
@@ -870,6 +963,8 @@ export const works: Work[] = [
   {
     id: 12,
     title: 'KETILHÚS',
+    description:
+      'Wall text, video and photographs by Hlynur Hallsson in Ketilhúsið, Akureyri.',
     thumbnail: image('/images/works/12/0.jpeg'),
     blocks: [
       { type: 'image', image: image('/images/works/12/0.jpeg') },
@@ -881,6 +976,8 @@ export const works: Work[] = [
   {
     id: 11,
     title: 'MOVIES',
+    description:
+      'Video stills with everyday stories in Icelandic, German and English by Hlynur Hallsson.',
     thumbnail: image('/images/works/11/0.jpeg'),
     blocks: [
       { type: 'title', text: 'BÍÓ - KINO - MOVIES' },
@@ -893,10 +990,12 @@ export const works: Work[] = [
       },
       {
         type: 'text',
+        lang: 'is',
         text: 'Á 1. maí er ótrúlega gott veður og ég hjóla yfir Leine að Faust til að taka myndir. Þar er fólk ekki beint að mótmæla heldur meira svona að skemmta sér og í sólbaði. Enda gott að liggja í grasinu. Kúrdarnir eru duglegastir að krefjast bættra kjarta á þessum alþjóðlega baráttudegi verkalýðsins, ég slæst í hóp þeirra á Klagesmarkt.',
       },
       {
         type: 'text',
+        lang: 'de',
         text: 'Am 1. Mai ist supergutes Wetter und ich fahre Rad über die Leine zum Faust, um Fotos zu machen. Dort sind die Leute nicht gerade am demonstrieren. Sie unterhalten sich eher und liegen in der Sonne. Das ist auch wunderbar, auf dem Rasen zu liegen. Die Kurden sind am fleißigsten zu demonstrieren an diesem internationalen Arbeitertag. Ich gehe mit am Klagesmarkt.',
       },
       {
@@ -911,10 +1010,12 @@ export const works: Work[] = [
       },
       {
         type: 'text',
+        lang: 'is',
         text: 'Það er haust og frábært veður svo við förum, í Mývatnssveit og böðum okkur í bláa lóninu í Bjarnarflagi. Það er frábært að buslar þarna og Lóa og Hugi byggja sandksatala og stýflu á ströndinni. Það slást nokkrir franskir ferðamenn í hópinn og sennilega líka Hollendingar. Á eftir ætlum við í sund en þá er búið að loka sundlauginni.',
       },
       {
         type: 'text',
+        lang: 'de',
         text: 'Es ist Herbst, das Wetter ist gut, und wir fahren an den Myvatn-See und baden in der blauen Lagune in Bjarnarflag. Da kann man toll planschen, Loa und Hugi bauen Sandburgen und Dämme am Strand. Ein paar französische Touristen machen mit und wohl auch ein paar Holländer. Hinterher wollen wir schwimmen gehen, aber da hat das Schwimmbad zugemacht.',
       },
       {
@@ -929,10 +1030,12 @@ export const works: Work[] = [
       },
       {
         type: 'text',
+        lang: 'is',
         text: 'Þetta er Leó, hundur Láru og Ingu. Friðrik Haukur er samt sennilaga duglegastur að fara með hann út að ganga og Angelika gengur einnig með hann. Haukur kallar hann reyndar Leó Trotski og uppáhaldsstellingin hans er á bakinu á teppinu í stofunni þegar sólin skín inn um gluggann.',
       },
       {
         type: 'text',
+        lang: 'de',
         text: 'Das ist Leo, der Hund von Laura und Inga. Fridrik Haukur ist aber wohl am fleißigsten, mit ihm ´rauszugehen, Angelika macht das auch manchmal. Übrigens nennt Fridrik ihn Trotzki, und seine Lieblingsposition ist, auf dem Rücken im Wohnzimmer zu liegen, wenn dieSonne durchs Fenster scheint.',
       },
       {
@@ -947,10 +1050,12 @@ export const works: Work[] = [
       },
       {
         type: 'text',
+        lang: 'is',
         text: 'Við gáfum Huga flugferð með loftbelg í 10 ára afmælisgjöf. Kristín er frekar lofthrædd og Lóa Aðalheiður full ung svo ég fer með honum. Það er frábært veður og við fljúgum rólega yfir. Það er gaman að sjá borgina svona að ofan og á Schützenplatz er vorhátíðin í gangi. Mér verður samt augnablik hugsað til bókarinnar “Eilífrar ástar” eftir Ian McEwan um loftbelgsferð sem endar ekki sérlaga vel.',
       },
       {
         type: 'text',
+        lang: 'de',
         text: 'Hugi bekam zum 10. Geburtstag eine Fahrt im Heißluftballon geschenkt. Kristin ist nicht schwindelfrei, und Loa Adalheidur ist noch zu jung, also fliege ich mit ihm. Das Wetter ist toll und wir schweben langsam dahin. Es ist schön, die Stadt von oben zu sehen, und auf dem Schützenplatz ist gerade das Schützenfest. Ich denke aber einen Augenblick an das Buch „Liebeswahn” von Ian McEwan, wo es um eine Ballonfahrt geht, die nicht sehr gut endet.',
       },
       {
@@ -965,10 +1070,12 @@ export const works: Work[] = [
       },
       {
         type: 'text',
+        lang: 'is',
         text: 'Um veturinn hugsaði ég mér gott til glóðarinnar því ég hélt að það yrði hægt að synda í þessu vatni um vorið. En þegar fór að vora kom svona græn slíkja yfir vatnið og vonlaust að synda í því. En það var allt í lagi því græni liturinn var svo ótrúlega fallegur að ég stóð bara agndofa og horfði á hann. Það var eins og hann lýsti upp skóginn.',
       },
       {
         type: 'text',
+        lang: 'de',
         text: 'Im Winter freute ich mich darauf, im Frühjahr in diesem See zu schwimmen. Aber im Frühling kam grüne Entengrütze auf das Wasser und es war hoffnungslos, darin zu schwimmen. Aber das war ganz in Ordnung; die grüne Farbe war so unglaublich schön, dass ich nur da stand und fasziniert war. Es war, als ob sie den ganzen Wald erleuchtete.',
       },
       {
@@ -983,10 +1090,12 @@ export const works: Work[] = [
       },
       {
         type: 'text',
+        lang: 'is',
         text: 'Þetta er Lóa Aðalheiður Kristínardóttir. Hún verður bráðum fimm og hálfs. Henni finnst mínimalismi mjög skemmtilegur. Hér stendur hún einmitt í einu af 15 steinsteipuverkum  eftir Donald Judd við Chinati stofnunina í Marfa í Texas og horfir á nokkur önnur svipuð. Allrabest finnsthenni samt ljósaverkiðverkið hans Dans Flavins, án titils. Það er flott.',
       },
       {
         type: 'text',
+        lang: 'de',
         text: 'Das ist Loa Adalheidur Kristinardottir. Sie wird bald fünfeinhalb. Sie findet Minimalismus sehr lustig. Hier steht sie gerade in einer von 15 Betonarbeiten von Doanld Judd bei der Chinati Foundation in Marfa, Texas und sieht sich noch ein Paar ähnliche an. Am allerliebsten mag sie aber die Lichtarbeit, ohne Titel, von Dan Flavin. Die ist echt cool.',
       },
       {
@@ -998,6 +1107,8 @@ export const works: Work[] = [
   {
     id: 10,
     title: 'USA - EEU',
+    description:
+      'Wall texts by Hlynur Hallsson at the Chinati Foundation in Marfa, Texas, 2002, and the debate they caused about politics and free speech.',
     label: 'usa-eeu',
     thumbnail: image('/images/works/10/0.jpeg'),
     blocks: [
@@ -1139,6 +1250,8 @@ export const works: Work[] = [
   {
     id: 9,
     title: 'THANKS',
+    description:
+      'A public campaign by Hlynur Hallsson in the Gröpelingen district of Bremen, 2002.',
     blocks: [
       { type: 'title', text: 'Takk Danke Thanks' },
       {
@@ -1147,10 +1260,12 @@ export const works: Work[] = [
       },
       {
         type: 'text',
+        lang: 'de',
         text: '**Das Projekt.**\nIn den bisherigen Projekten dieser Reihe entwickelten die Künstlerinnen und Künstler ihre Werke aus den örtlichen Besonderheiten. Der isländische Künstler Hlynur Hallsson verfährt umgekehrt: er infiltriert den Stadtteil in einer öffentlichen Aktion mit zehn Schnappschüssen aus seinem privaten Fotoalbum. An zehn allgemein zugänglichen Orten in Gröpelingen und Walle wird Hlynur Hallsson Kartenständer plazieren, aus dem sich alle Leute bedienen dürfen. Die Karten im Format A5 sind mit einfachen Texten in zehn Sprachen (darunter auch isländisch, türkisch, kurdisch und nigerianisch) versehen. Für jeden Ort gibt es eine eigene Karte. Alle Standplätze werden auf einem begleitenden Poster veröffentlicht. Die Dauer des Projektes wird durch die Nachfrage des Publikums bestimmt: solange der Vorrat reicht! Die Kartenständer können auch skuptural verstanden werden - als eine Plastik, die sich im Laufe des Projektes auflöst und deren Aktionsraum sich in dem Maße erweitert wie sich ihre einzelnen Bestandteile unter sie Menschen verteilen.\n**Eine Karte von Hlynur.** Im Januar1999 habe ich eine Karte von Hlynur erhalten. Sie zeigt in fröhlich-bunten Farben ein beheiztes, sonnenbeschienenes Thermalfreibad in Island. Menschen vergnügen sich im und um das Wasserbecken. Auf die Rückseite hat Hlynur einen Text auf isländisch geschrieben. Kaum etwas ist dabei, das mir verständlich wäre. Dennoch bereitet es mir Freude, daß Hlynur sich die Mühe macht, mir trotz meines vorhersehbaren Unverständnisses etwas in seiner Sprache mitzuteilen.',
       },
       {
         type: 'text',
+        lang: 'de',
         text: 'Bedeutung ist nicht unverrückbar gegeben. Sinnzusammenhänge existieren nicht losgelöst von Ort und Zeit. Sie rekonstruieren sich immer wieder neu in konkreten Akten des Sprechens und des Handelns. An solchen elementaren Lebenserfahrungen und Zusammenhängen setzt Hlynur Hallsson an. Er variiert Elemente der Kommunikation, das meint: Prozesse die Einschlüsse und Aus-schlüsse gleichermaßen produzieren. "Wichtig" heißt eine Postkartenserie, die nach einer Videoarbeit entstand und auf der Menschen in ihrer jeweils eigenen Landessprache (und damit in der Regel auch nur für ihre Landsleute verständlich) ihre brennensten Wünsche mitteilen. "Hier" lautet der Titel einer anderen Arbeit, einer Zeitung die Bilder aus der Heilbronner Stimme mit dreisprachigen Bildunterschriften einer isländischen Tageszeitung kombiniert. Mal klaffen Bild und Text völlig auseinander, mal scheinen sie sich zu ergänzen. Zum "Interview" lud Hallsson Museumsbesucher in Oslo ein, die vor laufender Kamera mit ihm Gespräche führten, die er ausschließlich in isländischer Sprache - und damit für sein Gegenüber zumeist unverständlich - bestritt.\nDer offene Gedankenaustausch kennzeichnet auch das Verhältnis Hlynur Hallssons zu seinen Künstlerkolleginnen und -kollegen. Seinen privaten Wohnraum in Han-nover stellte er ihnen unter dem Label "Kunstraum Wohnraum" schon oft für Aus-stellungen zur Verfügung. "Blatt Blað" heißt das von ihm editierte Kunst- heft im Kleinformat, in dem Künstler unzensiert die Seiten gestalten. "Jeder darf etwas für das Blatt machen" heißt es auf Seite eins. Im Februar erschien die Nr. 38!',
       },
       {
@@ -1166,6 +1281,8 @@ export const works: Work[] = [
   {
     id: 8,
     title: 'THE BALCONY',
+    description:
+      '“Yes” in four languages and three colours, Hlynur Hallsson’s Canadian debut at The Balcony, Toronto, 2001–2002.',
     thumbnail: image('/images/works/8/0.jpeg'),
     blocks: [
       { type: 'title', text: 'The Balcony' },
@@ -1202,15 +1319,19 @@ export const works: Work[] = [
   {
     id: 7,
     title: 'FRIENDS',
+    description:
+      'A photograph with a story in Icelandic, German and English by Hlynur Hallsson about Lóa and her friends, 2001.',
     thumbnail: image('/images/works/7/0.jpeg'),
     blocks: [
       { type: 'title', text: 'Vinir Lóu - Loas Freunde - Loa´s friends' },
       {
         type: 'text',
+        lang: 'is',
         text: 'Þetta er Lóa Aðalheiður Kristínardóttir. Hún verður bráðum fjögra og hálfs. Besti vinur hennar heitir Mika en stundum segjast þau samt alls ekki vera vinir. Hún á marga aðra vini í leikskólanum eins og Alasan, Leonie, Luka og Noru. Lóa segist gjarnan heita Nora og þá má ég ekki kalla hana Lóu. Við Lóa eru líka oftast vinir.',
       },
       {
         type: 'text',
+        lang: 'de',
         text: 'Das ist Loa Adalheidur Kristinardottir. Sie wird bald viereinhalb. Ihr bester Freund heisst Mika, aber manchmal behaupten sie, dass sie gar keine Freunde sind.  Sie hat viele andere Freunde im Kinderladen, wie Alasan, Leonie, Luka und Nora. Loa sagt gerne, dass sie Nora heisst und dann darf ich sie nicht Loa nennen. Loa und ich sind auch meistens Freunde.',
       },
       {
@@ -1226,11 +1347,15 @@ export const works: Work[] = [
   {
     id: 6,
     title: 'VOTE',
+    description: 'Kjósa – Wählen – Vote, a work by Hlynur Hallsson.',
     blocks: [{ type: 'title', text: 'Kjósa - Vählen - Vote' }],
   },
   {
     id: 5,
     title: 'THERE',
+    description:
+      'Around 200 photographs from a German newspaper paired with captions from an Icelandic one, by Hlynur Hallsson, 2001–2002.',
+    lang: 'is',
     thumbnail: image('/images/works/5/0.jpeg'),
     blocks: [
       { type: 'title', text: 'Þar – There – Dort' },
@@ -1250,6 +1375,8 @@ export const works: Work[] = [
   {
     id: 4,
     title: 'HERE',
+    description:
+      'Photographs from a Heilbronn newspaper with captions from an Akureyri one, an installation by Hlynur Hallsson at Kunstverein Heilbronn, 2001.',
     thumbnail: image('/images/works/4/0.jpeg'),
     blocks: [
       { type: 'title', text: 'Hér - Hier - Here' },
@@ -1277,18 +1404,22 @@ export const works: Work[] = [
       { type: 'text', text: 'Hlynur Hallsson' },
       {
         type: 'text',
+        lang: 'de',
         text: 'Der 1968 in Akureyri/Island geborene Hlynur Hallsson untersucht Zusammenhänge verschiedener Orte, verschiedener Kulturen und Landschaften. Die Frage nach den Strukturen der Kommunikation spielt dabei in allen seinen Arbeiten eine herausragende Rolle. Hlynur Hallssons realisisert seine Arbeiten in verschiedenen Medien, von Fotografie, Zeichnung bis hin zu Videos und Aktionen.',
       },
       {
         type: 'text',
+        lang: 'de',
         text: 'Diese Thematik bestimmt auch seine Installation Hér - Hier - Here für den Kunstverein Heilbronn vom (31. März bis 13. Mai 2001). Hier kombiniert Hlynur Hallsson etwa 250 s/w-Fotos aus dem Archiv der "Heilbronner Stimme", der ortsansässigen Tageszeitung, mit Bildunterschriften aus "Dagur" (Der Tag), der Zeitung seiner Heimatstadt Akureyri. Die Untertitel werden jeweils auch ins Englische und Deutsche übersetzt, ein Prinzip, das in vielen seiner Arbeiten Anwendung findet. Diese Praxis weist auf die Form von Mobilität hin, die zu einem wichtigen Anspruch und beinahe auch schon zu einer Gewohnheit in unserer Gesellschaft geworden ist. Die Fotos werden zum Teil in Originalgröße, zum Teil auf Posterformat vergrößert, im Kunstverein Heilbronn gezeigt. Darüber hinaus zeigt Hlynur Hallsson einen Videofilm. In diesem sind Ausschnitte aus verschiedenen Nachrichtensendungen, von CNN bis Eurosport, mit verschiedenen Nachrichtentexten unterlegt. Parallel dazu ist es dem Besucher möglich, sowohl in dem stets aktuellen Exemplar der Heilbronner Stimme oder der isländischen Tageszeitung zu lesen, die während der Ausstellungszeit ausgelegt sind. Darüber hinaus ist eine von Hlynur Hallsson konzipierte und gestaltete Zeitung erschienen.',
       },
       {
         type: 'text',
+        lang: 'de',
         text: 'Die Qualität dieser Arbeit liegt in ihrem starken Ortsbezug. Hlynur Hallsson nähert sich dem Thema mit der für ihn typischen diskreten, fragenden wie präzisen Weise und macht damit auf spezifische Faktoren der Stadt Heilbronn aufmerksam. Zugleich transportiert er durch die Verschiebung der Textebene Informationen aus Island, die beim Besucher "Hier" eine Vorstellung der Situation in Island hervorruft.',
       },
       {
         type: 'text',
+        lang: 'de',
         text: 'Er schärft mit kommunikativen Werkzeugen die Wahrnehmung des Betrachters, dies gilt für die Installation in Heilbronn als exemplarisches Beispiel genauso wie für die in den letzten Jahren entstandenen Arbeiten.',
       },
       { type: 'text', text: 'Matthia Löbke' },
@@ -1299,6 +1430,9 @@ export const works: Work[] = [
   {
     id: 3,
     title: 'QUESTIONS',
+    description:
+      'Photographs with questions to answer online, a work by Hlynur Hallsson for the Max Planck Institute in Hannover, 2000.',
+    lang: 'de',
     thumbnail: image('/images/works/3/0.jpeg'),
     blocks: [
       { type: 'title', text: 'SPURNINGAR - FRAGEN - QUESTIONS' },
@@ -1345,6 +1479,9 @@ export const works: Work[] = [
   {
     id: 2,
     title: 'STREETS',
+    description:
+      'Four panels cut to the shape of Icelandic streets, with postcards of childhood memories, by Hlynur Hallsson, 1998.',
+    lang: 'de',
     thumbnail: image('/images/works/2/0.jpg'),
     blocks: [
       { type: 'title', text: 'GÖTUR - STRASSEN - STREETS' },
@@ -1360,6 +1497,8 @@ export const works: Work[] = [
   {
     id: 1,
     title: 'GÚLP',
+    description:
+      'Gallerí Gúlp, a gallery in a cardboard box, with work by Hlynur Hallsson.',
     thumbnail: image('/images/works/1/0.jpeg'),
     blocks: [
       { type: 'image', image: image('/images/works/1/0.jpeg') },

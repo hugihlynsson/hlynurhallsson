@@ -44,7 +44,7 @@ const ProjectPage = ({ project, nav, sections }: Props) => {
     <Page
       path={path}
       title={heading ?? title}
-      description={describe(blocks)}
+      description={project.description ?? describe(blocks, project.lang)}
       image={project.thumbnail}
       hasOwnHeading={Boolean(heading)}
     >
@@ -53,13 +53,19 @@ const ProjectPage = ({ project, nav, sections }: Props) => {
       {hero && <Picture image={hero} alt={title} eager />}
       {heading && <ProjectHeading>{heading}</ProjectHeading>}
 
-      <Blocks blocks={blocks} imageAlt={title} eagerFirstImage={!hero} />
+      <Blocks
+        blocks={blocks}
+        lang={project.lang}
+        imageAlt={title}
+        eagerFirstImage={!hero}
+      />
 
       {section && (
         <>
           <SubNav items={sections} current={sections[0].href} />
           <Blocks
             blocks={section.blocks}
+            lang={section.lang}
             imageAlt={`${section.label}, ${title}`}
           />
         </>

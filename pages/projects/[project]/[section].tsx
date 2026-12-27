@@ -54,7 +54,8 @@ const SectionPage = ({ project, section, nav, sections }: Props) => {
       path={path}
       title={title}
       description={
-        describe(section.blocks) ??
+        section.description ??
+        describe(section.blocks, section.lang) ??
         `${section.label} in ${project.title}, a project by Hlynur Hallsson.`
       }
       image={firstImage(section.blocks)}
@@ -69,6 +70,7 @@ const SectionPage = ({ project, section, nav, sections }: Props) => {
 
       <Blocks
         blocks={section.blocks}
+        lang={section.lang}
         imageAlt={`${section.label}, ${project.title}`}
         eagerFirstImage
       />
