@@ -10,13 +10,8 @@ const App = ({ Component, pageProps }: AppProps) => (
     <style jsx global>{`
       body {
         font-family:
-          ${inter.style.fontFamily},
-          BlinkMacSystemFont,
-          -apple-system,
-          Roboto,
-          Helvetica,
-          Arial,
-          sans-serif;
+          ${inter.style.fontFamily}, BlinkMacSystemFont, -apple-system, Roboto,
+          Helvetica, Arial, sans-serif;
       }
     `}</style>
 
