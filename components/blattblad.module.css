@@ -1,0 +1,19 @@
+.title {
+  font-size: 1em;
+  text-transform: uppercase;
+}
+
+.contributors {
+  padding: 0;
+}
+
+.contributors li {
+  display: block;
+  margin-right: 1em;
+}
+
+@media (min-width: 500px) {
+  .contributors li {
+    display: inline-block;
+  }
+}

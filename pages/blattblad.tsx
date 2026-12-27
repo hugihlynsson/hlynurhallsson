@@ -5,6 +5,7 @@ import Blocks from '../components/blocks'
 import Page from '../components/page'
 import { about, issues } from '../content/blattblad'
 import type { Block, Issue } from '../content/types'
+import styles from './blattblad.module.css'
 
 interface Props {
   about: Block[]
@@ -24,18 +25,11 @@ const BlattBladPage = ({ about, issues }: Props) => (
   >
     <Blocks blocks={about} imageAlt="Blatt Blað" />
 
-    <div className="issues">
+    <div className={styles.issues}>
       {issues.map((issue, i) => (
         <BlattBlad key={i} {...issue} />
       ))}
     </div>
-
-    <style jsx>{`
-      .issues {
-        display: grid;
-        gap: 32px;
-      }
-    `}</style>
   </Page>
 )
 

@@ -1,0 +1,50 @@
+.section {
+  margin-bottom: 32px;
+}
+
+.list {
+  margin-top: 8px;
+}
+
+.note {
+  margin: 0 0 8px;
+  font-style: italic;
+}
+
+.row {
+  display: flex;
+  gap: 16px;
+  padding: 4px 0;
+}
+
+.year {
+  flex-shrink: 0;
+  width: 106px;
+  font-weight: 600;
+  font-variant-numeric: tabular-nums;
+}
+
+.items {
+  flex: 1;
+  min-width: 0;
+}
+
+.item {
+  margin: 0;
+}
+
+.item + .item {
+  margin-top: 2px;
+}
+
+@media (max-width: 560px) {
+  .row {
+    flex-direction: column;
+    gap: 2px;
+    padding: 8px 0;
+  }
+
+  .year {
+    width: auto;
+  }
+}

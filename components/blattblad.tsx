@@ -1,16 +1,17 @@
 import type { Issue } from '../content/types'
 import Picture from './picture'
+import styles from './blattblad.module.css'
 
 const BlattBlad = ({ cover, version, time, contributors }: Issue) => (
   <article>
     {cover && <Picture image={cover} alt={`BlattBlað ${version}`} />}
 
-    <h2>
+    <h2 className={styles.title}>
       {!cover && 'Blatt Blað '}
       {version} {time}
     </h2>
 
-    <ul>
+    <ul className={styles.contributors}>
       {contributors.map((contributor, index) => (
         <li key={index}>
           {typeof contributor === 'string' ? (
@@ -23,27 +24,6 @@ const BlattBlad = ({ cover, version, time, contributors }: Issue) => (
         </li>
       ))}
     </ul>
-
-    <style jsx>{`
-      h2 {
-        font-size: 1em;
-        text-transform: uppercase;
-      }
-
-      ul {
-        padding: 0;
-      }
-      li {
-        display: block;
-        margin-right: 1em;
-      }
-
-      @media (min-width: 500px) {
-        li {
-          display: inline-block;
-        }
-      }
-    `}</style>
   </article>
 )
 

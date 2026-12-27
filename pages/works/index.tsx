@@ -7,6 +7,7 @@ import SubNav from '../../components/sub-nav'
 import { works } from '../../content/works'
 import type { SizedImage } from '../../lib/image'
 import { worksNav, type NavItem } from '../../lib/navigation'
+import styles from './index.module.css'
 
 const THUMBNAIL_HEIGHT = 200
 
@@ -28,7 +29,7 @@ const Works = ({ nav, thumbnails }: Props) => (
   <Page path="/works" title="WORKS" image={thumbnails[0].image}>
     <SubNav items={nav} />
 
-    <div className="thumbnails">
+    <div className={styles.thumbnails}>
       {thumbnails.map(({ id, title, image }) => (
         <Link key={id} href={`/works/${id}`}>
           <Image
@@ -40,14 +41,6 @@ const Works = ({ nav, thumbnails }: Props) => (
         </Link>
       ))}
     </div>
-
-    <style jsx>{`
-      .thumbnails {
-        display: flex;
-        flex-wrap: wrap;
-        gap: 8px;
-      }
-    `}</style>
   </Page>
 )
 

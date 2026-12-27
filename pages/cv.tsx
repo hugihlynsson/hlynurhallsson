@@ -1,64 +1,26 @@
 import { GetStaticProps } from 'next'
 
+import Heading from '../components/heading'
 import Page from '../components/page'
 import { cv } from '../content/cv'
 import type { CVSection } from '../content/types'
+import styles from './cv.module.css'
 
 const CVList = ({ entries, note }: Omit<CVSection, 'title'>) => (
-  <div className="cv-list">
-    {note && <p className="cv-note">{note}</p>}
+  <div className={styles.list}>
+    {note && <p className={styles.note}>{note}</p>}
     {entries.map(({ year, items }, i) => (
-      <div key={i} className="cv-row">
-        <div className="cv-year">{year}</div>
-        <div className="cv-items">
+      <div key={i} className={styles.row}>
+        <div className={styles.year}>{year}</div>
+        <div className={styles.items}>
           {items.map((item, j) => (
-            <p key={j} className="cv-item">
+            <p key={j} className={styles.item}>
               {item}
             </p>
           ))}
         </div>
       </div>
     ))}
-    <style jsx>{`
-      .cv-list {
-        margin-top: 8px;
-      }
-      .cv-note {
-        margin: 0 0 8px;
-        font-style: italic;
-      }
-      .cv-row {
-        display: flex;
-        gap: 16px;
-        padding: 4px 0;
-      }
-      .cv-year {
-        flex-shrink: 0;
-        width: 106px;
-        font-weight: 600;
-        font-variant-numeric: tabular-nums;
-      }
-      .cv-items {
-        flex: 1;
-        min-width: 0;
-      }
-      .cv-item {
-        margin: 0;
-      }
-      .cv-item + .cv-item {
-        margin-top: 2px;
-      }
-      @media (max-width: 560px) {
-        .cv-row {
-          flex-direction: column;
-          gap: 2px;
-          padding: 8px 0;
-        }
-        .cv-year {
-          width: auto;
-        }
-      }
-    `}</style>
   </div>
 )
 
@@ -77,14 +39,14 @@ const CV = ({ sections }: Props) => (
     description="Biography, exhibitions, performances, publications and bibliography of the visual artist Hlynur Hallsson."
   >
     {sections.map(({ title, ...section }) => (
-      <section key={title}>
-        <h2>{title}</h2>
+      <section key={title} className={styles.section}>
+        <Heading as="h2">{title}</Heading>
         <CVList {...section} />
       </section>
     ))}
 
-    <section>
-      <h2>Slóðir - Links - Links</h2>
+    <section className={styles.section}>
+      <Heading as="h2">Slóðir - Links - Links</Heading>
       <p>
         <a href="http://hlynur.is/" target="_blank" rel="noreferrer">
           hlynur.is
@@ -99,19 +61,6 @@ const CV = ({ sections }: Props) => (
         </a>
       </p>
     </section>
-
-    <style jsx>{`
-      section {
-        margin-bottom: 32px;
-      }
-
-      h2 {
-        font-size: 16px;
-        font-weight: 600;
-        padding-bottom: 8px;
-        border-bottom: 3px solid black;
-      }
-    `}</style>
   </Page>
 )
 
