@@ -17,8 +17,12 @@ const Nav = ({ path }: Props) => (
   <nav className="main-nav">
     <ul>
       <li>
-        <Link href="/" className={path === '/' ? 'current' : ''}>
-          <h1>Hlynur Hallsson</h1>
+        <Link
+          href="/"
+          className={path === '/' ? 'current' : ''}
+          aria-current={path === '/' ? 'page' : undefined}
+        >
+          Hlynur Hallsson
         </Link>
       </li>
 
@@ -29,6 +33,7 @@ const Nav = ({ path }: Props) => (
             className={
               path === href || path.startsWith(`${href}/`) ? 'current' : ''
             }
+            aria-current={path === href ? 'page' : undefined}
           >
             {label}
           </Link>
@@ -49,11 +54,6 @@ const Nav = ({ path }: Props) => (
         font-size: 16px;
         margin-right: 16px;
         margin-bottom: 16px;
-      }
-      .main-nav h1 {
-        font-size: inherit;
-        font-weight: inherit;
-        margin: 0;
       }
       .main-nav a {
         display: block;

@@ -11,6 +11,11 @@ interface Props {
   title?: string
   description?: string
   image?: SizedImage
+  /**
+   * Set when the page renders its own <h1>. Otherwise the title is added as
+   * one that is only visible to assistive technology.
+   */
+  hasOwnHeading?: boolean
   children: ReactNode
 }
 
@@ -19,6 +24,7 @@ const Page = ({
   title,
   description = 'Hlynur Hallsson, visual artist in Akureyri and Berlin. Works, projects, exhibitions and publications.',
   image,
+  hasOwnHeading = false,
   children,
 }: Props) => {
   const fullTitle = title ? `${title} // ${siteName}` : siteName
@@ -49,6 +55,10 @@ const Page = ({
       </Head>
 
       <Nav path={path} />
+
+      {!hasOwnHeading && (
+        <h1 className="visually-hidden">{title ?? 'Hlynur Hallsson'}</h1>
+      )}
 
       {children}
 

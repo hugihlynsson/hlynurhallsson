@@ -13,6 +13,7 @@
     "eslint-config-next": "^16.1.0",
     "eslint-config-prettier": "^10.0.0",
     "prettier": "^3.2.0",
+    "tsx": "^4.23.16",
     "typescript": "^5.7.0"
   },
   "scripts": {
@@ -22,6 +23,8 @@
     "lint": "eslint --max-warnings 0 .",
     "format": "prettier --write \"**/*.{ts,tsx,mjs,css}\"",
     "format:check": "prettier --check \"**/*.{ts,tsx,mjs,css}\"",
-    "typecheck": "tsc --noEmit"
+    "typecheck": "tsc --noEmit",
+    "test": "node --import tsx --test test/content.test.ts test/text.test.ts",
+    "test:build": "node --import tsx --test test/build.test.ts"
   }
 }
