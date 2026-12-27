@@ -57,6 +57,28 @@ const sitemapPaths = () =>
     return url.slice(siteUrl.length)
   })
 
+const assertNoJavaScript = (html: string, path: string) =>
+  assert.doesNotMatch(
+    html,
+    /<script(?! type="application\/ld\+json")[\s>]/,
+    `JavaScript on ${path}`
+  )
+
+/** The skip link comes first and leads past the navigation. */
+const assertLandmarks = (html: string, path: string) => {
+  assert.match(
+    html,
+    /^.*?<a href="#content"[^>]*>.*?<header>.*?<nav.*?<\/header>.*?<main id="content"/s,
+    `Landmarks on ${path}`
+  )
+  assert.equal(html.match(/<main[\s>]/g)?.length, 1, `<main> count on ${path}`)
+  assert.equal(
+    html.match(/<a [^>]*>/)?.[0].includes('href="#content"'),
+    true,
+    `First link on ${path}`
+  )
+}
+
 test('pages have a heading, metadata and working links', async () => {
   const paths = sitemapPaths()
   assert.ok(paths.length > 0, 'The sitemap is empty')
@@ -79,7 +101,16 @@ test('pages have a heading, metadata and working links', async () => {
       `Canonical URL on ${path}`
     )
 
-    assert.doesNotMatch(html, /<script[\s>]/, `JavaScript on ${path}`)
+    assertNoJavaScript(html, path)
+    assertLandmarks(html, path)
+
+    const data = html.match(
+      /<script type="application\/ld\+json"[^>]*>(.*?)<\/script>/
+    )?.[1]
+    if (path === '/' || path.startsWith('/works/'))
+      assert.ok(data, `Structured data on ${path}`)
+    if (data)
+      assert.equal(JSON.parse(data)['@context'], 'https://schema.org', path)
 
     for (const [nav] of html.matchAll(/<nav[^>]*>/g))
       assert.match(nav, / aria-label="[^"]+"/, `Unnamed <nav> on ${path}`)
@@ -93,6 +124,20 @@ test('pages have a heading, metadata and working links', async () => {
 
   for (const [href, path] of links)
     assert.ok(paths.includes(href), `Broken link to ${href} on ${path}`)
+})
+
+test('unknown URLs show an error page with navigation', async () => {
+  for (const path of ['/unknown', '/works/unknown', '/projects/unknown']) {
+    const response = await fetch(origin + path)
+    assert.equal(response.status, 404, path)
+    const html = await response.text()
+
+    assertNoJavaScript(html, path)
+    assertLandmarks(html, path)
+    assert.match(html, /<h1[^>]*>Page not found<\/h1>/, path)
+    assert.match(html, /<meta name="robots" content="noindex"/, path)
+    assert.doesNotMatch(html, /<link rel="canonical"/, path)
+  }
 })
 
 test('old URLs redirect to the current pages', async () => {

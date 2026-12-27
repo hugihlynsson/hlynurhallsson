@@ -50,9 +50,8 @@ const ProjectPage = ({ project, nav, sections }: Props) => {
       description={project.description ?? describe(blocks, project.lang)}
       image={project.thumbnail}
       hasOwnHeading={Boolean(heading)}
+      subNav={<SubNav label="Projects" items={nav} path={path} />}
     >
-      <SubNav label="Projects" items={nav} path={path} />
-
       {hero && <Picture image={hero} alt={title} eager />}
       {heading && <ProjectHeading>{heading}</ProjectHeading>}
 

@@ -2,3 +2,25 @@
   padding: 16px;
   max-width: 880px;
 }
+
+/* Only focused by the skip link, it is not interactive */
+.main:focus {
+  outline: none;
+}
+
+.skipLink {
+  position: absolute;
+  top: 16px;
+  left: 16px;
+  z-index: 1;
+  padding: 6px 10px;
+  font-weight: 600;
+  text-decoration: none;
+  text-transform: uppercase;
+  background-color: var(--color-ink);
+  color: var(--color-paper);
+}
+
+.skipLink:not(:focus) {
+  clip-path: inset(50%);
+}

@@ -3,7 +3,9 @@ import { Inter } from 'next/font/google'
 
 import '../styles/global.css'
 
-const inter = Inter({ subsets: ['latin', 'latin-ext'] })
+// Only preloads latin, which covers Icelandic and German. Browsers still fetch
+// the other subsets if a page uses a character from them.
+const inter = Inter({ subsets: ['latin'] })
 
 const App = ({ Component, pageProps }: AppProps) => (
   <>

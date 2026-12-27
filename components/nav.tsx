@@ -11,7 +11,7 @@ const items = [
 ]
 
 interface Props {
-  path: string
+  path?: string
 }
 
 const Nav = ({ path }: Props) => (
@@ -32,7 +32,7 @@ const Nav = ({ path }: Props) => (
           <Link
             href={href}
             className={
-              path === href || path.startsWith(`${href}/`)
+              path === href || path?.startsWith(`${href}/`)
                 ? styles.current
                 : undefined
             }

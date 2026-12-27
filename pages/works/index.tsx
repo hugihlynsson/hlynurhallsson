@@ -29,9 +29,12 @@ export const getStaticProps: GetStaticProps<Props> = () => ({
 })
 
 const Works = ({ nav, thumbnails }: Props) => (
-  <Page path="/works" title="WORKS" image={thumbnails[0].image}>
-    <SubNav label="Works" items={nav} path="/works" />
-
+  <Page
+    path="/works"
+    title="WORKS"
+    image={thumbnails[0].image}
+    subNav={<SubNav label="Works" items={nav} path="/works" />}
+  >
     <div className={styles.thumbnails}>
       {thumbnails.map(({ id, title, image }) => (
         <Link key={id} href={`/works/${id}`}>
