@@ -48,7 +48,7 @@ export const never: Project = {
     },
     {
       type: 'text',
-      text: 'Laugavegur 26, IS-101 Reykjavík, tel. +354 5514350 www.nylo.is',
+      text: 'Laugavegur 26, IS-101 Reykjavík, tel. +354 5514350 [www.nylo.is](https://www.nylo.is/)',
     },
     {
       type: 'text',
@@ -61,7 +61,7 @@ export const never: Project = {
     { type: 'text', text: '**Kuckei+Kuckei:** 25.09. - 6.11. 2004' },
     {
       type: 'text',
-      text: 'Linienstrasse 158, D-10115 Berlin, tel. +49 (0)30 8834354 www.kuckei-kuckei.de',
+      text: 'Linienstrasse 158, D-10115 Berlin, tel. +49 (0)30 8834354 [www.kuckei-kuckei.de](https://www.kuckei-kuckei.de/)',
     },
     {
       type: 'text',
@@ -69,7 +69,7 @@ export const never: Project = {
     },
     {
       type: 'text',
-      text: 'Ásmundur Ásmundsson www.this.is/ausgot *1971 Akureyri, #Amsterdam\nRolf Bier www.kultureflash.net/archive/76/priview.html *1960 Würzburg, #New York & Hannover\nMargrét H. Blöndal www.this.is/fyll/artists/maggab *1970, #Reykjavík\nRáðhildur Ingadóttir www.this.is/fyll/artists/radhildur *1959 Reykjavík, #Reykjavík\nHaraldur Jónsson www.this.is/comet *1961 Helsinki, #Reykjavík\nAlexander Steig www.alexandersteig.de *1968, #München & Hannover',
+      text: 'Ásmundur Ásmundsson www.this.is/ausgot *1971 Akureyri, #Amsterdam\nRolf Bier www.kultureflash.net/archive/76/priview.html *1960 Würzburg, #New York & Hannover\nMargrét H. Blöndal www.this.is/fyll/artists/maggab *1970, #Reykjavík\nRáðhildur Ingadóttir www.this.is/fyll/artists/radhildur *1959 Reykjavík, #Reykjavík\nHaraldur Jónsson www.this.is/comet *1961 Helsinki, #Reykjavík\nAlexander Steig [www.alexandersteig.de](http://www.alexandersteig.de/) *1968, #München & Hannover',
     },
     { type: 'text', text: '**Gallerí +:** 13.11.- 5.12. 2004' },
     { type: 'text', text: 'Brekkugata 35, IS-600 Akureyri, tel. +354 4627818' },
@@ -79,7 +79,7 @@ export const never: Project = {
     },
     {
       type: 'text',
-      text: 'Oliver van den Berg *1967 Essen, #Berlin\nÞóroddur Bjarnason www.thoroddur.com *1970 Reykjavík, #Reykjavík\nRagnar Kjartansson www.this.is/rassi *1976 Reykjavík, #Reykjavík\nGunnar Kristinsson *1966 Akureyri, #Berlin\nTumi Magnússon www.tumimagnusson.com *1957 Reykjavík, #Reykjavík\nMagnús Sigurðarson www.this.is/fyll/artists/maggi *1966 Reykjavík, #Reykjavík & Miami',
+      text: 'Oliver van den Berg *1967 Essen, #Berlin\nÞóroddur Bjarnason www.thoroddur.com *1970 Reykjavík, #Reykjavík\nRagnar Kjartansson www.this.is/rassi *1976 Reykjavík, #Reykjavík\nGunnar Kristinsson *1966 Akureyri, #Berlin\nTumi Magnússon [www.tumimagnusson.com](https://www.tumimagnusson.com/) *1957 Reykjavík, #Reykjavík\nMagnús Sigurðarson www.this.is/fyll/artists/maggi *1966 Reykjavík, #Reykjavík & Miami',
     },
   ],
   sections: [

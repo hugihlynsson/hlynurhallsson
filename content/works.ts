@@ -39,7 +39,7 @@ export const works: Work[] = [
       },
       {
         type: 'text',
-        text: 'Artists:Roger Bourke (GB)\nElodie Boutry (F)\nNoam Braslawsky (IL/D)\nKatja Davar (GB/D)\nClemens Fuertler (A)\nMasha Godovannaya (RUS)\nHlynur Hallsson (IS)\nAnna Klimczak (PL)\nNina Kovacheva & Valentin Stefanoff (F/BG)\nIngo Lie (D)\nNadia Verena Marcin (D)\nAgata Michowska (PL)\nUrsula Neugebauer (D)\nMateusz Pek (PL)\nAndrzej Peplonski (PL)\nVolker Schreiner (D)\nAlexander Steig (D)\nEva Stenram (S/GB)\nJaan Toomik (EST)\nIskender Yediler (TR)\nMartin Zet (CZ)',
+        text: 'Artists:\nRoger Bourke (GB)\nElodie Boutry (F)\nNoam Braslawsky (IL/D)\nKatja Davar (GB/D)\nClemens Fuertler (A)\nMasha Godovannaya (RUS)\nHlynur Hallsson (IS)\nAnna Klimczak (PL)\nNina Kovacheva & Valentin Stefanoff (F/BG)\nIngo Lie (D)\nNadia Verena Marcin (D)\nAgata Michowska (PL)\nUrsula Neugebauer (D)\nMateusz Pek (PL)\nAndrzej Peplonski (PL)\nVolker Schreiner (D)\nAlexander Steig (D)\nEva Stenram (S/GB)\nJaan Toomik (EST)\nIskender Yediler (TR)\nMartin Zet (CZ)',
       },
       {
         type: 'text',
@@ -58,7 +58,7 @@ export const works: Work[] = [
       { type: 'title', text: 'ÞETTA - DAS - THIS' },
       {
         type: 'text',
-        text: '21.09. - 11.10.2007\nDaLí Gallery\nBrekkugata 9\n600 Akureyri\n[daligallery.blogspot.com](http://daligallery.blogspot.com)',
+        text: '21.09. - 11.10.2007\nDaLí Gallery\nBrekkugata 9\n600 Akureyri\n[daligallery.blogspot.com](https://daligallery.blogspot.com)',
       },
       {
         type: 'text',
@@ -68,7 +68,7 @@ export const works: Work[] = [
       {
         type: 'text',
         lang: 'is',
-        text: 'Litakúlurnar koma frá sýningu sem Hlynur setti upp á Bókasafni Háskólans á Akureyri 2005 en myndbandið er frá þvi í sumar og hægt að sjá það nú þegar á netinu á[Youtube](http://youtube.com/watch?v=Hr7dcL6mp3U). Hlynur hefur verið að vinna með textamyndirnar síðustu ár og nú er væntanleg bók með öllum myndunum. Á sýningunni í DaLí Gallery þekur ein myndin heilan vegg en tvær aðrar eru í stöflum á gólfinu og geta gestir tekið með sér eintak. Hlynur var bæjarlistamaður Akureyrar árið 2005 og gefur nú Akureyringum og öðrum sýningargestum myndir sem hægt er að hengja upp í  til dæmis í eldhúsinu eða svefnherberginu.',
+        text: 'Litakúlurnar koma frá sýningu sem Hlynur setti upp á Bókasafni Háskólans á Akureyri 2005 en myndbandið er frá þvi í sumar og hægt að sjá það nú þegar á netinu á [Youtube](https://www.youtube.com/watch?v=Hr7dcL6mp3U). Hlynur hefur verið að vinna með textamyndirnar síðustu ár og nú er væntanleg bók með öllum myndunum. Á sýningunni í DaLí Gallery þekur ein myndin heilan vegg en tvær aðrar eru í stöflum á gólfinu og geta gestir tekið með sér eintak. Hlynur var bæjarlistamaður Akureyrar árið 2005 og gefur nú Akureyringum og öðrum sýningargestum myndir sem hægt er að hengja upp í  til dæmis í eldhúsinu eða svefnherberginu.',
       },
       {
         type: 'text',
@@ -83,7 +83,7 @@ export const works: Work[] = [
       {
         type: 'text',
         lang: 'is',
-        text: 'Það var á seinni hluta tíunda áratugarins sem Hlynur Hallsson sendi mér póstkort frá ýmsum heimshornum. Þar skrifaði hann á íslensku þótt hann vissi mætavel að ég hef alls engan skilning á því tungumáli, en á þeim tíma var skilningsleysið - það að skilja eitthvað ekki – og fagurfræðileg gæði þess aðalmálið í hinni fagurfræðilegu heildarsýn. Slíkt er jú alveg í anda Jóhanns Heinrich Pestallozi, svissneska menntafrömuðarins.  Pestallozi kom einmitt með þá hugmynd að börn ættu að umgangast framandi tungumál til þess að þeim yrði ljóst að maður getur ekki skilið allt, að skilningur manns er takmarkaður. En pólitískar aðstæður hafa undið enn meira upp á sig. Hrottaleg nýfrjálshyggja og miskunnarlaus alþjóðahyggja skilja varla eftir nokkurt rými hvorki fyrir næma íhugun um fagurfræði samtímans né heldur (hugmyndafræðilausa) heimssýn. Þýski rithöfundurinn Hermann Hesse orðaði þetta svona: "Drukknandi syngja engar aríur". Á nýju árþúsundi syngur Hlynur Hallsson heldur engar aríur lengur, nýju textaverkin hans eru að vísu oft enn á mörgum tungumálum, en í því fjöltyngi er minni ráðgáta en lífsmáti hans í alþjóðavæddri fjölþjóðahyggju, sem Hlynur tjáir nú í verkum sínum. Auk þess, en þó reyndar fyrst og fremst, eru textaverk Hlyns Hallssonar með auðþekkjanlegu pólitísku, já, ef ekki árásargjörnu innihaldi. Það er ekki tilviljun að þau minna á nafnlaust veggjarkrot, eins og  þetta hér til dæmis: "BUSH+BLAIRTERROR+FEAR"slagorð sem hinn ungi Íslendingur skrifaði á húsveggi Feneyja á meðan Feneyjartvíæringnum 2005 stóð. Og sýningarrýmið í Charlottenburg í Kaupmannahöfn breyttist árið 2004 beinlínis í pólitískan vettvang með orðunum:',
+        text: 'Það var á seinni hluta tíunda áratugarins sem Hlynur Hallsson sendi mér póstkort frá ýmsum heimshornum. Þar skrifaði hann á íslensku þótt hann vissi mætavel að ég hef alls engan skilning á því tungumáli, en á þeim tíma var skilningsleysið - það að skilja eitthvað ekki – og fagurfræðileg gæði þess aðalmálið í hinni fagurfræðilegu heildarsýn. Slíkt er jú alveg í anda Jóhanns Heinrich Pestallozi, svissneska menntafrömuðarins.  Pestallozi kom einmitt með þá hugmynd að börn ættu að umgangast framandi tungumál til þess að þeim yrði ljóst að maður getur ekki skilið allt, að skilningur manns er takmarkaður. En pólitískar aðstæður hafa undið enn meira upp á sig. Hrottaleg nýfrjálshyggja og miskunnarlaus alþjóðahyggja skilja varla eftir nokkurt rými hvorki fyrir næma íhugun um fagurfræði samtímans né heldur (hugmyndafræðilausa) heimssýn. Þýski rithöfundurinn Hermann Hesse orðaði þetta svona: "Drukknandi syngja engar aríur". Á nýju árþúsundi syngur Hlynur Hallsson heldur engar aríur lengur, nýju textaverkin hans eru að vísu oft enn á mörgum tungumálum, en í því fjöltyngi er minni ráðgáta en lífsmáti hans í alþjóðavæddri fjölþjóðahyggju, sem Hlynur tjáir nú í verkum sínum. Auk þess, en þó reyndar fyrst og fremst, eru textaverk Hlyns Hallssonar með auðþekkjanlegu pólitísku, já, ef ekki árásargjörnu innihaldi. Það er ekki tilviljun að þau minna á nafnlaust veggjarkrot, eins og  þetta hér til dæmis: "BUSH+BLAIR TERROR+FEAR" slagorð sem hinn ungi Íslendingur skrifaði á húsveggi Feneyja á meðan Feneyjartvíæringnum 2005 stóð. Og sýningarrýmið í Charlottenburg í Kaupmannahöfn breyttist árið 2004 beinlínis í pólitískan vettvang með orðunum:',
       },
       {
         type: 'text',
@@ -97,31 +97,31 @@ export const works: Work[] = [
       {
         type: 'title',
         lang: 'de',
-        text: 'Make words not war!Raimar Stange über die Textarbeiten von Hlynur Hallsson',
+        text: 'Make words not war! Raimar Stange über die Textarbeiten von Hlynur Hallsson',
       },
       {
         type: 'text',
         lang: 'de',
         text: 'Einst, in der zweiten Hälfte der 1990er Jahre, hat mir Hlynur Hallsson Postkarten von verschiedenen Orten dieser Welt geschickt, auf denen er isländische Sätze geschrieben hatte – wohl wissend, dass ich dieser Sprache überhaupt nicht mächtig bin. Unverständlichkeit und ihre ästhetische Qualität stand damals auf dem ästhetischen Masterplan, ganz im Sinne von Johann Heinrich Pestallozi, dem schweizerischen Bildungsreformer, der im 18. Jahrhundert bereits vorschlug, Kinder mit einer für sie fremden Sprache zu konfrontieren, damit sie erkennen, dass die Welt nicht gänzlich für sie verständlich sein kann. Doch: Die politische Situation hat sich seit damals rapide verschärft, ein brutaler  Neoliberalismus und die gnadenlose Globalisierung lassen kaum noch einen Platz mehr für feinsinnige Reflexionen über zeitgenössische Ästhetik und (unideologische) Welterkenntnis. In diesem Sinne schrieb schon der deutsche Literat Hermann Hesse: „Ertrinkene singen keine Arien“. Auch Hlynur Hallsson singt im neuen Jahrtausend längst keine „Arien“ mehr, seine neueren Textarbeiten sind zwar oftmals immer noch mehrsprachig, meist in englischer, isländischer und deutscher Sprache, aber diese Mehrsprachigkeit ist weniger erratisch, als jetzt der Ausdruck von (s)einer Lebensweise in einer globalisierten Internationalität. Außerdem und vor allem: Hlynur Hallssons Textarbeiten, die formal nicht zufällig an anonyme Graffitis erinnern, sind jetzt mitunter explizit politischen, ja aggressiven Inhalts:',
       },
-      { type: 'text', text: '"BUSH+BLAIRTERROR+FEAR"' },
+      { type: 'text', text: '"BUSH+BLAIR\nTERROR+FEAR"' },
       {
         type: 'text',
         lang: 'de',
-        text: 'z. B. hat der junge Isländer während der la Biennale di Venezia anno 2005 in Venedig in schwarzer Schrift an diverse Häuserwände geschrieben. Und in einer Ausstellung in Charlottenborg 2004 stand klar und deutlich an einer Wand des konsequent zum politischen Zentrums mutierenden Kunstraumes zu lesen: "WAR IS TERRORISM WITH A BIGGER BUDGET FIGHT TERRORISM WITH ALL POWER".Schriftliche Kampfansagen gegen einen postkapitalistischen Imperialismus, dem der (Irak)Krieg, schon Antonio Negri/Michael Hardt weisen in ihrer Antiglobalisierungsfibel „Empire“ daraufhin, vermeintlich zu bloßen Polizeieinsätzen werden, der die UN dann angeblich nicht mehr zuzustimmen braucht, treten so in Hlynur Hallssons Arbeit an die Stelle irritierender Mehr- und Nichtdeutigkeiten. Gut so, denn spannender Kunst ist , auch wenn neoformalistische Kunst und innerlichkeitsverliebte Malerei dies derzeit mancherorts beinahe vergessen lassen, nicht zuletzt ein moralisches Gewissen eingeschrieben!',
+        text: 'z. B. hat der junge Isländer während der la Biennale di Venezia anno 2005 in Venedig in schwarzer Schrift an diverse Häuserwände geschrieben. Und in einer Ausstellung in Charlottenborg 2004 stand klar und deutlich an einer Wand des konsequent zum politischen Zentrums mutierenden Kunstraumes zu lesen: "WAR IS TERRORISM WITH A BIGGER BUDGET FIGHT TERRORISM WITH ALL POWER". Schriftliche Kampfansagen gegen einen postkapitalistischen Imperialismus, dem der (Irak)Krieg, schon Antonio Negri/Michael Hardt weisen in ihrer Antiglobalisierungsfibel „Empire“ daraufhin, vermeintlich zu bloßen Polizeieinsätzen werden, der die UN dann angeblich nicht mehr zuzustimmen braucht, treten so in Hlynur Hallssons Arbeit an die Stelle irritierender Mehr- und Nichtdeutigkeiten. Gut so, denn spannender Kunst ist , auch wenn neoformalistische Kunst und innerlichkeitsverliebte Malerei dies derzeit mancherorts beinahe vergessen lassen, nicht zuletzt ein moralisches Gewissen eingeschrieben!',
       },
       {
         type: 'title',
-        text: 'Make words not war!Raimar Stange on the Textual Works of Hlynur Hallsson',
+        text: 'Make words not war! Raimar Stange on the Textual Works of Hlynur Hallsson',
       },
       {
         type: 'text',
-        text: 'Back in the second half of the 1990s, Hlynur Hallsson would send me post cards from various parts of the world, cards on which he had written sentences in Icelandic – knowing full well that I had no knowledge of that language. In those days incomprehensibility and its aesthetic quality were an integral part of the cultural master plan, very much in the spirit of Johann Heinrich Pestallozi, the Swiss educational reformer who as early as the 18th century had suggested that children be confronted with a language that was foreign to them so that they would recognize that the world cannot be made completely comprehensible.However, the political situation has deteriorated rapidly since then -- brutal neoliberalism and relentless globalization scarcely leave a place for penetrating and perceptive reflections on contemporary aesthetics and an (un-ideological) knowledge of the world. The German author Hermann Hesse expressed views in a like vein when he wrote, “Drowning men sing no arias.” Hlynur Hallsson is also not singing any arias in this new millennium. Although his more recent textual works are often still multilingual – usually English, Icelandic and German – this multilingualism is now less of an isolated occurrence than the expression of a (his) way of life in a globalized internationality. However, and above all, Hlynur Hallsson’s textual works -- which in their form remind us of anonymous graffiti, and that not by sheer coincidence, -- are sometimes of an explicit, yes, aggressive content. For example, during the 2005 Biennale di Venezia the young Icelandic artist wrote in black letters on the walls of various buildings the words:',
+        text: 'Back in the second half of the 1990s, Hlynur Hallsson would send me post cards from various parts of the world, cards on which he had written sentences in Icelandic – knowing full well that I had no knowledge of that language. In those days incomprehensibility and its aesthetic quality were an integral part of the cultural master plan, very much in the spirit of Johann Heinrich Pestallozi, the Swiss educational reformer who as early as the 18th century had suggested that children be confronted with a language that was foreign to them so that they would recognize that the world cannot be made completely comprehensible. However, the political situation has deteriorated rapidly since then -- brutal neoliberalism and relentless globalization scarcely leave a place for penetrating and perceptive reflections on contemporary aesthetics and an (un-ideological) knowledge of the world. The German author Hermann Hesse expressed views in a like vein when he wrote, “Drowning men sing no arias.” Hlynur Hallsson is also not singing any arias in this new millennium. Although his more recent textual works are often still multilingual – usually English, Icelandic and German – this multilingualism is now less of an isolated occurrence than the expression of a (his) way of life in a globalized internationality. However, and above all, Hlynur Hallsson’s textual works -- which in their form remind us of anonymous graffiti, and that not by sheer coincidence, -- are sometimes of an explicit, yes, aggressive content. For example, during the 2005 Biennale di Venezia the young Icelandic artist wrote in black letters on the walls of various buildings the words:',
       },
-      { type: 'text', text: '"BUSH+BLAIRTERROR+FEAR"' },
+      { type: 'text', text: '"BUSH+BLAIR\nTERROR+FEAR"' },
       {
         type: 'text',
-        text: 'And at an exhibition in Charlottenborg in 2004 he emblazoned the words " WAR IS TERRORISM WITH A BIGGER BUDGET FIGHT TERRORISM WITH ALL POWER" on the walls of the gallery, thereby mutating it into a political arena.In place of vexing ambiguities and incomprehensibilities, Hlynur Hallsson’s work presents a written challenge to post-capitalist imperialism like the (Iraq) war – which, as Antonio Negri and Michael Hardt pointed out in their anti-globalization primer “Empire,” has allegedly become a mere police action no longer requiring UN approval. And that is fine, for even if these days neoformalistic art and introspection-doting painting have in many places permitted this to be forgotten, enthralling art is -- not at the least –inscribed in moral conscience.(Translated from German by Lois Feuerle)',
+        text: 'And at an exhibition in Charlottenborg in 2004 he emblazoned the words "WAR IS TERRORISM WITH A BIGGER BUDGET FIGHT TERRORISM WITH ALL POWER" on the walls of the gallery, thereby mutating it into a political arena. In place of vexing ambiguities and incomprehensibilities, Hlynur Hallsson’s work presents a written challenge to post-capitalist imperialism like the (Iraq) war – which, as Antonio Negri and Michael Hardt pointed out in their anti-globalization primer “Empire,” has allegedly become a mere police action no longer requiring UN approval. And that is fine, for even if these days neoformalistic art and introspection-doting painting have in many places permitted this to be forgotten, enthralling art is -- not at the least – inscribed in moral conscience. (Translated from German by Lois Feuerle)',
       },
       { type: 'image', image: image('/images/works/34/0.jpg') },
       { type: 'image', image: image('/images/works/34/1.jpg') },
@@ -133,7 +133,7 @@ export const works: Work[] = [
   },
   {
     id: 33,
-    title: "SKILDI' ÉG",
+    title: "SKYLDI' ÉG",
     description:
       'Group exhibition with 21 artists in Ketilhúsið, Akureyri, 2007, marking 200 years since the birth of the poet Jónas Hallgrímsson.',
     lang: 'is',
@@ -168,7 +168,7 @@ export const works: Work[] = [
       { type: 'text', text: 'Nýtt - Neu - New' },
       {
         type: 'text',
-        text: '[Kuckei+Kuckei, Berlin](http://www.kuckei-kuckei.de/)',
+        text: '[Kuckei+Kuckei, Berlin](https://www.kuckei-kuckei.de/)',
       },
       { type: 'text', text: '20.01.– 10.03.2007' },
       { type: 'title', text: 'Hlynur Hallsson – On the road' },
@@ -224,7 +224,7 @@ export const works: Work[] = [
       },
       {
         type: 'text',
-        text: 'Galerie der Künstler\nBerufsverband Bildender Künstler München u. Oberbayern e. V.   Maximilianstraße 42\n  D-80538 München\nTelefon: 089-220 463\nwww.bbk-bayern.de',
+        text: 'Galerie der Künstler\nBerufsverband Bildender Künstler München u. Oberbayern e. V.   Maximilianstraße 42\n  D-80538 München\nTelefon: 089-220 463\n[www.bbk-bayern.de](https://www.bbk-bayern.de/)',
       },
       { type: 'text', text: 'Öffnungszeiten: Di. – So, 11 bis 18 Uhr' },
       {
@@ -237,53 +237,53 @@ export const works: Work[] = [
       },
       {
         type: 'text',
-        text: 'Glauben ist mehr als einSynonym für Religion - gerade angesichts der gegenwärtigen Debatten wird uns dies verstärkt vor Augen geführt. Im alltäglichen Sprachgebrauch beschreibt Glauben die im Rahmen von Unsicherheit festgestellten Erwartungen bezüglich Tatsachen oder Zusammenhänge. In solchem Glauben drücken sich Meinungen,Vermutungen, subjektive Wahrnehmungen aus. Wissen hingegen bezeichnetdie Gesamtheit aller organisierten Informationen und ihrer wechselseitigen Zusammenhänge, auf deren Grundlage einvernunftbegabtes System handeln kann. Ist Glauben also irrationaler Gegenpol zum fest an Fakten überprüfbaren Wissen? Und was glaubt der Mensch heute, woran glaubt er? Schein oder Sein, Spekulation oder Gewissheit, mediale Vermittlung oder authentisches Erleben. Glaubt eran das, was er sieht, was dokumentiert wurde, was wissenschaftlich bewiesen scheint oder ist? Die 12 beteiligten Künstler widmen sich dem Begriffspaar GLAUBEN UND WISSEN und realisieren zu diesem Themenkomplex weitgehend neue Arbeiten vor Ort. Allesamt einer jüngeren Generation zugehörig, sind sie bereits überregional,teilweise auch international in Erscheinung getreten. Konzipiert wurdedas Projekt von dem Künstler und Kulturwissenschaftler AlexanderSteig in Zusammenarbeit mit Patricia Drück. Die Künstler bedienensich mit Video- und Rauminstallation über Performance und Happeningbis zu Malerei, Fotografie oder Skulptur der großen Bandbreiteverfügbarer zeitgenössischer Ausdrucksformen und bildnerischerStrategien. Vermutungen und Forschungsansätze, Statements undFragestellungen erfahren eine Äußerung, die sich im Zusammenspielder verschiedenen künstlerischen Positionen immer wieder neudefinieren und behaupten müssen. Damit verweist die Ausstellungimplizit auch auf die Rahmenbedingungen, in denen Kunst wahrgenommenwird, letztlich also auf das Betriebssystem Kunst.',
+        text: 'Glauben ist mehr als ein Synonym für Religion - gerade angesichts der gegenwärtigen Debatten wird uns dies verstärkt vor Augen geführt. Im alltäglichen Sprachgebrauch beschreibt Glauben die im Rahmen von Unsicherheit festgestellten Erwartungen bezüglich Tatsachen oder Zusammenhänge. In solchem Glauben drücken sich Meinungen, Vermutungen, subjektive Wahrnehmungen aus. Wissen hingegen bezeichnet die Gesamtheit aller organisierten Informationen und ihrer wechselseitigen Zusammenhänge, auf deren Grundlage ein vernunftbegabtes System handeln kann. Ist Glauben also irrationaler Gegenpol zum fest an Fakten überprüfbaren Wissen? Und was glaubt der Mensch heute, woran glaubt er? Schein oder Sein, Spekulation oder Gewissheit, mediale Vermittlung oder authentisches Erleben. Glaubt er an das, was er sieht, was dokumentiert wurde, was wissenschaftlich bewiesen scheint oder ist? Die 12 beteiligten Künstler widmen sich dem Begriffspaar GLAUBEN UND WISSEN und realisieren zu diesem Themenkomplex weitgehend neue Arbeiten vor Ort. Allesamt einer jüngeren Generation zugehörig, sind sie bereits überregional, teilweise auch international in Erscheinung getreten. Konzipiert wurde das Projekt von dem Künstler und Kulturwissenschaftler Alexander Steig in Zusammenarbeit mit Patricia Drück. Die Künstler bedienen sich mit Video- und Rauminstallation über Performance und Happening bis zu Malerei, Fotografie oder Skulptur der großen Bandbreite verfügbarer zeitgenössischer Ausdrucksformen und bildnerischer Strategien. Vermutungen und Forschungsansätze, Statements und Fragestellungen erfahren eine Äußerung, die sich im Zusammenspiel der verschiedenen künstlerischen Positionen immer wieder neu definieren und behaupten müssen. Damit verweist die Ausstellung implizit auch auf die Rahmenbedingungen, in denen Kunst wahrgenommen wird, letztlich also auf das Betriebssystem Kunst.',
       },
-      { type: 'text', text: 'Dr. PatriciaDrück' },
+      { type: 'text', text: 'Dr. Patricia Drück' },
       { type: 'image', image: image('/images/works/31/0.jpg') },
       {
         type: 'text',
-        text: 'Hannes Malte Mahler(*1968) lädt in seiner interaktiven Installation “Zeichnen Sieworan Sie glauben" den Besucher ein, auf Papier festzuhalten, wasihm wichtig ist. Einmal Bild geworden, soll die Zeichnung sofortwieder zerstört und durch einen Papiershredder geschickt werden.Nach und nach sammeln sich vor Ort Papierschnitzel von kurzfristigvisualisierten, nur noch imaginär vorhandenen Glaubensbezeichnungen',
+        text: 'Hannes Malte Mahler (*1968) lädt in seiner interaktiven Installation “Zeichnen Sie woran Sie glauben" den Besucher ein, auf Papier festzuhalten, was ihm wichtig ist. Einmal Bild geworden, soll die Zeichnung sofort wieder zerstört und durch einen Papiershredder geschickt werden. Nach und nach sammeln sich vor Ort Papierschnitzel von kurzfristig visualisierten, nur noch imaginär vorhandenen Glaubensbezeichnungen',
       },
       {
         type: 'text',
-        text: 'Beate Engl(*1973) hat zwei Rednerpulte installiert, die durch einen roten, sichdurch die Ausstellung ziehenden Teppichläufer verbunden sind. BeimBetreten ertönen Versatzstücke aus verschiedenen Reden undFernsehansprachen. Der Künstlerin gelingen anhand des von ihrmodifizierten Ausgangsmaterials entlarvende Aussagen überMachtstrukturen und globale wirtschaftlicheZusammenhänge.',
+        text: 'Beate Engl (*1973) hat zwei Rednerpulte installiert, die durch einen roten, sich durch die Ausstellung ziehenden Teppichläufer verbunden sind. Beim Betreten ertönen Versatzstücke aus verschiedenen Reden und Fernsehansprachen. Der Künstlerin gelingen anhand des von ihr modifizierten Ausgangsmaterials entlarvende Aussagen über Machtstrukturen und globale wirtschaftliche Zusammenhänge.',
       },
       {
         type: 'text',
-        text: 'Die “EuropäischeEisorgel" von Jürgen Witte (*1965) besteht aus einem imRaum platzierten Ensemble, bei dem geschmolzenes Eis am Stil in einemKreis angeordnet ist. In dessen Mitte befindet sich ein Klavierhocker- ironische Momente, die sich zu einem poetischen Bild verdichten.Seit Witte noch während seines Studiums der Tiermedizin das derfreien Kunst begann, setzt er erfolgreich naturwissenschaftlicheParameter außer Kraft und erobert die Dimension desAbsurden.',
+        text: 'Die “Europäische Eisorgel" von Jürgen Witte (*1965) besteht aus einem im Raum platzierten Ensemble, bei dem geschmolzenes Eis am Stil in einem Kreis angeordnet ist. In dessen Mitte befindet sich ein Klavierhocker - ironische Momente, die sich zu einem poetischen Bild verdichten. Seit Witte noch während seines Studiums der Tiermedizin das der freien Kunst begann, setzt er erfolgreich naturwissenschaftliche Parameter außer Kraft und erobert die Dimension des Absurden.',
       },
       {
         type: 'text',
-        text: 'Wolfgang Stehle (*1965) beschäftigt sich in seinen Skulpturen,Installationen und Zeichnungen intensiv mit der Beziehung zwischenArchitektur und Dekoration bzw. Ornament und mit dem sich je nachKontext verändernden Verhältnis dieser Bereiche zur bildendenKunst. Untersucht werden die Metamorphosen, denen Darstellungen imWandel historischer und sozio-kultureller Kontexte unterworfen sind.In der Ausstellung zeigt Stehle den raumgreifenden Einbau einerLandschaft, die einheitlich mit einer Tapete überzogen ist und dieverschiedene Ebenen derselben Oberfläche unterwirft.',
+        text: 'Wolfgang Stehle (*1965) beschäftigt sich in seinen Skulpturen, Installationen und Zeichnungen intensiv mit der Beziehung zwischen Architektur und Dekoration bzw. Ornament und mit dem sich je nach Kontext verändernden Verhältnis dieser Bereiche zur bildenden Kunst. Untersucht werden die Metamorphosen, denen Darstellungen im Wandel historischer und sozio-kultureller Kontexte unterworfen sind. In der Ausstellung zeigt Stehle den raumgreifenden Einbau einer Landschaft, die einheitlich mit einer Tapete überzogen ist und die verschiedene Ebenen derselben Oberfläche unterwirft.',
       },
       {
         type: 'text',
-        text: 'Die Wandarbeiten undInstallationen von Florian Balze (*1969) erinnern hingegen anEinrichtungsgegenstände und Dekorationsobjekte. Als"Kontemplationshilfen" für die Arbeiten der anderenAusstellenden können sie ihre eigene Autonomie aufgeben und imGanzen aufgehen. Inhaltlich hinterfragt der Künstler die Grenzenzwischen Funktion und Ästhetik, letztlich aber auch jene zwischendem Innen und dem Außen des Kunstsystems. Seinecomputermanipulierten Fotografien hingegen spielen auf dieGlaubwürdigkeit an, die wir der Fotografie heutzutage noch schenkenkönnen. Welche Bedeutung haben authentisches Erleben und medialeVermittlung, welchen Glauben schenken wir noch den Informationsmedien,die uns umgeben?',
+        text: 'Die Wandarbeiten und Installationen von Florian Balze (*1969) erinnern hingegen an Einrichtungsgegenstände und Dekorationsobjekte. Als "Kontemplationshilfen" für die Arbeiten der anderen Ausstellenden können sie ihre eigene Autonomie aufgeben und im Ganzen aufgehen. Inhaltlich hinterfragt der Künstler die Grenzen zwischen Funktion und Ästhetik, letztlich aber auch jene zwischen dem Innen und dem Außen des Kunstsystems. Seine computermanipulierten Fotografien hingegen spielen auf die Glaubwürdigkeit an, die wir der Fotografie heutzutage noch schenken können. Welche Bedeutung haben authentisches Erleben und mediale Vermittlung, welchen Glauben schenken wir noch den Informationsmedien, die uns umgeben?',
       },
       {
         type: 'text',
-        text: 'Michael Schrattenthaler (*1971) treibt diesen Gedanken mit der Arbeit“Lotto" auf die Spitze, eine rotierende Trommel, die mit diversenZeitschriften gefüllt ist. Die Flut täglicher Masseninformationmischt sich in der Maschine immer wieder neu mit anderen Informationenund entzieht sich so einer eindeutigen Festlegung. Gleichzeitigpotenziert das Geräusch der sich drehende Trommel ironisch das“Rauschen" im Blätterwald.',
+        text: 'Michael Schrattenthaler (*1971) treibt diesen Gedanken mit der Arbeit “Lotto" auf die Spitze, eine rotierende Trommel, die mit diversen Zeitschriften gefüllt ist. Die Flut täglicher Masseninformation mischt sich in der Maschine immer wieder neu mit anderen Informationen und entzieht sich so einer eindeutigen Festlegung. Gleichzeitig potenziert das Geräusch der sich drehende Trommel ironisch das “Rauschen" im Blätterwald.',
       },
       {
         type: 'text',
-        text: 'Alexander Steigs (*1968) multimediale Installationen beschäftigen sich mitdem Thema Überwachung und Kontrolle. Inhalt seiner Untersuchung istdie Realität und ihr mediales Erscheinungsbild samt derenRückwirkungen auf den realen Kontext. Ein im Ausstellungsraumeingebauter White Cube und das Closed-Circuit-Verfahren derVideoinstallation erzeugen eine Art selbstreferenzielleBeobachtungssituation, bei der Kontrolle jedoch nur noch vermeintlichausgeübt werden kann. Der irritierende Erkenntniswert liegt vielmehrin der Tatsache, dass jegliche Intimität unterlaufen undschließlich aufgelöst wird.',
+        text: 'Alexander Steigs (*1968) multimediale Installationen beschäftigen sich mit dem Thema Überwachung und Kontrolle. Inhalt seiner Untersuchung ist die Realität und ihr mediales Erscheinungsbild samt deren Rückwirkungen auf den realen Kontext. Ein im Ausstellungsraum eingebauter White Cube und das Closed-Circuit-Verfahren der Videoinstallation erzeugen eine Art selbstreferenzielle Beobachtungssituation, bei der Kontrolle jedoch nur noch vermeintlich ausgeübt werden kann. Der irritierende Erkenntniswert liegt vielmehr in der Tatsache, dass jegliche Intimität unterlaufen und schließlich aufgelöst wird.',
       },
       {
         type: 'text',
-        text: 'Der Isländer Hlynur Hallsson (*1968) ist ein Reisender zwischen den Kontinentenund Kulturen. Dabei entsteht eine Fülle von Momentaufnahmen, die erfür seine Foto- und Videoarbeiten verwendet. ZeitgenössischeBildwelten bringt er zusammen mit einer einfachen, aber nachhaltigwirkenden Erzählstrategie, die Auskunft gibt über den Zustand dergegenwärtigen Welt. Im Zusammenklang von Bild und Text werden jedochauch die jeweiligen Medien und ihre Funktion in Frage gestellt undermöglichen Einblicke in Gestalt und Form gegenwärtigerKunst.',
+        text: 'Der Isländer Hlynur Hallsson (*1968) ist ein Reisender zwischen den Kontinenten und Kulturen. Dabei entsteht eine Fülle von Momentaufnahmen, die er für seine Foto- und Videoarbeiten verwendet. Zeitgenössische Bildwelten bringt er zusammen mit einer einfachen, aber nachhaltig wirkenden Erzählstrategie, die Auskunft gibt über den Zustand der gegenwärtigen Welt. Im Zusammenklang von Bild und Text werden jedoch auch die jeweiligen Medien und ihre Funktion in Frage gestellt und ermöglichen Einblicke in Gestalt und Form gegenwärtiger Kunst.',
       },
       {
         type: 'text',
-        text: 'Piotr Komarnicki (*1971) widmet sich in seinen auf konzeptionellen Ideenbasierenden Inszenierungen “Words and Places", die auf Fotos,Video und am jeweiligen Ort angebrachten Texten basieren, derAuthentizität des Erlebens in seinen unterschiedlichenästhetischen Erscheinungs-formen. Form und Konzept werden flexibelgemischt und aus der jeweiligen Situation heraus neudefiniert.',
+        text: 'Piotr Komarnicki (*1971) widmet sich in seinen auf konzeptionellen Ideen basierenden Inszenierungen “Words and Places", die auf Fotos, Video und am jeweiligen Ort angebrachten Texten basieren, der Authentizität des Erlebens in seinen unterschiedlichen ästhetischen Erscheinungsformen. Form und Konzept werden flexibel gemischt und aus der jeweiligen Situation heraus neu definiert.',
       },
       {
         type: 'text',
-        text: 'Daniel Man(*1969)und Daniel Müller-Friedrichsen (*1975) haben sich miteiner malerischen wie installativen Intervention im letztenAusstellungsraum zu einer Zusammenarbeit entschlossen. EinzelneObjekte werden in der Gesamtinstallation immer wieder neuenBezugssystemen unterworfen. Eine große spiegelnde Flächedupliziert die Malereien und Zeichnungen an den Wänden, die dieklassische Präsentationsform von Malerei bewusst unterläuft. DerDialog beider Künstler versteht sich als Versuchsanordnung, die mehrFragen stellt als Antworten liefert.',
+        text: 'Daniel Man (*1969) und Daniel Müller-Friedrichsen (*1975) haben sich mit einer malerischen wie installativen Intervention im letzten Ausstellungsraum zu einer Zusammenarbeit entschlossen. Einzelne Objekte werden in der Gesamtinstallation immer wieder neuen Bezugssystemen unterworfen. Eine große spiegelnde Fläche dupliziert die Malereien und Zeichnungen an den Wänden, die die klassische Präsentationsform von Malerei bewusst unterläuft. Der Dialog beider Künstler versteht sich als Versuchsanordnung, die mehr Fragen stellt als Antworten liefert.',
       },
       {
         type: 'text',
-        text: 'Daniel Schürer (*1965) schließlich zeigt mit “VereinigteSchiffsbauwerft Schürer & Töchter" eine Außenstelle desKunstvereins Via113. Die Münchner Unternehmung wird nach Weimar,Porto, Hannover u. a. Orten damit Teil des Außenstellennetzes desvon Schürer seit 1992 zwischen Hannover und Braunschweig betriebenenKunstraums. Zentrum ist ein temporäres künstlerisches Labor, dasauch als Kommunikationszentrum für Gäste dient. Im Laufe derAusstellung erfährt die Präsentation eine fortschreitendeVeränderung. Einbezogen werden im Sinne eines erweitertenKunstbegriffes sowohl eigene künstlerische Erzeugnisse als auchunterschiedliche, vor Ort entwickelte diskursive Praktiken undVermittlungsmodelle.',
+        text: 'Daniel Schürer (*1965) schließlich zeigt mit “Vereinigte Schiffsbauwerft Schürer & Töchter" eine Außenstelle des Kunstvereins Via113. Die Münchner Unternehmung wird nach Weimar, Porto, Hannover u. a. Orten damit Teil des Außenstellennetzes des von Schürer seit 1992 zwischen Hannover und Braunschweig betriebenen Kunstraums. Zentrum ist ein temporäres künstlerisches Labor, das auch als Kommunikationszentrum für Gäste dient. Im Laufe der Ausstellung erfährt die Präsentation eine fortschreitende Veränderung. Einbezogen werden im Sinne eines erweiterten Kunstbegriffes sowohl eigene künstlerische Erzeugnisse als auch unterschiedliche, vor Ort entwickelte diskursive Praktiken und Vermittlungsmodelle.',
       },
     ],
   },
@@ -332,16 +332,15 @@ export const works: Work[] = [
         type: 'text',
         text: 'Antje Bromma\nSusan Donath\nHlynur Hallsson\nPeter Lundberg\nReiner Maria Matysik\nRita McBride\nUwe Schinn\nSebastian Schrader\nAlexander Steig\nHina Strüver\nMatten Vogel\nJürgen Witte',
       },
-      { type: 'text', text: 'Winterstra§e 23, 30989 Gehrden-Lenthe' },
+      { type: 'text', text: 'Winterstraße 23, 30989 Gehrden-Lenthe' },
       {
         type: 'text',
-        text: 'Öffnungszeiten:\nSamstag und Sonntag 11.00 – 17.00 Uhr\nFührungen:\nSamstag und Sonntag um 15.00 Uhr.\nTelefonische Vereinbarung unter 05108-3489 kontakt@neue-kunst-in-alten-gaerten.de\n[www.neue-kunst-in-alten-gaerten.de](http://www.neue-kunst-in-alten-gaerten.de)',
+        text: 'Öffnungszeiten:\nSamstag und Sonntag 11.00 – 17.00 Uhr\nFührungen:\nSamstag und Sonntag um 15.00 Uhr.\nTelefonische Vereinbarung unter 05108-3489 kontakt@neue-kunst-in-alten-gaerten.de\nwww.neue-kunst-in-alten-gaerten.de',
       },
       {
         type: 'text',
-        text: 'Sehr geehrte Damen und Herren, liebe Freunde, die zweite Ausstellung zeigt neue künstlerische Positionen in den Parks der beiden Rittergüter in Lenthe. Hierzu laden wir Sie herzlich ein. Die Vernissage am Sonntag, den 27.August 2006, beginnt um 11.00 Uhr auf dem Untergut. Carsten Ahrens, Direktor Neues Museum Weserburg Bremen, wird in die Ausstellung einführen. Zur Ausstellung erscheint ein Katalog.',
+        text: 'Sehr geehrte Damen und Herren, liebe Freunde, die zweite Ausstellung zeigt neue künstlerische Positionen in den Parks der beiden Rittergüter in Lenthe. Hierzu laden wir Sie herzlich ein. Die Vernissage am Sonntag, den 27. August 2006, beginnt um 11.00 Uhr auf dem Untergut. Carsten Ahrens, Direktor Neues Museum Weserburg Bremen, wird in die Ausstellung einführen. Zur Ausstellung erscheint ein Katalog.',
       },
-      { type: 'text', text: 'Auflage limitierten Ausweise erhältlich.' },
       { type: 'image', image: image('/images/works/29/0.jpg') },
       { type: 'image', image: image('/images/works/29/1.jpg') },
     ],
@@ -358,7 +357,7 @@ export const works: Work[] = [
       { type: 'text', text: '07.07.2006' },
       {
         type: 'text',
-        text: 'Aufruf zur »HM FYRIR ALLA – WM FÜR ALLE - WC FOR ALL«\nHlynur Hallsson\nFreitag 7.7.2006 \nEinlass ab 16.00 Uhr inklusive Bier- und Würstchenverkauf \nAnpfiff 17.30 Uhr (Spielzeit: 2 x 30 min.) \nAlle Hannoveraner und Gäste der Stadt sind eingeladen, an der von Hlynur Hallsson (IS) initiierten und von ART IG in Kooperation mit dem Kulturbüro Hannover und Hannover 96 veranstalteten »HM FYRIR ALLA – WM FÜR ALLE - WM FOR ALL«teilzunehmen.',
+        text: 'Aufruf zur »HM FYRIR ALLA – WM FÜR ALLE - WC FOR ALL«\nHlynur Hallsson\nFreitag 7.7.2006 \nEinlass ab 16.00 Uhr inklusive Bier- und Würstchenverkauf \nAnpfiff 17.30 Uhr (Spielzeit: 2 x 30 min.) \nAlle Hannoveraner und Gäste der Stadt sind eingeladen, an der von Hlynur Hallsson (IS) initiierten und von ART IG in Kooperation mit dem Kulturbüro Hannover und Hannover 96 veranstalteten »HM FYRIR ALLA – WM FÜR ALLE - WM FOR ALL« teilzunehmen.',
       },
       {
         type: 'text',
@@ -366,9 +365,8 @@ export const works: Work[] = [
       },
       {
         type: 'text',
-        text: 'Einzige Voraussetzung für die Teilnahme ist eine temporäre Mitgliedschaft, die man ab 10,- € Spendeneinsatz zur Refinanzierung der Projektkosten des gesamten „Seitenwechsel“ bei ART IG oder im Kubus Hannover am Theodor-Lessing-Platz 2 erwerben kann. Die Vorlage des Mitgliedsausweises gewährt am 07.07.2006 ab 16:00 Uhr freien Einlass in die AWD-Arena. Aber auch vor Ort sind die dann noch verbliebenen Restbestände der auf 2000er.',
+        text: 'Einzige Voraussetzung für die Teilnahme ist eine temporäre Mitgliedschaft, die man ab 10,- € Spendeneinsatz zur Refinanzierung der Projektkosten des gesamten „Seitenwechsel“ bei ART IG oder im Kubus Hannover am Theodor-Lessing-Platz 2 erwerben kann. Die Vorlage des Mitgliedsausweises gewährt am 07.07.2006 ab 16:00 Uhr freien Einlass in die AWD-Arena. Aber auch vor Ort sind die dann noch verbliebenen Restbestände der auf 2000er Auflage limitierten Ausweise erhältlich.',
       },
-      { type: 'text', text: 'Auflage limitierten Ausweise erhältlich.' },
       {
         type: 'text',
         text: 'Spielregeln?\nJe nachdem, was der Kleiderschrank zu bieten hat, dürfen die Spieler/innen in roten oder blauen T-Shirts aufs Feld – und zwar A L L E !!!',
@@ -539,7 +537,7 @@ export const works: Work[] = [
       },
       {
         type: 'text',
-        text: 'Back in the second half of the 1990s, Hlynur Hallsson would send me post cards from various parts of the world, cards on which he had written sentences in Icelandic – knowing full well that I had no knowledge of that language. In those days incomprehensibility and its aesthetic quality were an integral part of the cultural master plan, very much in the spirit of Johann Heinrich Pestallozi, the Swiss educational reformer who as early as the 18th century had suggested that children be confronted with a language that was foreign to them so that they would recognize that the world cannot be made completely comprehensible.However, the political situation has deteriorated rapidly since then -- brutal neoliberalism and relentless globalization scarcely leave a place for penetrating and perceptive reflections on contemporary aesthetics and an (un-ideological) knowledge of the world. The German author Hermann Hesse expressed views in a like vein when he wrote, “Drowning men sing no arias.” Hlynur Hallsson is also not singing any arias in this new millennium. Although his more recent textual works are often still multilingual – usually English, Icelandic and German – this multilingualism is now less of an isolated occurrence than the expression of a (his) way of life in a globalized internationality.',
+        text: 'Back in the second half of the 1990s, Hlynur Hallsson would send me post cards from various parts of the world, cards on which he had written sentences in Icelandic – knowing full well that I had no knowledge of that language. In those days incomprehensibility and its aesthetic quality were an integral part of the cultural master plan, very much in the spirit of Johann Heinrich Pestallozi, the Swiss educational reformer who as early as the 18th century had suggested that children be confronted with a language that was foreign to them so that they would recognize that the world cannot be made completely comprehensible. However, the political situation has deteriorated rapidly since then -- brutal neoliberalism and relentless globalization scarcely leave a place for penetrating and perceptive reflections on contemporary aesthetics and an (un-ideological) knowledge of the world. The German author Hermann Hesse expressed views in a like vein when he wrote, “Drowning men sing no arias.” Hlynur Hallsson is also not singing any arias in this new millennium. Although his more recent textual works are often still multilingual – usually English, Icelandic and German – this multilingualism is now less of an isolated occurrence than the expression of a (his) way of life in a globalized internationality.',
       },
       {
         type: 'text',
@@ -549,7 +547,7 @@ export const works: Work[] = [
       { type: 'text', text: 'Terror + Fear”' },
       {
         type: 'text',
-        text: 'And at an exhibition in Charlottenborg in 2004 he emblazoned the words “War is terrorism with a bigger budget. Fight terrorism with all power” on the walls of the gallery, thereby mutating it into a political arena.In place of vexing ambiguities and incomprehensibilities, Hlynur Hallsson’s work presents a written challenge to post-capitalist imperialism like the (Iraq) war – which, as Antonio Negri and Michael Hardt pointed out in their anti-globalization primer “Empire,” has allegedly become a mere police action no longer requiring UN approval. And that is fine, for even if these days neoformalistic art and introspection- doting painting have in many places permitted this to be forgotten, enthralling art is -- not at the least –inscribed in moral conscience.',
+        text: 'And at an exhibition in Charlottenborg in 2004 he emblazoned the words “War is terrorism with a bigger budget. Fight terrorism with all power” on the walls of the gallery, thereby mutating it into a political arena. In place of vexing ambiguities and incomprehensibilities, Hlynur Hallsson’s work presents a written challenge to post-capitalist imperialism like the (Iraq) war – which, as Antonio Negri and Michael Hardt pointed out in their anti-globalization primer “Empire,” has allegedly become a mere police action no longer requiring UN approval. And that is fine, for even if these days neoformalistic art and introspection-doting painting have in many places permitted this to be forgotten, enthralling art is -- not at the least – inscribed in moral conscience.',
       },
       {
         type: 'text',
@@ -576,7 +574,7 @@ export const works: Work[] = [
       {
         type: 'text',
         lang: 'de',
-        text: 'z. B. hat der junge Isländer während der la Biennale di Venezia anno 2005 in Venedig in schwarzer Schrift an diverse Häuserwände geschrieben. Und in einer Ausstellung in Charlottenborg 2004 stand klar und deutlich an einer Wand des konsequent zum politischen Zentrums mutierenden Kunstraumes zu lesen: „War is terrorism with a bigger budgetFight terrorism with all power“.Schriftliche Kampfansagen gegen einen postkapitalistischen Imperialismus, dem der (Irak)Krieg, schon Antonio Negri/Michael Hardt weisen in ihrer Antiglobalisierungsfibel „Empire“ daraufhin, vermeintlich zu bloßen Polizeieinsätzen werden, der die UN dann angeblich nicht mehr zuzustimmen braucht, treten so in Hlynur Hallssons Arbeit an die Stelle irritierender Mehr- und Nichtdeutigkeiten. Gut so, denn spannender Kunst ist , auch wenn neoformalistische Kunst und innerlichkeitsverliebte Malerei dies derzeit mancherorts beinahe vergessen lassen, nicht zuletzt ein moralisches Gewissen eingeschrieben!',
+        text: 'z. B. hat der junge Isländer während der la Biennale di Venezia anno 2005 in Venedig in schwarzer Schrift an diverse Häuserwände geschrieben. Und in einer Ausstellung in Charlottenborg 2004 stand klar und deutlich an einer Wand des konsequent zum politischen Zentrums mutierenden Kunstraumes zu lesen: „War is terrorism with a bigger budget Fight terrorism with all power“. Schriftliche Kampfansagen gegen einen postkapitalistischen Imperialismus, dem der (Irak)Krieg, schon Antonio Negri/Michael Hardt weisen in ihrer Antiglobalisierungsfibel „Empire“ daraufhin, vermeintlich zu bloßen Polizeieinsätzen werden, der die UN dann angeblich nicht mehr zuzustimmen braucht, treten so in Hlynur Hallssons Arbeit an die Stelle irritierender Mehr- und Nichtdeutigkeiten. Gut so, denn spannender Kunst ist , auch wenn neoformalistische Kunst und innerlichkeitsverliebte Malerei dies derzeit mancherorts beinahe vergessen lassen, nicht zuletzt ein moralisches Gewissen eingeschrieben!',
       },
       { type: 'image', image: image('/images/works/27/0.jpg') },
       { type: 'image', image: image('/images/works/27/1.jpg') },
@@ -682,7 +680,7 @@ export const works: Work[] = [
   },
   {
     id: 22,
-    title: 'SOCKER',
+    title: 'SOCCER',
     description:
       'Football, from the project BUSH+BLAIR by Hlynur Hallsson in the Giardini during the Venice Biennale, 2005.',
     thumbnail: image('/images/works/22/0.jpg'),
@@ -699,7 +697,7 @@ export const works: Work[] = [
   },
   {
     id: 21,
-    title: 'LA BINNALE',
+    title: 'LA BIENNALE',
     description:
       'BUSH+BLAIR, a project by Hlynur Hallsson in the Giardini during the Venice Biennale, 2005.',
     thumbnail: image('/images/works/21/0.jpg'),
@@ -729,7 +727,7 @@ export const works: Work[] = [
       },
       {
         type: 'text',
-        text: '[www.galerie-robert-drees.de](http://www.galerie-robert-drees.de)',
+        text: '[www.galerie-robert-drees.de](https://galerie-drees.de/)',
       },
       { type: 'image', image: image('/images/works/20/0.jpg') },
       { type: 'image', image: image('/images/works/20/1.jpg') },
@@ -755,7 +753,7 @@ export const works: Work[] = [
       { type: 'title', text: 'BARA - BLOSS - JUST' },
       {
         type: 'text',
-        text: '[Galleri 21 Rådmangatan 5, S-211 56 Malmö](http://www.galleri21.com)',
+        text: '[Galleri 21 Rådmangatan 5, S-211 56 Malmö](https://galleri21.com/)',
       },
       {
         type: 'text',
@@ -819,7 +817,7 @@ export const works: Work[] = [
   },
   {
     id: 18,
-    title: 'CHARLOTTENBERG',
+    title: 'CHARLOTTENBORG',
     description:
       'Wall texts by Hlynur Hallsson at the Charlottenborg autumn exhibition, Copenhagen, 2004.',
     thumbnail: image('/images/works/18/0.jpg'),
@@ -853,7 +851,7 @@ export const works: Work[] = [
       { type: 'text', text: 'June 11 - July 30, 2004' },
       {
         type: 'text',
-        text: '"SET - A Studio Report" shows works of artists represented by Kuckei + Kuckei. There are completed works on display as well as more temporary, roughly sketched material. The show focusses ? last but not least by its way of presentation ? on the element of investigation and presents material usually withheld from a public exhibition. The spectrum ranges from drawing, painting and photography via computer animation and colour print to graffiti and wooden object.',
+        text: '"SET - A Studio Report" shows works of artists represented by Kuckei + Kuckei. There are completed works on display as well as more temporary, roughly sketched material. The show focusses – last but not least by its way of presentation – on the element of investigation and presents material usually withheld from a public exhibition. The spectrum ranges from drawing, painting and photography via computer animation and colour print to graffiti and wooden object.',
       },
       {
         type: 'text',
@@ -1036,7 +1034,7 @@ export const works: Work[] = [
       {
         type: 'text',
         lang: 'de',
-        text: 'Das ist Leo, der Hund von Laura und Inga. Fridrik Haukur ist aber wohl am fleißigsten, mit ihm ´rauszugehen, Angelika macht das auch manchmal. Übrigens nennt Fridrik ihn Trotzki, und seine Lieblingsposition ist, auf dem Rücken im Wohnzimmer zu liegen, wenn dieSonne durchs Fenster scheint.',
+        text: 'Das ist Leo, der Hund von Laura und Inga. Fridrik Haukur ist aber wohl am fleißigsten, mit ihm ´rauszugehen, Angelika macht das auch manchmal. Übrigens nennt Fridrik ihn Trotzki, und seine Lieblingsposition ist, auf dem Rücken im Wohnzimmer zu liegen, wenn die Sonne durchs Fenster scheint.',
       },
       {
         type: 'text',
@@ -1145,7 +1143,7 @@ export const works: Work[] = [
       },
       {
         type: 'text',
-        text: "The first exhibit Mr. Hallsson assembled ” a compilation of other  artists' work “ did not stir much reaction. His second, four graffiti-style sentences scrawled on a wall, created an uproar.",
+        text: "The first exhibit Mr. Hallsson assembled – a compilation of other  artists' work – did not stir much reaction. His second, four graffiti-style sentences scrawled on a wall, created an uproar.",
       },
       {
         type: 'text',
@@ -1161,7 +1159,7 @@ export const works: Work[] = [
       },
       {
         type: 'text',
-        text: "In a remote but beautiful stretch of Texas about 175 miles southwest of Midland ? where President Bush grew up ? Marfa, with roughly 2,500 people, has undergone a gradual but radical transition since the minimalist sculptor Donald Judd began buying buildings there in the 1970's.",
+        text: "In a remote but beautiful stretch of Texas about 175 miles southwest of Midland – where President Bush grew up – Marfa, with roughly 2,500 people, has undergone a gradual but radical transition since the minimalist sculptor Donald Judd began buying buildings there in the 1970's.",
       },
       {
         type: 'text',
@@ -1261,16 +1259,16 @@ export const works: Work[] = [
       {
         type: 'text',
         lang: 'de',
-        text: '**Das Projekt.**\nIn den bisherigen Projekten dieser Reihe entwickelten die Künstlerinnen und Künstler ihre Werke aus den örtlichen Besonderheiten. Der isländische Künstler Hlynur Hallsson verfährt umgekehrt: er infiltriert den Stadtteil in einer öffentlichen Aktion mit zehn Schnappschüssen aus seinem privaten Fotoalbum. An zehn allgemein zugänglichen Orten in Gröpelingen und Walle wird Hlynur Hallsson Kartenständer plazieren, aus dem sich alle Leute bedienen dürfen. Die Karten im Format A5 sind mit einfachen Texten in zehn Sprachen (darunter auch isländisch, türkisch, kurdisch und nigerianisch) versehen. Für jeden Ort gibt es eine eigene Karte. Alle Standplätze werden auf einem begleitenden Poster veröffentlicht. Die Dauer des Projektes wird durch die Nachfrage des Publikums bestimmt: solange der Vorrat reicht! Die Kartenständer können auch skuptural verstanden werden - als eine Plastik, die sich im Laufe des Projektes auflöst und deren Aktionsraum sich in dem Maße erweitert wie sich ihre einzelnen Bestandteile unter sie Menschen verteilen.\n**Eine Karte von Hlynur.** Im Januar1999 habe ich eine Karte von Hlynur erhalten. Sie zeigt in fröhlich-bunten Farben ein beheiztes, sonnenbeschienenes Thermalfreibad in Island. Menschen vergnügen sich im und um das Wasserbecken. Auf die Rückseite hat Hlynur einen Text auf isländisch geschrieben. Kaum etwas ist dabei, das mir verständlich wäre. Dennoch bereitet es mir Freude, daß Hlynur sich die Mühe macht, mir trotz meines vorhersehbaren Unverständnisses etwas in seiner Sprache mitzuteilen.',
+        text: '**Das Projekt.**\nIn den bisherigen Projekten dieser Reihe entwickelten die Künstlerinnen und Künstler ihre Werke aus den örtlichen Besonderheiten. Der isländische Künstler Hlynur Hallsson verfährt umgekehrt: er infiltriert den Stadtteil in einer öffentlichen Aktion mit zehn Schnappschüssen aus seinem privaten Fotoalbum. An zehn allgemein zugänglichen Orten in Gröpelingen und Walle wird Hlynur Hallsson Kartenständer plazieren, aus dem sich alle Leute bedienen dürfen. Die Karten im Format A5 sind mit einfachen Texten in zehn Sprachen (darunter auch isländisch, türkisch, kurdisch und nigerianisch) versehen. Für jeden Ort gibt es eine eigene Karte. Alle Standplätze werden auf einem begleitenden Poster veröffentlicht. Die Dauer des Projektes wird durch die Nachfrage des Publikums bestimmt: solange der Vorrat reicht! Die Kartenständer können auch skuptural verstanden werden - als eine Plastik, die sich im Laufe des Projektes auflöst und deren Aktionsraum sich in dem Maße erweitert wie sich ihre einzelnen Bestandteile unter sie Menschen verteilen.\n**Eine Karte von Hlynur.** Im Januar 1999 habe ich eine Karte von Hlynur erhalten. Sie zeigt in fröhlich-bunten Farben ein beheiztes, sonnenbeschienenes Thermalfreibad in Island. Menschen vergnügen sich im und um das Wasserbecken. Auf die Rückseite hat Hlynur einen Text auf isländisch geschrieben. Kaum etwas ist dabei, das mir verständlich wäre. Dennoch bereitet es mir Freude, daß Hlynur sich die Mühe macht, mir trotz meines vorhersehbaren Unverständnisses etwas in seiner Sprache mitzuteilen.',
       },
       {
         type: 'text',
         lang: 'de',
-        text: 'Bedeutung ist nicht unverrückbar gegeben. Sinnzusammenhänge existieren nicht losgelöst von Ort und Zeit. Sie rekonstruieren sich immer wieder neu in konkreten Akten des Sprechens und des Handelns. An solchen elementaren Lebenserfahrungen und Zusammenhängen setzt Hlynur Hallsson an. Er variiert Elemente der Kommunikation, das meint: Prozesse die Einschlüsse und Aus-schlüsse gleichermaßen produzieren. "Wichtig" heißt eine Postkartenserie, die nach einer Videoarbeit entstand und auf der Menschen in ihrer jeweils eigenen Landessprache (und damit in der Regel auch nur für ihre Landsleute verständlich) ihre brennensten Wünsche mitteilen. "Hier" lautet der Titel einer anderen Arbeit, einer Zeitung die Bilder aus der Heilbronner Stimme mit dreisprachigen Bildunterschriften einer isländischen Tageszeitung kombiniert. Mal klaffen Bild und Text völlig auseinander, mal scheinen sie sich zu ergänzen. Zum "Interview" lud Hallsson Museumsbesucher in Oslo ein, die vor laufender Kamera mit ihm Gespräche führten, die er ausschließlich in isländischer Sprache - und damit für sein Gegenüber zumeist unverständlich - bestritt.\nDer offene Gedankenaustausch kennzeichnet auch das Verhältnis Hlynur Hallssons zu seinen Künstlerkolleginnen und -kollegen. Seinen privaten Wohnraum in Han-nover stellte er ihnen unter dem Label "Kunstraum Wohnraum" schon oft für Aus-stellungen zur Verfügung. "Blatt Blað" heißt das von ihm editierte Kunst- heft im Kleinformat, in dem Künstler unzensiert die Seiten gestalten. "Jeder darf etwas für das Blatt machen" heißt es auf Seite eins. Im Februar erschien die Nr. 38!',
+        text: 'Bedeutung ist nicht unverrückbar gegeben. Sinnzusammenhänge existieren nicht losgelöst von Ort und Zeit. Sie rekonstruieren sich immer wieder neu in konkreten Akten des Sprechens und des Handelns. An solchen elementaren Lebenserfahrungen und Zusammenhängen setzt Hlynur Hallsson an. Er variiert Elemente der Kommunikation, das meint: Prozesse die Einschlüsse und Aus-schlüsse gleichermaßen produzieren. "Wichtig" heißt eine Postkartenserie, die nach einer Videoarbeit entstand und auf der Menschen in ihrer jeweils eigenen Landessprache (und damit in der Regel auch nur für ihre Landsleute verständlich) ihre brennensten Wünsche mitteilen. "Hier" lautet der Titel einer anderen Arbeit, einer Zeitung die Bilder aus der Heilbronner Stimme mit dreisprachigen Bildunterschriften einer isländischen Tageszeitung kombiniert. Mal klaffen Bild und Text völlig auseinander, mal scheinen sie sich zu ergänzen. Zum "Interview" lud Hallsson Museumsbesucher in Oslo ein, die vor laufender Kamera mit ihm Gespräche führten, die er ausschließlich in isländischer Sprache - und damit für sein Gegenüber zumeist unverständlich - bestritt.\nDer offene Gedankenaustausch kennzeichnet auch das Verhältnis Hlynur Hallssons zu seinen Künstlerkolleginnen und -kollegen. Seinen privaten Wohnraum in Han-nover stellte er ihnen unter dem Label "Kunstraum Wohnraum" schon oft für Aus-stellungen zur Verfügung. "Blatt Blað" heißt das von ihm editierte Kunstheft im Kleinformat, in dem Künstler unzensiert die Seiten gestalten. "Jeder darf etwas für das Blatt machen" heißt es auf Seite eins. Im Februar erschien die Nr. 38!',
       },
       {
         type: 'text',
-        text: '**The project.**\nThe artists in the previous projects of this seeeeeeries developed their works by proceeding from special on-site features. The Icelandic artist Hlynur Hallsson does just the opposite: in a public campaign he will infiltrate a city quarter with ten snapshots from his private album. At ten public locations in the Gröpelingen area of Bremen, Hlynur Hallsson plans on setting up postcard racks which may be accessed by anyone. The A5-sized cards contain simple texts in ten languages (including Icelandic, Turkish, Kurdish and Nigerian). Each location has its own card. All locations are published on an information sheet accompanying the rack. The duration of the project depends on public demand: as long as supplies last! The card racks can also be regarded as sculptures which dissolve in the course of the project and whose radius of action expands to the extent that its individual components are spread among people.\n**A postcard from Hlynur.** In January 1999 I received a card from Hlynur Hallsson. It showed a heated, sun-splashed thermal outdoor pool in Island, bathed in cheerful bright colors. People enjoying themselves in and around the pool. On the back of the card Hlynur has written a message in Icelandic. There is hardly anything in it that I can understand. Nevertheless I am quite happy that Hlynur has gone to the effort telling me something in his language despite my foreseen incomprehension.',
+        text: '**The project.**\nThe artists in the previous projects of this series developed their works by proceeding from special on-site features. The Icelandic artist Hlynur Hallsson does just the opposite: in a public campaign he will infiltrate a city quarter with ten snapshots from his private album. At ten public locations in the Gröpelingen area of Bremen, Hlynur Hallsson plans on setting up postcard racks which may be accessed by anyone. The A5-sized cards contain simple texts in ten languages (including Icelandic, Turkish, Kurdish and Nigerian). Each location has its own card. All locations are published on an information sheet accompanying the rack. The duration of the project depends on public demand: as long as supplies last! The card racks can also be regarded as sculptures which dissolve in the course of the project and whose radius of action expands to the extent that its individual components are spread among people.\n**A postcard from Hlynur.** In January 1999 I received a card from Hlynur Hallsson. It showed a heated, sun-splashed thermal outdoor pool in Island, bathed in cheerful bright colors. People enjoying themselves in and around the pool. On the back of the card Hlynur has written a message in Icelandic. There is hardly anything in it that I can understand. Nevertheless I am quite happy that Hlynur has gone to the effort telling me something in his language despite my foreseen incomprehension.',
       },
       {
         type: 'text',
@@ -1305,10 +1303,13 @@ export const works: Work[] = [
         type: 'text',
         text: 'The work is on view 24 -7  in Kensington Market, Toronto and at:',
       },
-      { type: 'text', text: 'http://www.artmetropole.com' },
       {
         type: 'text',
-        text: 'The BALCONY\n183A Augusta Ave \nToronto, Canada\nM5T 2L4\n(01) 416 205 9665\nemail: carls@idirect.com\n[www.artmetropole.com](http://www.artmetropole.com)',
+        text: '[www.artmetropole.com](https://artmetropole.com/)',
+      },
+      {
+        type: 'text',
+        text: 'The BALCONY\n183A Augusta Ave \nToronto, Canada\nM5T 2L4\n(01) 416 205 9665\nemail: carls@idirect.com\n[www.artmetropole.com](https://artmetropole.com/)',
       },
       { type: 'image', image: image('/images/works/8/0.jpeg') },
       { type: 'image', image: image('/images/works/8/1.jpeg') },
@@ -1361,11 +1362,11 @@ export const works: Work[] = [
       { type: 'title', text: 'Þar – There – Dort' },
       {
         type: 'text',
-        text: 'Opnun: Laugardaginn 15. desember 2001 klukkan 16.Sýningin stóð yfir frá 15. desember til 6. janúar 2002.',
+        text: 'Opnun: Laugardaginn 15. desember 2001 klukkan 16. Sýningin stóð yfir frá 15. desember til 6. janúar 2002.',
       },
       {
         type: 'text',
-        text: 'Á sýningunni gefur að líta um 200 myndir með myndatextum. Myndirnar eru teknar úr dagblaðinu "Heilbronner Stimme" sem er gefið út í borginni Heilbronn í suðurhluta Þýskalands en myndatextarnir koma úr dagblaðinu "Degi" frá Akureyri sem hætti að koma út fyrr á árinu. Textar og myndir eru rifin úr samhengi og passa því ekki saman, þannig að ný tengsl myndast. Áhorfendur geta fundið út nýja þýðingu úr myndatextum sem virðast við fyrstu sýn vera á röngum stað og myndir birtast í nýju ljósi. Það sama gildir um 20 mínútna myndband sem Hlynur hefur sett saman. Þar gefur að líta fréttamyndir frá fréttaútsendingum frá CNN, Sky, BBC World, Stöð 2 og Ríkissjónvarpinu. Tal þulanna passar engan vegin við fréttamyndirnar og þar með er vanalegur máti hlustunar og sjónar áhorfandans raskað og við lesum myndirnar á nýjan hátt og leggjum annan skilning í tal fréttaþulanna. Tónlistarmaðurinn Pétur Eyvindsson gerði tónlist við myndbandið.Í verkum sínum rannsakar Hlynur gjarnan tengsl fólks með ólíkan bakgrunn og skoðar hvað það er sem tengir fólk eða sundrar því. Samskipti af öllum toga koma þar við sögu sem og samskiptaleysi.Sýningin var sett upp fyrr á árinu í "Kunstverein Heilbronn" í Þýskalandi og vakti þá mikla athygli. Hlynur gaf út sérstakt "dagblað" í tilefni sýningarinnar, þar sem einungis gefur að líta myndir og myndatexta en allur megintexti er felldur út. Myndatextarnir eru á þremur tungumálum, íslensku, þýsku og ensku sem liggja eins og rauður þráður í gegnum mörg verka Hlyns. Sýningargestir í Slúnkaríki geta tekið blaðið með sér heim en auk þess fengið sér sæti og flett öðrum blöðum, bæklingum og tímaritum milli þess sem myndir eru lesnar og textar Skoðaðir.\nHlynur Hallsson er fæddur á Akureyri 1968, útskrifaðist frá MHÍ 1993 og stundaði framhaldsnám í myndlist í Þýskalandi. Hann hefur verið búsettur í Hannover í rúm átta ár en býr nú á Akureyri og í Hannover. Hann var tilnefndur menningaverðlana DV fyrir verk sitt "Dagbók/Veg(g)ir" á Kjarvalsstöðum og nýverið hlaut hann verðlaun ungra myndlistarmanna í Neðra Saxlandi sem veitt eru af menntamálaráðuneytinu þar.',
+        text: 'Á sýningunni gefur að líta um 200 myndir með myndatextum. Myndirnar eru teknar úr dagblaðinu "Heilbronner Stimme" sem er gefið út í borginni Heilbronn í suðurhluta Þýskalands en myndatextarnir koma úr dagblaðinu "Degi" frá Akureyri sem hætti að koma út fyrr á árinu. Textar og myndir eru rifin úr samhengi og passa því ekki saman, þannig að ný tengsl myndast. Áhorfendur geta fundið út nýja þýðingu úr myndatextum sem virðast við fyrstu sýn vera á röngum stað og myndir birtast í nýju ljósi. Það sama gildir um 20 mínútna myndband sem Hlynur hefur sett saman. Þar gefur að líta fréttamyndir frá fréttaútsendingum frá CNN, Sky, BBC World, Stöð 2 og Ríkissjónvarpinu. Tal þulanna passar engan vegin við fréttamyndirnar og þar með er vanalegur máti hlustunar og sjónar áhorfandans raskað og við lesum myndirnar á nýjan hátt og leggjum annan skilning í tal fréttaþulanna. Tónlistarmaðurinn Pétur Eyvindsson gerði tónlist við myndbandið. Í verkum sínum rannsakar Hlynur gjarnan tengsl fólks með ólíkan bakgrunn og skoðar hvað það er sem tengir fólk eða sundrar því. Samskipti af öllum toga koma þar við sögu sem og samskiptaleysi. Sýningin var sett upp fyrr á árinu í "Kunstverein Heilbronn" í Þýskalandi og vakti þá mikla athygli. Hlynur gaf út sérstakt "dagblað" í tilefni sýningarinnar, þar sem einungis gefur að líta myndir og myndatexta en allur megintexti er felldur út. Myndatextarnir eru á þremur tungumálum, íslensku, þýsku og ensku sem liggja eins og rauður þráður í gegnum mörg verka Hlyns. Sýningargestir í Slúnkaríki geta tekið blaðið með sér heim en auk þess fengið sér sæti og flett öðrum blöðum, bæklingum og tímaritum milli þess sem myndir eru lesnar og textar Skoðaðir.\nHlynur Hallsson er fæddur á Akureyri 1968, útskrifaðist frá MHÍ 1993 og stundaði framhaldsnám í myndlist í Þýskalandi. Hann hefur verið búsettur í Hannover í rúm átta ár en býr nú á Akureyri og í Hannover. Hann var tilnefndur menningaverðlana DV fyrir verk sitt "Dagbók/Veg(g)ir" á Kjarvalsstöðum og nýverið hlaut hann verðlaun ungra myndlistarmanna í Neðra Saxlandi sem veitt eru af menntamálaráðuneytinu þar.',
       },
       { type: 'image', image: image('/images/works/5/0.jpeg') },
       { type: 'image', image: image('/images/works/5/1.jpeg') },
@@ -1450,7 +1451,7 @@ export const works: Work[] = [
       },
       {
         type: 'text',
-        text: '1.    statt zu kopieren, zu doubeln, wenn man so will zu "klonen", führt er,wenn auch minimale, so doch bedeutungsmachende Differenzen vor.',
+        text: '1.    statt zu kopieren, zu doubeln, wenn man so will zu "klonen", führt er, wenn auch minimale, so doch bedeutungsmachende Differenzen vor.',
       },
       {
         type: 'text',
@@ -1466,7 +1467,7 @@ export const works: Work[] = [
       },
       {
         type: 'text',
-        text: 'Auch die Biologie strebt ja mit ihrer Erforschung von der Möglichkeit der künstlichen Produktion von "gleichen", eben geklonten Genen, nach der Option, identisches Leben reproduzieren zu können. Bewusst stellt Hallsson die Frage nach Identität also in genau einem der Kontexte, in denen die Frage nach Subjektivität in Zukunft wohl mitbeantwortet wird. Doch Vorsicht: "die Wahrheit des Subjektes besteht .... in seiner unendlichen Aussetzung." schreibt Jean-Luc Nancy wenige Sätze später. In der Aussetzung im Unheimatlichen, Fremden, im Dazwischen- und Verschiedensein ? kurz und gut: In der Differenz und nicht in der Identität erfahren wir uns und die anderen. Bekanntlich war Bertolt Brechts Herr Keuner bestürzt als ihm ein alter Bekannter testatierte, sich überhaupt nicht verändert zu haben.',
+        text: 'Auch die Biologie strebt ja mit ihrer Erforschung von der Möglichkeit der künstlichen Produktion von "gleichen", eben geklonten Genen, nach der Option, identisches Leben reproduzieren zu können. Bewusst stellt Hallsson die Frage nach Identität also in genau einem der Kontexte, in denen die Frage nach Subjektivität in Zukunft wohl mitbeantwortet wird. Doch Vorsicht: "die Wahrheit des Subjektes besteht .... in seiner unendlichen Aussetzung." schreibt Jean-Luc Nancy wenige Sätze später. In der Aussetzung im Unheimatlichen, Fremden, im Dazwischen- und Verschiedensein – kurz und gut: In der Differenz und nicht in der Identität erfahren wir uns und die anderen. Bekanntlich war Bertolt Brechts Herr Keuner bestürzt als ihm ein alter Bekannter testatierte, sich überhaupt nicht verändert zu haben.',
       },
       {
         type: 'text',

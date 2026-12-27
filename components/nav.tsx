@@ -6,7 +6,7 @@ const items = [
   { href: '/blattblad', label: 'Blatt Blað' },
   { href: '/projects', label: 'Projects' },
   { href: '/works', label: 'Works' },
-  { href: '/catalouges', label: 'Catalouges' },
+  { href: '/catalouges', label: 'Catalogues' },
   { href: '/contact', label: 'Contact' },
 ]
 

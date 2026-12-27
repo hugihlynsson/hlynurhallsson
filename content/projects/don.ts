@@ -18,7 +18,7 @@ export const don: Project = {
       type: 'image',
       image: image('/images/projects/don/2.jpeg'),
       caption:
-        'Alexander Steig(D) mail@alexandersteig.de www.alexandersteig.de "untitled (dead surface)", drawing and slide viewer, 2002',
+        'Alexander Steig(D) mail@alexandersteig.de [www.alexandersteig.de](http://www.alexandersteig.de/) "untitled (dead surface)", drawing and slide viewer, 2002',
     },
     {
       type: 'image',
@@ -61,7 +61,7 @@ export const don: Project = {
         { type: 'text', text: '**The Texas-T-Shirt-Project (August 2002)**' },
         {
           type: 'text',
-          text: 'Rolf Bier (Hannover/Berlin,Germany) asked Hlynur Hallsson - Islandic visiting artist of the Chinati-Foundation - on the 1st of August 2002 to assist in realizing "The Texas-T-shirt-Project".',
+          text: 'Rolf Bier (Hannover/Berlin, Germany) asked Hlynur Hallsson - Islandic visiting artist of the Chinati-Foundation - on the 1st of August 2002 to assist in realizing "The Texas-T-shirt-Project".',
         },
         { type: 'text', text: 'There were three rules given:' },
         {
@@ -87,7 +87,7 @@ export const don: Project = {
       type: 'image',
       image: image('/images/projects/don/11.jpeg'),
       caption:
-        'Michael Laube(D) www.kuckei-kuckei.de "United Colors of Dokumenta 11", lampda print, aluminium, 2002',
+        'Michael Laube(D) [www.kuckei-kuckei.de](https://www.kuckei-kuckei.de/) "United Colors of Dokumenta 11", lampda print, aluminium, 2002',
     },
     {
       type: 'image',
@@ -106,13 +106,13 @@ export const don: Project = {
       type: 'image',
       image: image('/images/projects/don/14.3.jpeg'),
       caption:
-        'Hannes Malte Mahler(D) www.themahler.com "Good luck throw", computerprints and a rubber horseshoe to play with, 2002',
+        'Hannes Malte Mahler(D) [www.themahler.com](http://www.themahler.com/) "Good luck throw", computerprints and a rubber horseshoe to play with, 2002',
     },
     {
       type: 'image',
       image: image('/images/projects/don/15.jpeg'),
       caption:
-        'Anne Berning(D) www.kuckei-kuckei.de "Spleen", painting on aluminium, 2001',
+        'Anne Berning(D) [www.kuckei-kuckei.de](https://www.kuckei-kuckei.de/) "Spleen", painting on aluminium, 2001',
     },
     {
       type: 'image',
@@ -162,7 +162,7 @@ export const don: Project = {
       type: 'image',
       image: image('/images/projects/don/24.jpeg'),
       caption:
-        'Matten Vogel(D) www.kuckei-kuckei.de "Censored by Matten Vogel, don-version", b/w - print, 110 x 70 cm, 2002',
+        'Matten Vogel(D) [www.kuckei-kuckei.de](https://www.kuckei-kuckei.de/) "Censored by Matten Vogel, don-version", b/w - print, 110 x 70 cm, 2002',
     },
     {
       type: 'image',

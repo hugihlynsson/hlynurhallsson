@@ -15,7 +15,7 @@ export const getStaticProps: GetStaticProps<Props> = () => ({
 })
 
 const Catalouges = ({ images }: Props) => (
-  <Page path="/catalouges" title="CATALOUGES" image={images[0]}>
+  <Page path="/catalouges" title="CATALOGUES" image={images[0]}>
     {images.map((image, i) => (
       <div key={image.src} className={styles.catalogue}>
         <Picture
