@@ -6,25 +6,23 @@
   },
   "dependencies": {
     "image-size": "^2.4.0",
-    "next": "^16.4.5",
-    "react": "^19.0.0",
-    "react-dom": "^19.0.0"
+    "next": "^16.5.3",
+    "react": "^19.3.1",
+    "react-dom": "^19.3.1"
   },
   "devDependencies": {
     "@types/node": "^26.0.0",
-    "@types/react": "^19.0.0",
-    "eslint": "^9.0.0",
-    "eslint-config-next": "^16.1.0",
-    "eslint-config-prettier": "^10.0.0",
-    "prettier": "^3.2.0",
+    "@types/react": "^19.3.4",
+    "oxlint": "^1.99.0",
+    "prettier": "^3.10.3",
     "tsx": "^4.23.16",
-    "typescript": "^5.7.0"
+    "typescript": "^7.1.2"
   },
   "scripts": {
     "dev": "next dev",
     "build": "next build",
     "postbuild": "node --import tsx scripts/sitemap.ts",
-    "lint": "eslint --max-warnings 0 .",
+    "lint": "oxlint --deny-warnings",
     "format": "prettier --write \"**/*.{ts,tsx,mjs,css}\"",
     "format:check": "prettier --check \"**/*.{ts,tsx,mjs,css}\"",
     "typecheck": "tsc --noEmit",
