@@ -79,6 +79,14 @@ test('pages have a heading, metadata and working links', async () => {
       `Canonical URL on ${path}`
     )
 
+    assert.doesNotMatch(html, /<script[\s>]/, `JavaScript on ${path}`)
+
+    for (const [nav] of html.matchAll(/<nav[^>]*>/g))
+      assert.match(nav, / aria-label="[^"]+"/, `Unnamed <nav> on ${path}`)
+
+    for (const [link] of html.matchAll(/<a [^>]*aria-current="page"[^>]*>/g))
+      assert.ok(link.includes(` href="${path}"`), `${link} on ${path}`)
+
     for (const [, href] of html.matchAll(/<a [^>]*href="(\/[^"#]*)/g))
       links.set(href, path)
   }
@@ -87,10 +95,12 @@ test('pages have a heading, metadata and working links', async () => {
     assert.ok(paths.includes(href), `Broken link to ${href} on ${path}`)
 })
 
-test('URLs of the old site redirect to the current pages', async () => {
+test('old URLs redirect to the current pages', async () => {
   const redirects = {
     '/index.html': '/',
     '/cv.html': '/cv',
+    '/catalouges': '/catalogues',
+    '/catalouges.html': '/catalogues',
     '/works/1.html': '/works/1',
     '/projects-biginjapan.html': '/projects/biginjapan',
   }

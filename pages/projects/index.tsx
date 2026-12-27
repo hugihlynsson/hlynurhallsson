@@ -14,6 +14,9 @@ interface Props {
   projects: Pick<Project, 'slug' | 'title' | 'thumbnail'>[]
 }
 
+// Nothing is interactive, so no JavaScript is sent. See test/build.test.ts
+export const config = { unstable_runtimeJS: false }
+
 export const getStaticProps: GetStaticProps<Props> = () => ({
   props: {
     nav: projectsNav(),
@@ -27,7 +30,7 @@ export const getStaticProps: GetStaticProps<Props> = () => ({
 
 const Projects = ({ nav, projects }: Props) => (
   <Page path="/projects" title="PROJECTS" image={projects[0].thumbnail}>
-    <SubNav items={nav} />
+    <SubNav label="Projects" items={nav} path="/projects" />
 
     <div className={styles.projects}>
       {projects.map(({ slug, title, thumbnail }, i) => (

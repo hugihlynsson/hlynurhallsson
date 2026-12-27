@@ -6,7 +6,7 @@ const items = [
   { href: '/blattblad', label: 'Blatt Blað' },
   { href: '/projects', label: 'Projects' },
   { href: '/works', label: 'Works' },
-  { href: '/catalouges', label: 'Catalogues' },
+  { href: '/catalogues', label: 'Catalogues' },
   { href: '/contact', label: 'Contact' },
 ]
 
@@ -15,7 +15,7 @@ interface Props {
 }
 
 const Nav = ({ path }: Props) => (
-  <nav className={styles.nav}>
+  <nav className={styles.nav} aria-label="Main">
     <ul>
       <li>
         <Link

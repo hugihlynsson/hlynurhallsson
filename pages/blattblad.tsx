@@ -12,6 +12,9 @@ interface Props {
   issues: Issue[]
 }
 
+// Nothing is interactive, so no JavaScript is sent. See test/build.test.ts
+export const config = { unstable_runtimeJS: false }
+
 export const getStaticProps: GetStaticProps<Props> = () => ({
   props: { about, issues },
 })

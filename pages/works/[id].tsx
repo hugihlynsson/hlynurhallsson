@@ -13,6 +13,9 @@ interface Props {
   nav: NavItem[]
 }
 
+// Nothing is interactive, so no JavaScript is sent. See test/build.test.ts
+export const config = { unstable_runtimeJS: false }
+
 export const getStaticPaths: GetStaticPaths = () => ({
   paths: works.map(({ id }) => ({ params: { id: String(id) } })),
   fallback: false,
@@ -34,7 +37,7 @@ const WorkPage = ({ work, nav }: Props) => {
       description={work.description ?? describe(work.blocks, work.lang)}
       image={firstImage(work.blocks) ?? work.thumbnail}
     >
-      <SubNav items={nav} current={path} />
+      <SubNav label="Works" items={nav} path={path} />
 
       <Blocks
         blocks={work.blocks}
