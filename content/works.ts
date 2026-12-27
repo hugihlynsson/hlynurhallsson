@@ -6,6 +6,7 @@ export const works: Work[] = [
   {
     id: 35,
     title: 'ATTITUDE',
+    year: 2008,
     description:
       'European Attitude, a group exhibition with 21 artists from 12 European countries at the Zendai Museum of Modern Art, Shanghai, 2008.',
     thumbnail: image('/images/works/35/0.jpg'),
@@ -51,6 +52,7 @@ export const works: Work[] = [
   {
     id: 34,
     title: 'THIS',
+    year: 2007,
     description:
       'Wall texts, video, photographs and paint balls by Hlynur Hallsson at DaLí Gallery, Akureyri, 2007. With an essay by Raimar Stange.',
     thumbnail: image('/images/works/34/0.jpg'),
@@ -134,6 +136,7 @@ export const works: Work[] = [
   {
     id: 33,
     title: "SKYLDI' ÉG",
+    year: 2007,
     description:
       'Group exhibition with 21 artists in Ketilhúsið, Akureyri, 2007, marking 200 years since the birth of the poet Jónas Hallgrímsson.',
     lang: 'is',
@@ -160,6 +163,7 @@ export const works: Work[] = [
   {
     id: 32,
     title: 'NEW',
+    year: 2007,
     description:
       'Solo exhibition by Hlynur Hallsson at Kuckei + Kuckei, Berlin, 2007. With the essay “On the road” by Claudia Rahn.',
     thumbnail: image('/images/works/32/0.jpg'),
@@ -203,6 +207,7 @@ export const works: Work[] = [
   {
     id: 31,
     title: 'GLAUBEN UND WISSEN',
+    year: 2006,
     description:
       'Glauben und Wissen (Belief and Knowledge), a group exhibition with 12 artists at Galerie der Künstler, Munich, 2006.',
     lang: 'de',
@@ -290,6 +295,7 @@ export const works: Work[] = [
   {
     id: 30,
     title: 'PREVIEW',
+    year: 2006,
     description:
       'Preview of the group exhibition Glauben und Wissen (Belief and Knowledge) at Kunstverein Via 113, Hildesheim, 2006.',
     lang: 'de',
@@ -321,6 +327,7 @@ export const works: Work[] = [
   {
     id: 29,
     title: 'NEUE KUNST',
+    year: 2006,
     description:
       'Neue Kunst in alten Gärten (New Art in Old Gardens), a group exhibition in the manor parks of Lenthe, Germany, 2006.',
     lang: 'de',
@@ -348,6 +355,7 @@ export const works: Work[] = [
   {
     id: 36,
     title: 'WM',
+    year: 2006,
     description:
       'World Cup for All, a performance by Hlynur Hallsson that invited up to 2,000 people to play football together in the AWD Arena, Hannover, 2006.',
     lang: 'de',
@@ -407,6 +415,7 @@ export const works: Work[] = [
   {
     id: 28,
     title: 'PICTURES',
+    year: 2006,
     description:
       '14 photographs with texts in Icelandic, German and English by Hlynur Hallsson at Jónas Viðar Gallery, Akureyri, 2006.',
     thumbnail: image('/images/works/28/0.jpg'),
@@ -504,6 +513,7 @@ export const works: Work[] = [
   {
     id: 27,
     title: 'AGAIN',
+    year: 2006,
     description:
       'Exhibition by Hlynur Hallsson for the tenth anniversary of Gallerí + in Akureyri, 2006. With an essay by Raimar Stange.',
     thumbnail: image('/images/works/27/0.jpg'),
@@ -589,6 +599,7 @@ export const works: Work[] = [
   {
     id: 26,
     title: 'COLORS',
+    year: 2005,
     description:
       'Five coloured windows by Hlynur Hallsson in the library lounge of the University of Akureyri, 2005.',
     thumbnail: image('/images/works/26/0.jpg'),
@@ -627,6 +638,7 @@ export const works: Work[] = [
   {
     id: 25,
     title: 'SOJO',
+    year: 2005,
     description:
       'Passages to Olymp, an exhibition of media art from Europe at Sojo Gallery, Kumamoto, Japan, 2005.',
     thumbnail: image('/images/works/25/0.jpg'),
@@ -652,6 +664,7 @@ export const works: Work[] = [
   {
     id: 24,
     title: 'YAMABIKO',
+    year: 2005,
     description:
       'Photographs and video by Hlynur Hallsson at the Yamabiko Museum, Mishima, Japan, 2005.',
     thumbnail: image('/images/works/24/0.jpg'),
@@ -664,6 +677,7 @@ export const works: Work[] = [
   {
     id: 23,
     title: 'ROAD MOVIES',
+    year: 2005,
     description:
       'Road movies by Hlynur Hallsson, an exhibition at Gallerí ash, Varmahlíð, Iceland.',
     thumbnail: image('/images/works/23/0.jpg'),
@@ -681,6 +695,7 @@ export const works: Work[] = [
   {
     id: 22,
     title: 'SOCCER',
+    year: 2005,
     description:
       'Football, from the project BUSH+BLAIR by Hlynur Hallsson in the Giardini during the Venice Biennale, 2005.',
     thumbnail: image('/images/works/22/0.jpg'),
@@ -698,6 +713,7 @@ export const works: Work[] = [
   {
     id: 21,
     title: 'LA BIENNALE',
+    year: 2005,
     description:
       'BUSH+BLAIR, a project by Hlynur Hallsson in the Giardini during the Venice Biennale, 2005.',
     thumbnail: image('/images/works/21/0.jpg'),
@@ -716,6 +732,7 @@ export const works: Work[] = [
   {
     id: 20,
     title: 'NOW',
+    year: 2005,
     description:
       'Exhibition by Hlynur Hallsson at Galerie Robert Drees, Hannover, 2005.',
     thumbnail: image('/images/works/20/0.jpg'),
@@ -745,6 +762,7 @@ export const works: Work[] = [
   {
     id: 19,
     title: 'JUST',
+    year: 2005,
     description:
       'Exhibition by Hlynur Hallsson at Galleri 21, Malmö, on communication, language and the reactions to his work in Marfa, Texas.',
     lang: 'sv',
@@ -818,6 +836,7 @@ export const works: Work[] = [
   {
     id: 18,
     title: 'CHARLOTTENBORG',
+    year: 2004,
     description:
       'Wall texts by Hlynur Hallsson at the Charlottenborg autumn exhibition, Copenhagen, 2004.',
     thumbnail: image('/images/works/18/0.jpg'),
@@ -833,6 +852,7 @@ export const works: Work[] = [
   {
     id: 17,
     title: 'ART FORUM',
+    year: 2004,
     description:
       'Wall text about German politicians by Hlynur Hallsson at Art Forum Berlin, 2004.',
     label: 'artforum',
@@ -842,6 +862,7 @@ export const works: Work[] = [
   {
     id: 16,
     title: 'SET',
+    year: 2004,
     description:
       'SET – A Studio Report, a group exhibition of artists represented by Kuckei + Kuckei, Berlin, 2004.',
     thumbnail: image('/images/works/16/0.jpg'),
@@ -897,6 +918,7 @@ export const works: Work[] = [
   {
     id: 14,
     title: 'KARTOGRAFEN',
+    year: 2003,
     description:
       'Die Sehnsucht des Kartografen (The Cartographer’s Longing), a group exhibition at Kunstverein Hannover, 2003–2004.',
     lang: 'de',
@@ -930,6 +952,7 @@ export const works: Work[] = [
   {
     id: 13,
     title: 'SWIM',
+    year: 2003,
     description:
       'Hugi was right, a story in Icelandic, German and English by Hlynur Hallsson about a trip to the swimming pool.',
     thumbnail: image('/images/works/13/0.jpeg'),
@@ -961,6 +984,7 @@ export const works: Work[] = [
   {
     id: 12,
     title: 'KETILHÚS',
+    year: 2003,
     description:
       'Wall text, video and photographs by Hlynur Hallsson in Ketilhúsið, Akureyri.',
     thumbnail: image('/images/works/12/0.jpeg'),
@@ -974,6 +998,7 @@ export const works: Work[] = [
   {
     id: 11,
     title: 'MOVIES',
+    year: 2003,
     description:
       'Video stills with everyday stories in Icelandic, German and English by Hlynur Hallsson.',
     thumbnail: image('/images/works/11/0.jpeg'),
@@ -1105,6 +1130,7 @@ export const works: Work[] = [
   {
     id: 10,
     title: 'USA - EEU',
+    year: 2002,
     description:
       'Wall texts by Hlynur Hallsson at the Chinati Foundation in Marfa, Texas, 2002, and the debate they caused about politics and free speech.',
     label: 'usa-eeu',
@@ -1248,6 +1274,7 @@ export const works: Work[] = [
   {
     id: 9,
     title: 'THANKS',
+    year: 2002,
     description:
       'A public campaign by Hlynur Hallsson in the Gröpelingen district of Bremen, 2002.',
     blocks: [
@@ -1279,6 +1306,7 @@ export const works: Work[] = [
   {
     id: 8,
     title: 'THE BALCONY',
+    year: 2001,
     description:
       '“Yes” in four languages and three colours, Hlynur Hallsson’s Canadian debut at The Balcony, Toronto, 2001–2002.',
     thumbnail: image('/images/works/8/0.jpeg'),
@@ -1320,6 +1348,7 @@ export const works: Work[] = [
   {
     id: 7,
     title: 'FRIENDS',
+    year: 2001,
     description:
       'A photograph with a story in Icelandic, German and English by Hlynur Hallsson about Lóa and her friends, 2001.',
     thumbnail: image('/images/works/7/0.jpeg'),
@@ -1354,6 +1383,7 @@ export const works: Work[] = [
   {
     id: 5,
     title: 'THERE',
+    year: 2001,
     description:
       'Around 200 photographs from a German newspaper paired with captions from an Icelandic one, by Hlynur Hallsson, 2001–2002.',
     lang: 'is',
@@ -1376,6 +1406,7 @@ export const works: Work[] = [
   {
     id: 4,
     title: 'HERE',
+    year: 2001,
     description:
       'Photographs from a Heilbronn newspaper with captions from an Akureyri one, an installation by Hlynur Hallsson at Kunstverein Heilbronn, 2001.',
     thumbnail: image('/images/works/4/0.jpeg'),
@@ -1431,6 +1462,7 @@ export const works: Work[] = [
   {
     id: 3,
     title: 'QUESTIONS',
+    year: 2000,
     description:
       'Photographs with questions to answer online, a work by Hlynur Hallsson for the Max Planck Institute in Hannover, 2000.',
     lang: 'de',
@@ -1480,6 +1512,7 @@ export const works: Work[] = [
   {
     id: 2,
     title: 'STREETS',
+    year: 1998,
     description:
       'Four panels cut to the shape of Icelandic streets, with postcards of childhood memories, by Hlynur Hallsson, 1998.',
     lang: 'de',
@@ -1498,6 +1531,7 @@ export const works: Work[] = [
   {
     id: 1,
     title: 'GÚLP',
+    year: 1996,
     description:
       'Gallerí Gúlp, a gallery in a cardboard box, with work by Hlynur Hallsson.',
     thumbnail: image('/images/works/1/0.jpeg'),

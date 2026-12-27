@@ -127,6 +127,13 @@ test('pages have a heading, metadata and working links', async () => {
     assert.ok(paths.includes(href), `Broken link to ${href} on ${path}`)
 })
 
+test('the works page links to every work', async () => {
+  const html = await (await fetch(`${origin}/works`)).text()
+  const works = sitemapPaths().filter((path) => path.startsWith('/works/'))
+  assert.ok(works.length > 0, 'There are no works')
+  for (const path of works) assert.ok(html.includes(`href="${path}"`), path)
+})
+
 test('unknown URLs show an error page with navigation', async () => {
   for (const path of ['/unknown', '/works/unknown', '/projects/unknown']) {
     const response = await fetch(origin + path)

@@ -40,3 +40,8 @@ export const describe = (
 
 export const firstImage = (blocks: Block[]) =>
   blocks.find((b): b is ImageBlock => b.type === 'image')?.image
+
+export const firstTitle = (blocks: Block[]) => {
+  for (const block of blocks)
+    if (block.type === 'title') return plainText(block.text)
+}

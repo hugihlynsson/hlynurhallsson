@@ -1,0 +1,10 @@
+.title {
+  font-size: 16px;
+  font-weight: 600;
+  text-transform: uppercase;
+  margin: 0 0 16px;
+}
+
+.year {
+  font-weight: 400;
+}
