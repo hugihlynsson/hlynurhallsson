@@ -1,12 +1,5 @@
 import type { Block, ImageBlock } from '../content/types'
-
-/** Strips the markup that <RichText> supports. */
-export const plainText = (text: string) =>
-  text
-    .replace(/\*\*([^*]+)\*\*/g, '$1')
-    .replace(/\[([^\]]+)\]\([^)]+\)/g, '$1')
-    .replace(/\s+/g, ' ')
-    .trim()
+import { plainText } from './rich-text'
 
 /** Columns hold translations of the same text, so only the first is used. */
 const texts = (blocks: Block[]): string[] =>

@@ -58,9 +58,13 @@ const SectionPage = ({ project, section, nav, sections }: Props) => {
         `${section.label} in ${project.title}, a project by Hlynur Hallsson.`
       }
       image={firstImage(section.blocks)}
+      hasOwnHeading
     >
       <SubNav items={nav} current={projectPath} />
-      <ProjectHeading>{project.title}</ProjectHeading>
+      <ProjectHeading>
+        {project.title}
+        <span className="visually-hidden">: {section.label}</span>
+      </ProjectHeading>
       <SubNav items={sections} current={path} />
 
       <Blocks

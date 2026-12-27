@@ -5,7 +5,7 @@ import Picture from '../components/picture'
 import RichText from '../components/rich-text'
 import { home } from '../content/home'
 import type { ImageBlock } from '../content/types'
-import { plainText } from '../lib/text'
+import { plainText } from '../lib/rich-text'
 
 interface Props {
   images: ImageBlock[]

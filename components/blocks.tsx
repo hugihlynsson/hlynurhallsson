@@ -1,5 +1,5 @@
 import type { Block } from '../content/types'
-import { plainText } from '../lib/text'
+import { plainText } from '../lib/rich-text'
 import Picture from './picture'
 import RichText from './rich-text'
 
@@ -35,15 +35,15 @@ const Blocks = ({ blocks, imageAlt, eagerFirstImage = false }: Props) => {
             )
           case 'title':
             return (
-              <h3 key={i}>
+              <h2 key={i}>
                 <RichText text={block.text} />
-              </h3>
+              </h2>
             )
           case 'subtitle':
             return (
-              <h4 key={i}>
+              <h3 key={i}>
                 <RichText text={block.text} />
-              </h4>
+              </h3>
             )
           case 'text':
             return (
@@ -54,7 +54,7 @@ const Blocks = ({ blocks, imageAlt, eagerFirstImage = false }: Props) => {
           case 'list':
             return (
               <section key={i} className="list">
-                <h4>{block.title}</h4>
+                <h3>{block.title}</h3>
                 {block.items.map((item, j) => (
                   <p key={j}>
                     <RichText text={item} />
@@ -91,7 +91,7 @@ const Blocks = ({ blocks, imageAlt, eagerFirstImage = false }: Props) => {
           line-height: 1.5;
           margin-top: 8px;
         }
-        .blocks h3 {
+        .blocks h2 {
           font-size: 16px;
           font-weight: 600;
           text-transform: uppercase;
@@ -99,7 +99,7 @@ const Blocks = ({ blocks, imageAlt, eagerFirstImage = false }: Props) => {
           padding-bottom: 8px;
           margin: 0 0 16px;
         }
-        .blocks h4 {
+        .blocks h3 {
           font-size: 14px;
           font-weight: 600;
           border-bottom: 3px solid black;
@@ -118,7 +118,7 @@ const Blocks = ({ blocks, imageAlt, eagerFirstImage = false }: Props) => {
         .blocks .list {
           margin: 24px 0;
         }
-        .blocks .list h4 {
+        .blocks .list h3 {
           border: 0;
           padding: 0;
           margin: 0 0 8px;
@@ -135,7 +135,7 @@ const Blocks = ({ blocks, imageAlt, eagerFirstImage = false }: Props) => {
           border-top: 3px solid black;
           border-bottom: 3px solid black;
         }
-        .blocks aside h3 {
+        .blocks aside h2 {
           border: 0;
           padding: 0;
           margin: 0 0 8px;
