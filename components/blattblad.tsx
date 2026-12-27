@@ -1,37 +1,31 @@
-import { ReactNode } from 'react'
+import type { Issue } from '../content/types'
+import Picture from './picture'
 
-interface Props {
-  imageUrl?: string
-  version: string
-  time?: string
-  contributors: ReactNode[]
-}
-
-const BlattBlad = ({ imageUrl, version, time, contributors }: Props) => (
+const BlattBlad = ({ cover, version, time, contributors }: Issue) => (
   <article>
-    <img src={imageUrl} alt={`BlattBlað ${version}`} />
+    {cover && <Picture image={cover} alt={`BlattBlað ${version}`} />}
 
-    <header>
-      <h1>
-        {!imageUrl && 'Blatt Blað '}
-        {version} {time}
-      </h1>
-    </header>
+    <h2>
+      {!cover && 'Blatt Blað '}
+      {version} {time}
+    </h2>
 
     <ul>
       {contributors.map((contributor, index) => (
-        <li key={index}>{contributor}</li>
+        <li key={index}>
+          {typeof contributor === 'string' ? (
+            contributor
+          ) : (
+            <>
+              {contributor.name} <em>{contributor.note}</em>
+            </>
+          )}
+        </li>
       ))}
     </ul>
 
     <style jsx>{`
-      img {
-        max-width: 100%;
-        height: auto;
-        border: 1px solid black;
-      }
-
-      h1 {
+      h2 {
         font-size: 1em;
         text-transform: uppercase;
       }

@@ -1,6 +1,7 @@
 {
   "license": "MIT",
   "dependencies": {
+    "image-size": "^2.4.0",
     "next": "^16.4.5",
     "react": "^19.0.0",
     "react-dom": "^19.0.0"
@@ -17,8 +18,10 @@
   "scripts": {
     "dev": "next dev",
     "build": "next build",
-    "lint": "eslint pages components",
-    "format": "prettier --write \"**/*.{ts,tsx}\"",
+    "postbuild": "node scripts/sitemap.mjs",
+    "lint": "eslint --max-warnings 0 .",
+    "format": "prettier --write \"**/*.{ts,tsx,mjs,css}\"",
+    "format:check": "prettier --check \"**/*.{ts,tsx,mjs,css}\"",
     "typecheck": "tsc --noEmit"
   }
 }

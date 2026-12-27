@@ -1,80 +1,64 @@
-import Head from 'next/head'
-import { useRouter } from 'next/router'
+import { GetStaticProps } from 'next'
 import Link from 'next/link'
 
-import Frame from '../../components/frame'
-import Nav from '../../components/nav'
-import ProjectsNav from '../../components/projects-nav'
+import Page from '../../components/page'
+import Picture from '../../components/picture'
+import SubNav from '../../components/sub-nav'
+import { projects } from '../../content/projects'
+import type { Project } from '../../content/types'
+import { projectsNav, type NavItem } from '../../lib/navigation'
 
-const projects = [
-  {
-    slug: 'biginjapan',
-    image: '/images/projects/biginjapan/1.jpeg',
-    label: 'BIG IN JAPAN',
-  },
-  { slug: 'never', image: '/images/projects/never/0.jpg', label: 'NEVER' },
-  {
-    slug: 'kw',
-    image: '/images/projects/kw/0.jpeg',
-    label: 'KUNSTRAUM WOHNRAUM',
-  },
-  { slug: 'don', image: '/images/projects/don/0.jpeg', label: 'DON' },
-  { slug: 'pile', image: '/images/projects/pile/0.gif', label: 'PILE' },
-  { slug: 'minimo', image: '/images/projects/minimo/0.jpg', label: 'MINIMO' },
-]
-
-const Projects = () => {
-  const router = useRouter()
-
-  return (
-    <Frame>
-      <Head>
-        <title>PROJECTS // HLYNUR HALLSSON</title>
-      </Head>
-
-      <Nav path={router.route} />
-      <ProjectsNav current="" />
-
-      <div className="grid">
-        {projects.map((project) => (
-          <Link
-            key={project.slug}
-            href={`/projects/${project.slug}`}
-            className="project-link"
-          >
-            <img src={project.image} alt={project.label} />
-            <span>{project.label}</span>
-          </Link>
-        ))}
-      </div>
-
-      <style jsx>{`
-        .grid {
-          display: flex;
-          flex-direction: column;
-          gap: 24px;
-          margin-top: 16px;
-        }
-      `}</style>
-      <style jsx global>{`
-        .project-link {
-          display: block;
-          text-decoration: none;
-          color: black;
-          text-transform: uppercase;
-        }
-        .project-link img {
-          display: block;
-          max-width: 100%;
-        }
-        .project-link span {
-          display: block;
-          font-size: 14px;
-          margin-top: 8px;
-        }
-      `}</style>
-    </Frame>
-  )
+interface Props {
+  nav: NavItem[]
+  projects: Pick<Project, 'slug' | 'title' | 'thumbnail'>[]
 }
+
+export const getStaticProps: GetStaticProps<Props> = () => ({
+  props: {
+    nav: projectsNav(),
+    projects: projects.map(({ slug, title, thumbnail }) => ({
+      slug,
+      title,
+      thumbnail,
+    })),
+  },
+})
+
+const Projects = ({ nav, projects }: Props) => (
+  <Page path="/projects" title="PROJECTS" image={projects[0].thumbnail}>
+    <SubNav items={nav} />
+
+    <div className="grid">
+      {projects.map(({ slug, title, thumbnail }, i) => (
+        <Link key={slug} href={`/projects/${slug}`} className="project-link">
+          <Picture image={thumbnail} alt="" eager={i === 0} />
+          <span>{title}</span>
+        </Link>
+      ))}
+    </div>
+
+    <style jsx>{`
+      .grid {
+        display: flex;
+        flex-direction: column;
+        gap: 24px;
+        margin-top: 16px;
+      }
+    `}</style>
+    <style jsx global>{`
+      .project-link {
+        display: block;
+        text-decoration: none;
+        color: black;
+        text-transform: uppercase;
+      }
+      .project-link span {
+        display: block;
+        font-size: 14px;
+        margin-top: 8px;
+      }
+    `}</style>
+  </Page>
+)
 
 export default Projects
