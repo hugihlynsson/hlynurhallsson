@@ -135,7 +135,7 @@ export const kw: Project = {
         { type: 'title', text: 'JORIS RADEMAKER' },
         {
           type: 'text',
-          text: 'Sunnudaginn 6. janúar 2008 klukkan 11-13 opnar Joris Rademaker sýninguna Mannleg tilvist í Kunstraum Wohnraum á Akureyri. Joris er Hollendingur en hefur fengist við myndlist síðan 1983. Hann var útnefndur bæjarlistamaður Akureyrar árið 2006. Joris vinnur með blandaða tækni og oft með mismunandi þema í lengri tíma í senn. Þetta er einhverskonar yfirlitssýning inni á heimili þar sem verkin samræmast alvöru og leik heimilisfólksins. Þau eru unnin út frá pússluspilskubbi, og í mismunandi tækni, vatnsliti, veggfóður, sprey, þrykk, málverk, ljósrit, klippimynd og sem objekt eða hlutir.Kunstraum Wohnraum hefur verið starfrækt frá árinu 1994, fyrst í Hannover og nú á Akureyri. Það er til húsa á heimili Hlyns Hallssonar og Kristínar Kjartansdóttur í Ásabyggð 2. Sýning Jorisar Rademakers stendur til 2. mars 2008 og er opin eftir samkomulagi og hægt er að hringja í síma 4623744.',
+          text: 'Sunnudaginn 6. janúar 2008 klukkan 11-13 opnar Joris Rademaker sýninguna Mannleg tilvist í Kunstraum Wohnraum á Akureyri. Joris er Hollendingur en hefur fengist við myndlist síðan 1983. Hann var útnefndur bæjarlistamaður Akureyrar árið 2006. Joris vinnur með blandaða tækni og oft með mismunandi þema í lengri tíma í senn. Þetta er einhverskonar yfirlitssýning inni á heimili þar sem verkin samræmast alvöru og leik heimilisfólksins. Þau eru unnin út frá pússluspilskubbi, og í mismunandi tækni, vatnsliti, veggfóður, sprey, þrykk, málverk, ljósrit, klippimynd og sem objekt eða hlutir. Kunstraum Wohnraum hefur verið starfrækt frá árinu 1994, fyrst í Hannover og nú á Akureyri. Það er til húsa á heimili Hlyns Hallssonar og Kristínar Kjartansdóttur í Ásabyggð 2. Sýning Jorisar Rademakers stendur til 2. mars 2008 og er opin eftir samkomulagi og hægt er að hringja í síma 4623744.',
         },
         { type: 'subtitle', text: 'MANNLEG TILVIST 06.01. - 02.03.2008' },
         {
@@ -144,7 +144,7 @@ export const kw: Project = {
         },
         {
           type: 'text',
-          text: 'Fyrir tilviljun rakst Joris dag nokkurn á barnaleikföng frá því um 1960 sem tengdamóðir hans hafði fundið undir rúmi á hótelherbergi sem hún þreif í sumarvinnu. Þetta voru marglit plastleikföng ódýr og fjöldaframleidd sem bæði gátu verið gestaþraut og púsluspil. Joris heillaðist af margbreytileika fígúranna og valdi sér eina rauða á litinn og fór að þróa hana áfram í mismunandi myndform og í margvísleg efni. Hún minnti hann á teikningu Leonardós daVinci sem stendur eins og fimmarma stjarna þar sem höfuð og útlimir vísa í mismunandi áttir. Myndverk Jorisar með þessari fígúru fjalla um einstaklinginn í alheiminum - stundum aleinan og stundum í félagslegu samhengi, mis nánu. Stundum í skipulögðum munstrum - eins og samfélagsstrúktúrinn. Í þessari fígúru tjáir Joris alvöru og gleði lífsins - einstaklingsins og heildarinnar.Joris sýndi mismunandi seríur af þessari fígúru á árunum 1994-97 en er núna að nýju að endurbæta og loka þessu þema. Þetta er því einskonar yfirlitssýning - inni á heimili þar sem verkin samræmast alvöru og leik heimilisfólksins.',
+          text: 'Fyrir tilviljun rakst Joris dag nokkurn á barnaleikföng frá því um 1960 sem tengdamóðir hans hafði fundið undir rúmi á hótelherbergi sem hún þreif í sumarvinnu. Þetta voru marglit plastleikföng ódýr og fjöldaframleidd sem bæði gátu verið gestaþraut og púsluspil. Joris heillaðist af margbreytileika fígúranna og valdi sér eina rauða á litinn og fór að þróa hana áfram í mismunandi myndform og í margvísleg efni. Hún minnti hann á teikningu Leonardós da Vinci sem stendur eins og fimmarma stjarna þar sem höfuð og útlimir vísa í mismunandi áttir. Myndverk Jorisar með þessari fígúru fjalla um einstaklinginn í alheiminum - stundum aleinan og stundum í félagslegu samhengi, mis nánu. Stundum í skipulögðum munstrum - eins og samfélagsstrúktúrinn. Í þessari fígúru tjáir Joris alvöru og gleði lífsins - einstaklingsins og heildarinnar. Joris sýndi mismunandi seríur af þessari fígúru á árunum 1994-97 en er núna að nýju að endurbæta og loka þessu þema. Þetta er því einskonar yfirlitssýning - inni á heimili þar sem verkin samræmast alvöru og leik heimilisfólksins.',
         },
         { type: 'subtitle', text: 'CV' },
         {
@@ -292,7 +292,7 @@ export const kw: Project = {
         },
         {
           type: 'text',
-          text: 'Sýningar:\nCafé Karolina Akureyri 2004\nFuglafjord, Fuglafjörður,Færeyjar 2004\nÚtskriftarsýning Myndlistaskólans á Akureyri 2004\nKetilhús Akureyri 2004\nDeiglan Akureyri 2004\ngalleri Svarti kassinn 2004\nBögglageymslan Akureyri 2003\nLansbankinn Akureyri 2002, 2003',
+          text: 'Sýningar:\nCafé Karolina Akureyri 2004\nFuglafjord, Fuglafjörður, Færeyjar 2004\nÚtskriftarsýning Myndlistaskólans á Akureyri 2004\nKetilhús Akureyri 2004\nDeiglan Akureyri 2004\ngalleri Svarti kassinn 2004\nBögglageymslan Akureyri 2003\nLansbankinn Akureyri 2002, 2003',
         },
         { type: 'image', image: image('/images/projects/kw/baldvin/1.jpeg') },
         { type: 'image', image: image('/images/projects/kw/baldvin/2.jpeg') },

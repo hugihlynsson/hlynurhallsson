@@ -30,7 +30,7 @@ export const pile: Project = {
     },
     {
       type: 'text',
-      text: '**Eröffnung** am Samstag, 11. Mai um 16 Uhr\nOpening on saturday, may11th. 2002 at 16.00\nLaura Horelli (Helsinki/Berlin) + Matten Vogel (Berlin)',
+      text: '**Eröffnung** am Samstag, 11. Mai um 16 Uhr\nOpening on saturday, may 11th. 2002 at 16.00\nLaura Horelli (Helsinki/Berlin) + Matten Vogel (Berlin)',
     },
     {
       type: 'text',
@@ -358,7 +358,7 @@ export const pile: Project = {
         },
         {
           type: 'text',
-          text: "Gruppenausstellungen (Auswahl) - Selected Group Exhibitions\n2002 Provisional Worlds, Art Gallery of Ontario, Toronto\n2001 Promises, Contemporary Art Gallery, Vancouver\nForever, Embassy of Canada, Beijing\nFirst Light, Bellevue Art Museum, WA\n2000 Minmal Pop, Traywick Gallery, Berkeley,CA\nMinutia, SECCA, North Carolina\nClimbing the Walls, Robert Birch Gallery, Toronto\n1999 New Urban Sculpture, New York Public Art Fund Commission\nSpatial Interest, Workspace, New York\nSummit, Galerie 5020, Salzburg\nEitthvað - Etwas - Something, Kunstverein Hannover\nI'm the Boss of Myself, Sara Meltzer, New York\n1997 Wrong Place, Right Time, Double Pleasure, New York\nFace Value, PS 122, New York\nVague Pop Part One, View Room, New York\n1996 Limousine, Free Parking, Toronto\nMGSA Group Show, 420 West Broadway, New York",
+          text: "Gruppenausstellungen (Auswahl) - Selected Group Exhibitions\n2002 Provisional Worlds, Art Gallery of Ontario, Toronto\n2001 Promises, Contemporary Art Gallery, Vancouver\nForever, Embassy of Canada, Beijing\nFirst Light, Bellevue Art Museum, WA\n2000 Minmal Pop, Traywick Gallery, Berkeley, CA\nMinutia, SECCA, North Carolina\nClimbing the Walls, Robert Birch Gallery, Toronto\n1999 New Urban Sculpture, New York Public Art Fund Commission\nSpatial Interest, Workspace, New York\nSummit, Galerie 5020, Salzburg\nEitthvað - Etwas - Something, Kunstverein Hannover\nI'm the Boss of Myself, Sara Meltzer, New York\n1997 Wrong Place, Right Time, Double Pleasure, New York\nFace Value, PS 122, New York\nVague Pop Part One, View Room, New York\n1996 Limousine, Free Parking, Toronto\nMGSA Group Show, 420 West Broadway, New York",
         },
       ],
     },

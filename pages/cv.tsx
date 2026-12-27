@@ -4,6 +4,7 @@ import Heading from '../components/heading'
 import Page from '../components/page'
 import { cv } from '../content/cv'
 import type { CVSection } from '../content/types'
+import { image, type SizedImage } from '../lib/image'
 import styles from './cv.module.css'
 
 const CVList = ({ entries, note }: Omit<CVSection, 'title'>) => (
@@ -26,17 +27,19 @@ const CVList = ({ entries, note }: Omit<CVSection, 'title'>) => (
 
 interface Props {
   sections: CVSection[]
+  portrait: SizedImage
 }
 
 export const getStaticProps: GetStaticProps<Props> = () => ({
-  props: { sections: cv },
+  props: { sections: cv, portrait: image('/images/cv/2.jpg') },
 })
 
-const CV = ({ sections }: Props) => (
+const CV = ({ sections, portrait }: Props) => (
   <Page
     path="/cv"
     title="CV"
     description="Biography, exhibitions, performances, publications and bibliography of the visual artist Hlynur Hallsson."
+    image={portrait}
   >
     {sections.map(({ title, ...section }) => (
       <section key={title} className={styles.section}>
@@ -48,7 +51,7 @@ const CV = ({ sections }: Props) => (
     <section className={styles.section}>
       <Heading as="h2">Slóðir - Links - Links</Heading>
       <p>
-        <a href="http://hlynur.is/" target="_blank" rel="noreferrer">
+        <a href="https://hlynur.is/" target="_blank" rel="noreferrer">
           hlynur.is
         </a>
         <br />
@@ -56,7 +59,11 @@ const CV = ({ sections }: Props) => (
           hallsson.de
         </a>
         <br />
-        <a href="http://www.kuckei-kuckei.de/" target="_blank" rel="noreferrer">
+        <a
+          href="https://www.kuckei-kuckei.de/"
+          target="_blank"
+          rel="noreferrer"
+        >
           kuckei-kuckei.de
         </a>
       </p>
