@@ -4,6 +4,8 @@ import type { Project } from '../types'
 export const bigInJapan: Project = {
   slug: 'biginjapan',
   title: 'BIG IN JAPAN',
+  description:
+    'Big in Japan, an exhibition with six artists curated by Hlynur Hallsson at Sojo Gallery, Kumamoto, 2005.',
   heading: 'BIG IN JAPAN',
   thumbnail: image('/images/projects/biginjapan/1.jpeg'),
   blocks: [

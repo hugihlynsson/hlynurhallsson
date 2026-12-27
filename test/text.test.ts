@@ -34,15 +34,15 @@ test('plainText strips markup and collapses whitespace', () => {
   assert.equal(plainText(' **a**\n\n[b](https://c.is)  d '), 'a b d')
 })
 
-test('describe joins text blocks and uses the first column', () => {
+test('describe joins text blocks and prefers English', () => {
   const blocks: Block[] = [
     { type: 'title', text: 'Title' },
     { type: 'text', text: 'One' },
     {
       type: 'columns',
       columns: [
-        { blocks: [{ type: 'text', text: 'two' }] },
         { lang: 'de', blocks: [{ type: 'text', text: 'zwei' }] },
+        { blocks: [{ type: 'text', text: 'two' }] },
       ],
     },
   ]
@@ -50,9 +50,18 @@ test('describe joins text blocks and uses the first column', () => {
   assert.equal(describe([]), undefined)
 })
 
+test('describe uses the first language when there is no English', () => {
+  const blocks: Block[] = [
+    { type: 'text', text: 'einn' },
+    { type: 'text', lang: 'de', text: 'zwei' },
+    { type: 'text', text: 'þrír' },
+  ]
+  assert.equal(describe(blocks, 'is'), 'einn þrír')
+})
+
 test('describe cuts long text at a word boundary', () => {
   assert.equal(
-    describe([{ type: 'text', text: 'one two three' }], 9),
+    describe([{ type: 'text', text: 'one two three' }], 'en', 9),
     'one two…'
   )
 })

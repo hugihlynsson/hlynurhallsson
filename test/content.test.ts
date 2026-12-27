@@ -56,6 +56,15 @@ test('only the first section can share the slug of its project', () => {
     )
 })
 
+test('works and projects have a unique description of a suitable length', () => {
+  const descriptions = [...works, ...projects].map(({ title, description }) => {
+    assert.ok(description, `${title} has no description`)
+    assert.ok(description.length <= 160, `Too long: ${description}`)
+    return description
+  })
+  assertUnique(descriptions, 'description')
+})
+
 // React uses these as keys
 test('images and CV sections that are listed by key are unique', () => {
   assertUnique(

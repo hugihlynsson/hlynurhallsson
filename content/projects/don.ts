@@ -4,6 +4,8 @@ import type { Project } from '../types'
 export const don: Project = {
   slug: 'don',
   title: 'DON',
+  description:
+    'Don, an exhibition with works by artists from Europe and North America, organised by Hlynur Hallsson at the Chinati Foundation, Marfa, Texas, 2002.',
   thumbnail: image('/images/projects/don/0.jpeg'),
   blocks: [
     { type: 'image', image: image('/images/projects/don/0.jpeg') },

@@ -4,12 +4,15 @@ import type { Project } from '../types'
 export const kw: Project = {
   slug: 'kw',
   title: 'KUNSTRAUM WOHNRAUM',
+  description:
+    'Kunstraum Wohnraum, an exhibition space in the home of Hlynur Hallsson and Kristín Kjartansdóttir since 1994, first in Hannover and later in Akureyri.',
   label: 'KW',
   heading: 'KUNSTRAUM WOHNRAUM',
   thumbnail: image('/images/projects/kw/0.jpeg'),
   blocks: [
     {
       type: 'text',
+      lang: 'is',
       text: 'var stofnað af Hlyni Hallssyni og Jan Fehlis og árið 1994. Á heimili Hlyns Hallssonar og Kristínar Kjartansdóttur hafa listamenn haldið sýningar síðan. Eftir því sem fjölskyldan hefur flutt hefur sýningarrýmið einnig flutt sig um set. Flestir myndlistarmennirnir setja upp sýningarnar með heimilisaðstæðurnar í huga og hafa notað hin ýmsu herbergi, eldhús, svefnherbergi, barnaherbergi, baðherbergi, ganga, stiga, svalir, garð og svo framvegis þó að oftast séu sýningarnar í stofunni. Í Ásabyggðinni eru sýningarnar í stofu/eldhúsi.',
     },
     {
@@ -95,6 +98,9 @@ export const kw: Project = {
     {
       slug: 'ragnar',
       label: 'RAGNAR',
+      description:
+        'Photographs by Ragnar Kjartansson, taken with his phone in Paris, at Kunstraum Wohnraum, Akureyri, 2008.',
+      lang: 'is',
       blocks: [
         { type: 'title', text: 'RAGNAR KJARTANSSON' },
         {
@@ -122,6 +128,9 @@ export const kw: Project = {
     {
       slug: 'joris',
       label: 'JORIS',
+      description:
+        'Human Existence, an exhibition by Joris Rademaker at Kunstraum Wohnraum, Akureyri, 2008.',
+      lang: 'is',
       blocks: [
         { type: 'title', text: 'JORIS RADEMAKER' },
         {
@@ -155,11 +164,14 @@ export const kw: Project = {
     {
       slug: 'jonahlif',
       label: 'JÓNA HLÍF',
+      description:
+        'Through, an exhibition by Jóna Hlíf Halldórsdóttir at Kunstraum Wohnraum, Akureyri, 2006.',
       blocks: [
         { type: 'title', text: 'JÓNA HLÍF HALLDÓRSDÓTTIR' },
-        { type: 'text', text: 'Gegnum' },
+        { type: 'text', lang: 'is', text: 'Gegnum' },
         {
           type: 'text',
+          lang: 'is',
           text: 'Sumir gengu fattlausir gegnum áramótin og urðu ekki varir við sekúnduna sem bætt var við veraldartímann. Aðrir hafa þá gáfu að geta skyggnst á bakvið hið smáa, einfalda. Í dag er það smáorðið „gegnum" sem Jóna Hlíf varpar ljósi á. Orðið vísar til tíma og nær yfir atburði, en jafnframt hreyfingu. Við förum gegnum tímabil; brjótumst gegnum þau þegar illa lætur, en komumst einfaldlega gegnum þau þegar skár gengur. Í stofunni blasir skyndilega við veggur sem gerir upp á milli stofunnar og eldhússins. Eldhúsþrællinn er kunnuglegt hlutverk sem við gegnum, en veggurinn yfir í náð stofunnar er gegnsær og þaraðauki er hægt að ganga gegnum hann. Hann er bara í plati. Áður hefur verið sagt um verk Jónu Hlífar að þau einkennist af barnslegri einlægni og einfaldleika, en hún hefur jöfnum höndum unnið við vídeóverk, málverk, textaverk og innsetningar. Verkið sem í dag birtist endurspeglar nokkur af einkennum hennar sem listakonu. Rendurnar sem strimlarnir birta minna á málverkin, og úr vídeóverkunum má rekast einbrotinn margfaldleika sem endurtekur sig hér.\n-Hjálmar Brynjólfsson',
         },
         { type: 'text', text: '1.01.2006. - 29.03.2006' },
@@ -177,6 +189,9 @@ export const kw: Project = {
     {
       slug: 'steingrimur',
       label: 'STEINGRÍMUR',
+      description:
+        'Drawings of toy soldiers by Steingrímur Eyfjörð, with a conversation about them, at Kunstraum Wohnraum, Akureyri, 2005.',
+      lang: 'is',
       blocks: [
         { type: 'title', text: 'STEINGRÍMUR EYFJÖRÐ' },
         {
@@ -265,6 +280,9 @@ export const kw: Project = {
     {
       slug: 'baldvin',
       label: 'BALDVIN',
+      description:
+        'Exhibition by Baldvin Ringsted at Kunstraum Wohnraum, Akureyri, 2005.',
+      lang: 'is',
       blocks: [
         { type: 'title', text: 'BALDVIN RINGSTED' },
         { type: 'text', text: "b.01.07.'74 Akureyri" },
@@ -286,23 +304,29 @@ export const kw: Project = {
     {
       slug: 'alda',
       label: 'ALDA',
+      description:
+        'Landscape works by Alda Sigurðardóttir at Kunstraum Wohnraum, Akureyri, 2004–2005.',
       blocks: [
         { type: 'title', text: 'ALDA SIGURÐARDÓTTIR' },
-        { type: 'text', text: 'Landslagsverk' },
+        { type: 'text', lang: 'is', text: 'Landslagsverk' },
         {
           type: 'text',
+          lang: 'is',
           text: 'Hvernig upplifi ég landslag, íslenskt landslag?\nHvernig hefur þessi upplifun breyst?',
         },
         {
           type: 'text',
+          lang: 'is',
           text: 'Ég hef heyrt og lært falleg ljóð sem lýsa og tigna landslagið. Ég hef séð málverk, ljósmyndir og kvikmyndir sem lýsa og tigna landslagið. En mér hefur alltaf þótt það sem ég horfi á út um gluggann vera stórkostlegra en það sem er í gullrammanum yfir sófanum. Ég hef gengið um landslagið og verið í því. Tignað það og sogað til mín áhrif þess. Verið hluti af því stolt og rík.',
         },
         {
           type: 'text',
+          lang: 'is',
           text: 'Það sem nú hefur fyrst og fremst áhrif á upplifun mína á landslaginu eru umræður um nýtingu þess. Þar fer mest fyrir stjórnmálamönnum og áhugamönnum um vinnuvélar. Með þeim eru útlendingar sem hafa áhuga á að kaupa ódýrt rafmagn.',
         },
         {
           type: 'text',
+          lang: 'is',
           text: 'Í staðinn fyrir ást og aðdáun, virðingu, unað, djúpa hrifningu, sælukennd, lítillæti og stolt finn ég aðeins fyrir sorg, söknuði, reiði, ótta, biturleika, vonleysi, sársauka, dofa og skömm.',
         },
         {
@@ -337,6 +361,9 @@ export const kw: Project = {
     {
       slug: 'hrund',
       label: 'HRUND',
+      description:
+        'Exhibition by Hrund Jóhannesdóttir at Kunstraum Wohnraum, Akureyri, 2004.',
+      lang: 'is',
       blocks: [
         { type: 'title', text: 'HRUND JÓHANNESDÓTTIR' },
         {
@@ -363,6 +390,9 @@ export const kw: Project = {
     {
       slug: 'jonlaxdal',
       label: 'JÓN LAXDAL',
+      description:
+        'Exhibition by Jón Laxdal Halldórsson at Kunstraum Wohnraum, Akureyri, 2004.',
+      lang: 'is',
       blocks: [
         { type: 'title', text: 'JÓN LAXDAL HALLDÓRSSON *1950' },
         {

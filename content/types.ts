@@ -1,5 +1,8 @@
 import type { SizedImage } from '../lib/image'
 
+/** Languages used in the content. The interface itself is in English. */
+export type Lang = 'en' | 'is' | 'de' | 'sv'
+
 /**
  * Text fields support a small markup subset, rendered by <RichText>:
  * **bold**, [label](url) and \n for line breaks.
@@ -8,12 +11,10 @@ export type ImageBlock = { type: 'image'; image: SizedImage; caption?: string }
 
 export type Block =
   | ImageBlock
-  | { type: 'title'; text: string }
-  | { type: 'subtitle'; text: string }
-  | { type: 'text'; text: string }
+  | { type: 'title' | 'subtitle' | 'text'; text: string; lang?: Lang }
   | { type: 'list'; title: string; items: string[]; footnote?: string }
   | { type: 'note'; blocks: Block[] }
-  | { type: 'columns'; columns: { lang?: string; blocks: Block[] }[] }
+  | { type: 'columns'; columns: { lang?: Lang; blocks: Block[] }[] }
 
 export interface Work {
   id: number
@@ -22,12 +23,20 @@ export interface Work {
   label?: string
   /** Works without a thumbnail are only listed in the navigation. */
   thumbnail?: SizedImage
+  /** For search results and link previews. Defaults to the first texts. */
+  description?: string
+  /** Language of the blocks, unless they set their own. Defaults to English. */
+  lang?: Lang
   blocks: Block[]
 }
 
 export interface ProjectSection {
   slug: string
   label: string
+  /** For search results and link previews. Defaults to the first texts. */
+  description?: string
+  /** Language of the blocks, unless they set their own. Defaults to English. */
+  lang?: Lang
   blocks: Block[]
 }
 
@@ -40,6 +49,13 @@ export interface Project {
   heading?: string
   thumbnail: SizedImage
   hero?: SizedImage
+  /** For search results and link previews. Defaults to the first texts. */
+  description?: string
+  /**
+   * Language of the blocks, unless they set their own. Defaults to English.
+   * Does not apply to the sections.
+   */
+  lang?: Lang
   blocks: Block[]
   /**
    * Each section gets its own page, and the first one is also shown on the

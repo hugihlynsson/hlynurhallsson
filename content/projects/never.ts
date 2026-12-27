@@ -4,6 +4,8 @@ import type { Project } from '../types'
 export const never: Project = {
   slug: 'never',
   title: 'NEVER',
+  description:
+    'Aldrei – Nie – Never, an exhibition of 18 artists in Reykjavík, Berlin and Akureyri curated by Hlynur Hallsson, 2004.',
   thumbnail: image('/images/projects/never/0.jpg'),
   blocks: [
     {

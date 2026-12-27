@@ -31,13 +31,14 @@ const WorkPage = ({ work, nav }: Props) => {
     <Page
       path={path}
       title={work.title}
-      description={describe(work.blocks)}
+      description={work.description ?? describe(work.blocks, work.lang)}
       image={firstImage(work.blocks) ?? work.thumbnail}
     >
       <SubNav items={nav} current={path} />
 
       <Blocks
         blocks={work.blocks}
+        lang={work.lang}
         imageAlt={`${work.title} by Hlynur Hallsson`}
         eagerFirstImage
       />

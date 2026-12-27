@@ -1,21 +1,23 @@
-import type { Block } from '../content/types'
+import type { Block, Lang } from '../content/types'
 import { plainText } from '../lib/rich-text'
 import Picture from './picture'
 import RichText from './rich-text'
 
 interface Props {
   blocks: Block[]
+  /** Language of the blocks that do not set their own. */
+  lang?: Lang
   /** Describes images that have no caption. */
   imageAlt: string
   /** Set when the first image is at the top of the page. */
   eagerFirstImage?: boolean
 }
 
-const Blocks = ({ blocks, imageAlt, eagerFirstImage = false }: Props) => {
+const Blocks = ({ blocks, lang, imageAlt, eagerFirstImage = false }: Props) => {
   const firstImage = blocks.findIndex((block) => block.type === 'image')
 
   return (
-    <div className="blocks">
+    <div className="blocks" lang={lang}>
       {blocks.map((block, i) => {
         switch (block.type) {
           case 'image':
@@ -35,19 +37,19 @@ const Blocks = ({ blocks, imageAlt, eagerFirstImage = false }: Props) => {
             )
           case 'title':
             return (
-              <h2 key={i}>
+              <h2 key={i} lang={block.lang}>
                 <RichText text={block.text} />
               </h2>
             )
           case 'subtitle':
             return (
-              <h3 key={i}>
+              <h3 key={i} lang={block.lang}>
                 <RichText text={block.text} />
               </h3>
             )
           case 'text':
             return (
-              <p key={i}>
+              <p key={i} lang={block.lang}>
                 <RichText text={block.text} />
               </p>
             )
