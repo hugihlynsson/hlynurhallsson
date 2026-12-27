@@ -99,7 +99,7 @@ export const kw: Project = {
       slug: 'ragnar',
       label: 'RAGNAR',
       description:
-        'Photographs by Ragnar Kjartansson, taken with his phone in Paris, at Kunstraum Wohnraum, Akureyri, 2008.',
+        'Photographs by Ragnar Kjartansson, taken on a phone in Paris, at Kunstraum Wohnraum, Akureyri, 2008.',
       lang: 'is',
       blocks: [
         { type: 'title', text: 'RAGNAR KJARTANSSON' },

@@ -1320,7 +1320,7 @@ export const works: Work[] = [
     id: 7,
     title: 'FRIENDS',
     description:
-      'A photograph with a story in Icelandic, German and English by Hlynur Hallsson about his daughter Lóa and her friends, 2001.',
+      'A photograph with a story in Icelandic, German and English by Hlynur Hallsson about Lóa and her friends, 2001.',
     thumbnail: image('/images/works/7/0.jpeg'),
     blocks: [
       { type: 'title', text: 'Vinir Lóu - Loas Freunde - Loa´s friends' },
