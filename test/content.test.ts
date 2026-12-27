@@ -8,7 +8,9 @@ import { cv } from '../content/cv'
 import { home } from '../content/home'
 import { projects } from '../content/projects'
 import { works } from '../content/works'
+import { workNeighbours } from '../lib/navigation'
 import { parseRichText } from '../lib/rich-text'
+import { firstTitle } from '../lib/text'
 
 const assertUnique = (values: (string | number)[], name: string) => {
   const duplicates = values.filter((value, i) => values.indexOf(value) !== i)
@@ -63,6 +65,28 @@ test('works and projects have a unique description of a suitable length', () => 
     return description
   })
   assertUnique(descriptions, 'description')
+})
+
+test('works are listed newest first', () => {
+  const years = works.flatMap(({ year }) => year ?? [])
+  assert.deepEqual(
+    years,
+    years.toSorted((a, b) => b - a)
+  )
+})
+
+test('works without a thumbnail have a title to show instead', () => {
+  for (const { title, thumbnail, blocks } of works)
+    assert.ok(thumbnail || firstTitle(blocks), title)
+})
+
+test('previous and next lead through all works in order', () => {
+  const hrefs = works.map(({ id }) => `/works/${id}`)
+  works.forEach(({ id }, i) => {
+    const { previous, next } = workNeighbours(id)
+    assert.equal(previous?.href, hrefs[i - 1])
+    assert.equal(next?.href, hrefs[i + 1])
+  })
 })
 
 // React uses these as keys

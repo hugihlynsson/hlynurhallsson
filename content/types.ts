@@ -19,9 +19,11 @@ export type Block =
 export interface Work {
   id: number
   title: string
+  /** The year it was first shown. Left out when it is not known. */
+  year?: number
   /** Shorter name for the navigation. Defaults to the title. */
   label?: string
-  /** Works without a thumbnail are only listed in the navigation. */
+  /** Works without a thumbnail are listed with their first title block. */
   thumbnail?: SizedImage
   /** For search results and link previews. Defaults to the first texts. */
   description?: string

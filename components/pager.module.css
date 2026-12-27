@@ -1,0 +1,27 @@
+.nav {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 8px;
+  /* Aligns the text of the links with the page */
+  margin: 0 -8px 24px;
+}
+
+.nav a {
+  position: relative;
+  text-decoration: none;
+  color: var(--color-ink);
+  font-size: 14px;
+  font-weight: 600;
+  text-transform: uppercase;
+  padding: 6px 8px;
+  transition: all 0.2s;
+}
+
+.nav .next {
+  margin-left: auto;
+}
+
+.nav a:hover {
+  background-color: var(--color-ink);
+  color: var(--color-paper);
+}
