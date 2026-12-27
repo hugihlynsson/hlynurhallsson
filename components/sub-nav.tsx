@@ -1,13 +1,11 @@
 import Link from 'next/link'
 
-interface Item {
-  href: string
-  label: string
-}
+import type { NavItem } from '../lib/navigation'
 
 interface Props {
-  items: Item[]
-  current: string
+  items: NavItem[]
+  /** Path of the current page, if it is one of the items. */
+  current?: string
 }
 
 const SubNav = ({ items, current }: Props) => (
@@ -17,6 +15,7 @@ const SubNav = ({ items, current }: Props) => (
         key={item.href}
         href={item.href}
         className={item.href === current ? 'sub-nav-current' : ''}
+        aria-current={item.href === current ? 'page' : undefined}
       >
         {item.label}
       </Link>
