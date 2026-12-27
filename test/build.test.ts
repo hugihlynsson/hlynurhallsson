@@ -57,12 +57,14 @@ const sitemapPaths = () =>
     return url.slice(siteUrl.length)
   })
 
-const assertNoJavaScript = (html: string, path: string) =>
-  assert.doesNotMatch(
-    html,
-    /<script(?! type="application\/ld\+json")[\s>]/,
-    `JavaScript on ${path}`
-  )
+/** Structured data is the only kind of <script> that does not run. */
+const assertNoJavaScript = (html: string, path: string) => {
+  for (const script of html.toLowerCase().split('<script').slice(1))
+    assert.ok(
+      script.startsWith(' type="application/ld+json"'),
+      `JavaScript on ${path}`
+    )
+}
 
 /** The skip link comes first and leads past the navigation. */
 const assertLandmarks = (html: string, path: string) => {
@@ -104,9 +106,8 @@ test('pages have a heading, metadata and working links', async () => {
     assertNoJavaScript(html, path)
     assertLandmarks(html, path)
 
-    const data = html.match(
-      /<script type="application\/ld\+json"[^>]*>(.*?)<\/script>/
-    )?.[1]
+    // The data has no "<", see lib/structured-data.ts
+    const data = html.match(/ type="application\/ld\+json"[^>]*>([^<]*)/)?.[1]
     if (path === '/' || path.startsWith('/works/'))
       assert.ok(data, `Structured data on ${path}`)
     if (data)
