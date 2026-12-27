@@ -16,9 +16,26 @@ const Index = () => {
       <Nav path={router.route} />
 
       <div className="work">
+        <img src="/images/index/26.jpg" alt="" />
+        <p>
+          Svarta gull - Schwarzes Gold - Black Gold (2026), Listasafn Árnesinga
+          / LÁ Art Museum, Hveragerði 2026
+        </p>
+      </div>
+
+      <div className="work">
         <img src="/images/index/25.jpg" alt="" />
         <p>
           „Heimilið... - Das Zuhause... - The Home…”, 2007, „abandoned stories” in Kasseler Kunstverein ásamt / mit / with Jenny Michel  (c. Michael Göbel) 2021 
+        </p>
+      </div>
+
+      <div className="work">
+        <img src="/images/index/27.jpg" alt="" />
+        <p>
+          „The Sami people in Oslo”, 2019, Etterstadgata 6, osloBIENNALEN, First
+          Edition 2019–2024 (c. Eva González-Sancho Bodero, Per Gunnar
+          Eeg-Tverbakk) Oslo City, Norway
         </p>
       </div>
 
