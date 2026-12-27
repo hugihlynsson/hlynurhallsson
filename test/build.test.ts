@@ -79,7 +79,7 @@ test('pages have a heading, metadata and working links', async () => {
       `Canonical URL on ${path}`
     )
 
-    assert.doesNotMatch(html, /<script[\s>]/, `JavaScript on ${path}`)
+    assert.doesNotMatch(html, /<script[\s>]/i, `JavaScript on ${path}`)
 
     for (const [nav] of html.matchAll(/<nav[^>]*>/g))
       assert.match(nav, / aria-label="[^"]+"/, `Unnamed <nav> on ${path}`)
