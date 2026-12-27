@@ -7,6 +7,7 @@ import SubNav from '../../components/sub-nav'
 import { projects } from '../../content/projects'
 import type { Project } from '../../content/types'
 import { projectsNav, type NavItem } from '../../lib/navigation'
+import styles from './index.module.css'
 
 interface Props {
   nav: NavItem[]
@@ -28,36 +29,14 @@ const Projects = ({ nav, projects }: Props) => (
   <Page path="/projects" title="PROJECTS" image={projects[0].thumbnail}>
     <SubNav items={nav} />
 
-    <div className="grid">
+    <div className={styles.projects}>
       {projects.map(({ slug, title, thumbnail }, i) => (
-        <Link key={slug} href={`/projects/${slug}`} className="project-link">
+        <Link key={slug} href={`/projects/${slug}`} className={styles.project}>
           <Picture image={thumbnail} alt="" eager={i === 0} />
           <span>{title}</span>
         </Link>
       ))}
     </div>
-
-    <style jsx>{`
-      .grid {
-        display: flex;
-        flex-direction: column;
-        gap: 24px;
-        margin-top: 16px;
-      }
-    `}</style>
-    <style jsx global>{`
-      .project-link {
-        display: block;
-        text-decoration: none;
-        color: black;
-        text-transform: uppercase;
-      }
-      .project-link span {
-        display: block;
-        font-size: 14px;
-        margin-top: 8px;
-      }
-    `}</style>
   </Page>
 )
 

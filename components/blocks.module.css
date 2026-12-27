@@ -1,0 +1,72 @@
+.blocks figure {
+  margin: 0 0 24px;
+}
+
+.blocks figcaption {
+  font-size: 14px;
+  line-height: 1.5;
+  margin-top: 8px;
+}
+
+.blocks h2 {
+  margin: 0 0 16px;
+}
+
+.blocks h3 {
+  margin: 24px 0 16px;
+}
+
+.blocks p {
+  font-size: 14px;
+  line-height: 1.6;
+  margin: 0 0 12px;
+  overflow-wrap: break-word;
+}
+
+.blocks a {
+  color: inherit;
+}
+
+.blocks .list {
+  margin: 24px 0;
+}
+
+.blocks .list h3 {
+  font-size: 14px;
+  font-weight: 600;
+  margin: 0 0 8px;
+}
+
+.blocks .list p {
+  margin: 0 0 2px;
+}
+
+.blocks .list .footnote {
+  color: var(--color-muted);
+}
+
+.blocks aside {
+  margin: 32px 0;
+  padding: 16px 0;
+  border-top: var(--rule);
+  border-bottom: var(--rule);
+}
+
+/* The note already has lines around it */
+.blocks aside h2 {
+  border: 0;
+  padding: 0;
+  margin: 0 0 8px;
+}
+
+.blocks .columns {
+  margin-bottom: 24px;
+}
+
+@media (min-width: 900px) {
+  .blocks .columns {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 16px;
+  }
+}

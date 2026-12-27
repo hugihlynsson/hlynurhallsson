@@ -4,6 +4,7 @@ import { ReactNode } from 'react'
 import type { SizedImage } from '../lib/image'
 import { siteName, siteUrl } from '../lib/site'
 import Nav from './nav'
+import styles from './page.module.css'
 
 interface Props {
   /** Canonical path of the page, e.g. /works/1 */
@@ -31,7 +32,7 @@ const Page = ({
   const url = siteUrl + path
 
   return (
-    <main>
+    <main className={styles.page}>
       <Head>
         <title>{fullTitle}</title>
         <meta name="description" content={description} />
@@ -61,13 +62,6 @@ const Page = ({
       )}
 
       {children}
-
-      <style jsx>{`
-        main {
-          padding: 16px;
-          max-width: 880px;
-        }
-      `}</style>
     </main>
   )
 }

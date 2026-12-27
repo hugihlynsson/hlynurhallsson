@@ -1,3 +1,10 @@
+:root {
+  --color-ink: black;
+  --color-paper: white;
+  --color-muted: #666;
+  --rule: 3px solid var(--color-ink);
+}
+
 *,
 *::before,
 *::after {
@@ -16,7 +23,7 @@ img {
   display: block;
   max-width: 100%;
   height: auto;
-  border: 1px solid black;
+  border: 1px solid var(--color-ink);
 }
 
 /* Hides content visually but keeps it available to assistive technology */

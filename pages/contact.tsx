@@ -3,6 +3,7 @@ import { GetStaticProps } from 'next'
 import Page from '../components/page'
 import Picture from '../components/picture'
 import { image, type SizedImage } from '../lib/image'
+import styles from './contact.module.css'
 
 interface Props {
   portrait: SizedImage
@@ -20,9 +21,9 @@ const Contact = ({ portrait }: Props) => (
       eager
     />
 
-    <h2>Hlynur Hallsson</h2>
+    <h2 className={styles.name}>Hlynur Hallsson</h2>
 
-    <p>
+    <p className={styles.details}>
       Prenzlauer Allee 49, 10405 Berlin, Germany
       <br />
       Aðalstræti 16, IS-600 Akureyri
@@ -32,19 +33,6 @@ const Contact = ({ portrait }: Props) => (
       <br />
       TEL: <a href="tel:+3546594744">+354 659 4744</a>
     </p>
-
-    <style jsx>{`
-      h2 {
-        font-size: 16px;
-        font-weight: 600;
-        text-transform: uppercase;
-        margin-top: 32px;
-      }
-
-      a {
-        color: inherit;
-      }
-    `}</style>
   </Page>
 )
 

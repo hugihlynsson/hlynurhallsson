@@ -1,0 +1,19 @@
+.projects {
+  display: flex;
+  flex-direction: column;
+  gap: 24px;
+  margin-top: 16px;
+}
+
+.project {
+  display: block;
+  text-decoration: none;
+  color: var(--color-ink);
+  text-transform: uppercase;
+}
+
+.project span {
+  display: block;
+  font-size: 14px;
+  margin-top: 8px;
+}
